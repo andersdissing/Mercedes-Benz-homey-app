@@ -5,6 +5,7 @@ const { installRedactedLogging } = require('../../lib/log-redactor');
 const { describePushStaleness } = require('../../lib/staleness-message');
 const { mergePrecondState, isPrecondRunning, describePrecondState } = require('../../lib/precond-status');
 const { parseDisplayNumber } = require('../../lib/display-value');
+const { evChargingState } = require('../../lib/ev-charging-state');
 
 const KWH_PER_100KM = ['KWH_PER_100KM', 'UNSPECIFIED_ELECTRICITY_CONSUMPTION_UNIT'];
 const KILOMETERS = ['KILOMETERS', 'UNSPECIFIED_DISTANCE_UNIT'];
@@ -435,6 +436,21 @@ class MercedesVehicleDevice extends Homey.Device {
       // Add weekly departure times capability
       if (!this.hasCapability('text_weekly_departure_times')) {
         await this.addCapability('text_weekly_departure_times');
+      }
+
+      // Homey Energy: every vehicle is a car; an electric one is also listed
+      // as an EV once it has reported a state of charge (see
+      // _enableElectricCar). Devices paired before this were class `other`.
+      try {
+        if (this.getClass() !== 'car') {
+          this.log('[INIT] Setting device class to car');
+          await this.setClass('car');
+        }
+        if (this.getStoreValue('electricCar') === true) {
+          await this._enableElectricCar();
+        }
+      } catch (e) {
+        this.log('[INIT] Could not set up Homey Energy:', e.message);
       }
 
       // Add climate setpoint capability
@@ -1004,6 +1020,55 @@ class MercedesVehicleDevice extends Homey.Device {
   }
 
   /**
+   * List the car in Homey Energy as an electric vehicle: class `car`,
+   * `energy.electricCar`, and the `ev_charging_state` capability beside
+   * measure_battery (Homey 12.4.5+).
+   *
+   * Done the first time the car reports a state of charge rather than at
+   * pairing, so a combustion car never shows up in Energy as an EV with an
+   * empty battery. Remembered in the store and re-applied on every start.
+   */
+  async _enableElectricCar() {
+    if (this._electricCarEnabled) return;
+
+    if (this.getStoreValue('electricCar') !== true) {
+      this.log('[UPDATE] Car reports a state of charge - listing it in Homey Energy as an EV');
+      await this.setStoreValue('electricCar', true);
+    }
+    if (this.getClass() !== 'car') await this.setClass('car');
+    // An EV is exempt from Homey's battery-type list, so electricCar replaces
+    // the driver's batteries: ['OTHER'].
+    await this.setEnergy({ electricCar: true });
+    if (!this.hasCapability('ev_charging_state')) {
+      await this.addCapability('ev_charging_state');
+    }
+    this._electricCarEnabled = true;
+  }
+
+  /**
+   * ev_charging_state for Homey Energy, from the connector and charging
+   * values the update just wrote (see lib/ev-charging-state.js).
+   */
+  async _updateEvChargingState(data) {
+    if (!this.hasCapability('ev_charging_state')) return;
+
+    // A partial update may carry no chargingstatus; keep the last one so a
+    // paused or discharging car is not read as merely plugged in.
+    const status = data.chargingstatus ?? data.chargingStatus;
+    if (status !== undefined && status !== null) this._lastChargingStatus = String(status);
+
+    const state = evChargingState({
+      connected: this.hasCapability('onoff_connector') ? this.getCapabilityValue('onoff_connector') : null,
+      charging: this.hasCapability('onoff_charging') ? this.getCapabilityValue('onoff_charging') : null,
+      status: this._lastChargingStatus,
+    });
+    if (state === null || state === this.getCapabilityValue('ev_charging_state')) return;
+
+    this.log(`[UPDATE] Setting EV charging state to: ${state}`);
+    await this.setCapabilityValue('ev_charging_state', state);
+  }
+
+  /**
    * The 12 V starter battery's state, as the car rates it: starterBatteryState,
    * 0 green, 1 yellow, 2 red, 3 orange, 4 green/yellow (mbapi2020's reading).
    *
@@ -1261,6 +1326,9 @@ class MercedesVehicleDevice extends Homey.Device {
       try {
         if (data.soc !== undefined) {
           const battery = parseInt(data.soc);
+          // Only a car with a high-voltage battery sends soc - that is what
+          // makes it an EV for Homey Energy.
+          await this._enableElectricCar();
           this.log(`[UPDATE] Setting battery to: ${battery}%`);
           await this.setCapabilityValue('measure_battery', battery);
 
@@ -1663,6 +1731,12 @@ class MercedesVehicleDevice extends Homey.Device {
         }
       } catch (e) {
         this.error('[UPDATE] Error updating connector status:', e.message);
+      }
+
+      try {
+        await this._updateEvChargingState(data);
+      } catch (e) {
+        this.error('[UPDATE] Error updating EV charging state:', e.message);
       }
 
       // Selected charge program (text)
