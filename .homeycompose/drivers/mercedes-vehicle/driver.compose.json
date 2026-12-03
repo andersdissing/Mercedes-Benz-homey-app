@@ -4,7 +4,7 @@
     "nl": "Mercedes-Benz Voertuig",
     "de": "Mercedes-Benz Fahrzeug"
   },
-  "class": "other",
+  "class": "car",
   "images": {
     "small": "/drivers/mercedes-vehicle/assets/images/small.png",
     "large": "/drivers/mercedes-vehicle/assets/images/large.png"

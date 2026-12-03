@@ -28,16 +28,33 @@ test('Petrol / diesel is combustion, everything else is electric', () => {
 test('a combustion car loses the EV capabilities and the battery declaration', () => {
   const plan = capabilityPlan('ice');
   assert.deepEqual(plan.add, []);
-  assert.deepEqual(plan.remove, EV_CAPABILITIES);
+  assert.deepEqual(plan.remove, [...EV_CAPABILITIES, 'ev_charging_state']);
   assert.ok(plan.remove.includes('measure_battery'));
   assert.equal(plan.batteries, false);
+  assert.deepEqual(plan.energy, {});
 });
 
 test('an electric car keeps them and is declared battery-powered', () => {
   const plan = capabilityPlan('ev');
   assert.deepEqual(plan.add, EV_CAPABILITIES);
-  assert.deepEqual(plan.remove, []);
+  assert.deepEqual(plan.remove, ['ev_charging_state']);
   assert.equal(plan.batteries, true);
+  assert.deepEqual(plan.energy, { batteries: ['OTHER'] });
+});
+
+test('an electric car listed in Homey Energy is declared an electric car', () => {
+  const plan = capabilityPlan('ev', true);
+  assert.deepEqual(plan.add, [...EV_CAPABILITIES, 'ev_charging_state']);
+  assert.deepEqual(plan.remove, []);
+  assert.equal(plan.batteries, false);
+  assert.deepEqual(plan.energy, { electricCar: true });
+});
+
+test('a combustion car is never listed as an electric car, setting or not', () => {
+  const plan = capabilityPlan('ice', true);
+  assert.deepEqual(plan.add, []);
+  assert.ok(plan.remove.includes('ev_charging_state'));
+  assert.deepEqual(plan.energy, {});
 });
 
 test('the setting explanation exists in every language the app ships', () => {
