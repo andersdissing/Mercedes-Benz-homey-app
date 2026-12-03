@@ -1235,6 +1235,10 @@ class MercedesVehicleDevice extends Homey.Device {
           this._doorLockStatusSeen = true;
           this.log(`[UPDATE] Door lock status raw value: ${data.doorlockstatusvehicle}`);
           const locked = data.doorlockstatusvehicle === 2; // 2 = external locked
+          // The car's own word, kept apart from the capability: a lock command
+          // sets the capability on acceptance, and if the car then refuses it
+          // this is what onCommandFailed puts back (#95).
+          this._reportedLocked = locked;
           this.log(`[UPDATE] Setting locked to: ${locked}`);
           if (this.getCapabilityValue('locked') !== locked) {
             await this.setCapabilityValue('locked', locked);
@@ -2458,11 +2462,44 @@ class MercedesVehicleDevice extends Homey.Device {
     const reason = message ? `${code}: ${message}` : code;
     this.error(`[TRIGGER] Command ${commandName} (${requestId}) failed at the vehicle: ${reason}`);
 
+    await this._revertLockAfterFailure(commandName);
+
     try {
       await this.homey.flow.getDeviceTriggerCard('command_failed')
         .trigger(this, { command: commandName, reason });
     } catch (error) {
       this.error('[TRIGGER] Could not fire command_failed:', error.message);
+    }
+  }
+
+  /**
+   * Undo the lock state a refused lock/unlock command left behind (#95).
+   *
+   * Both lock paths show the requested state as soon as Mercedes accepts the
+   * command. When the car then refuses it (RIS_INACTIVE_SERVICES on an account
+   * without remote lock, for one), nothing on the car changed, so no
+   * doorlockstatusvehicle arrives to correct the capability - it would show
+   * the refused state until the car next reported its locks for some other
+   * reason. Go back to what the car last reported, or, if it never has, to
+   * the opposite of what was asked. No vehicle_locked/unlocked trigger: the
+   * car did not change state. Never throws, like its caller.
+   *
+   * @param {string} commandName - The failed command's name
+   */
+  async _revertLockAfterFailure(commandName) {
+    if (commandName !== 'doorsLock' && commandName !== 'doorsUnlock') return;
+
+    const locked = this._reportedLocked !== undefined
+      ? this._reportedLocked
+      : commandName === 'doorsUnlock';
+
+    try {
+      if (this.getCapabilityValue('locked') !== locked) {
+        this.log(`[UPDATE] ${commandName} was refused by the car - setting locked back to ${locked}`);
+        await this.setCapabilityValue('locked', locked);
+      }
+    } catch (error) {
+      this.error('[UPDATE] Could not restore lock state:', error.message);
     }
   }
 
