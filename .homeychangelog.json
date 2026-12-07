@@ -221,5 +221,10 @@
     "en": "When the car refuses a lock or unlock command, Homey now shows the lock state the car actually has, instead of the state that was requested.",
     "nl": "Als de auto een vergrendel- of ontgrendelopdracht weigert, toont Homey nu de vergrendelstatus die de auto werkelijk heeft, in plaats van de gevraagde status.",
     "de": "Wenn das Fahrzeug einen Ver- oder Entriegelungsbefehl ablehnt, zeigt Homey jetzt den tatsächlichen Verriegelungsstatus des Fahrzeugs an statt des angeforderten."
+  },
+  "1.1.57": {
+    "en": "Petrol and diesel cars no longer report a battery level or raise low-battery alerts. The powertrain is detected from what Mercedes reports your car can do, and can be set by hand under Powertrain in the device settings.",
+    "nl": "Benzine- en dieselauto's melden geen accuniveau meer en geven geen waarschuwingen voor een lage accu. De aandrijflijn wordt bepaald op basis van wat Mercedes over uw auto meldt en kan handmatig worden ingesteld bij Aandrijflijn in de apparaatinstellingen.",
+    "de": "Benzin- und Dieselfahrzeuge melden keinen Batteriestand mehr und lösen keine Warnungen wegen niedriger Batterie aus. Der Antrieb wird anhand der von Mercedes gemeldeten Fahrzeugfunktionen erkannt und kann in den Geräteeinstellungen unter Antrieb manuell eingestellt werden."
   }
 }
