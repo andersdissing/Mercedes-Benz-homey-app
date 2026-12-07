@@ -18,7 +18,6 @@
   ],
   "capabilities": [
     "locked",
-    "measure_battery",
     "measure_charge_power",
     "odometer",
     "distance_start",
@@ -94,12 +93,60 @@
       "id": "login_credentials"
     }
   ],
-  "energy": {
-    "batteries": [
-      "OTHER"
-    ]
-  },
   "settings": [
+    {
+      "type": "group",
+      "label": {
+        "en": "Vehicle",
+        "nl": "Voertuig",
+        "de": "Fahrzeug"
+      },
+      "children": [
+        {
+          "id": "powertrain",
+          "type": "dropdown",
+          "label": {
+            "en": "Powertrain",
+            "nl": "Aandrijflijn",
+            "de": "Antrieb"
+          },
+          "hint": {
+            "en": "Choose Petrol / diesel for a car without a high-voltage battery, so Homey stops showing a battery level and raising low-battery alerts for it.",
+            "nl": "Kies Benzine / diesel voor een auto zonder hoogvoltaccu, zodat Homey er geen accuniveau meer voor toont en geen waarschuwingen voor een lage accu meer geeft.",
+            "de": "Wählen Sie Benzin / Diesel für ein Fahrzeug ohne Hochvoltbatterie, damit Homey keinen Batteriestand mehr anzeigt und keine Warnungen wegen niedriger Batterie mehr auslöst."
+          },
+          "value": "ev",
+          "values": [
+            {
+              "id": "ev",
+              "label": {
+                "en": "Electric / plug-in hybrid",
+                "nl": "Elektrisch / plug-in hybride",
+                "de": "Elektro / Plug-in-Hybrid"
+              }
+            },
+            {
+              "id": "ice",
+              "label": {
+                "en": "Petrol / diesel",
+                "nl": "Benzine / diesel",
+                "de": "Benzin / Diesel"
+              }
+            }
+          ]
+        },
+        {
+          "id": "powertrain_info",
+          "type": "label",
+          "label": {
+            "en": "About Powertrain",
+            "nl": "Over Aandrijflijn",
+            "de": "Zum Antrieb"
+          },
+          "value": "Takes effect when you save. Petrol / diesel removes the battery level, electric range and charging values and stops low-battery alerts; fuel, AdBlue and the 12 V battery stay. Their Insights history is deleted and flows using them stop working. Switching back to Electric brings them back, empty."
+        }
+      ]
+    },
     {
       "type": "group",
       "label": {
