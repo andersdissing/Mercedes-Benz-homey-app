@@ -437,7 +437,7 @@ class MercedesVehicleDriver extends Homey.Driver {
             vin: vin
           },
           // Powertrain-neutral only: the electric capabilities are added in
-          // onInit, once Mercedes has been asked whether this car has them.
+          // onInit unless the Powertrain setting says Petrol / diesel.
           // Pairing every car with measure_battery is what made a diesel a
           // battery device stuck at 0% (#79).
           capabilities: [

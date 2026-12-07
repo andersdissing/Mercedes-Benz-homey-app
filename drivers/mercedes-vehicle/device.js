@@ -4,7 +4,7 @@ const Homey = require('homey');
 const { installRedactedLogging } = require('../../lib/log-redactor');
 const { describePushStaleness } = require('../../lib/staleness-message');
 const { mergePrecondState, isPrecondRunning, describePrecondState } = require('../../lib/precond-status');
-const { classifyFromFeatures, resolvePowertrain, capabilityPlan } = require('../../lib/powertrain');
+const { resolvePowertrain, capabilityPlan, POWERTRAIN_INFO } = require('../../lib/powertrain');
 const { parseDisplayNumber } = require('../../lib/display-value');
 
 const KWH_PER_100KM = ['KWH_PER_100KM', 'UNSPECIFIED_ELECTRICITY_CONSUMPTION_UNIT'];
@@ -425,10 +425,11 @@ class MercedesVehicleDevice extends Homey.Device {
       }
 
       // Everything above adds what every Mercedes has. What only an electric
-      // car has depends on the car, and asking Mercedes is the only way to
-      // know: a diesel used to be paired as a battery device stuck at 0% and
-      // Homey raised a low-battery alert for it (#79).
-      await this._applyPowertrainCapabilities(await this._resolvePowertrain());
+      // car has follows the Powertrain setting: a diesel used to be paired as
+      // a battery device stuck at 0% and Homey raised a low-battery alert for
+      // it (#79).
+      await this._applyPowertrainCapabilities(this._resolvePowertrain());
+      await this._showPowertrainInfo();
 
       // Initialize text capabilities with default values if not set
       const textCapabilities = [
@@ -555,47 +556,48 @@ class MercedesVehicleDevice extends Homey.Device {
   }
 
   /**
-   * Whether this car is electric, combustion, or not yet known.
+   * Whether this car is electric or combustion, from the `powertrain` device
+   * setting alone - see lib/powertrain.js for why nothing is detected.
    *
-   * The `powertrain` setting wins outright when it is not `auto`: it is the
-   * escape hatch for a car Mercedes describes in a vocabulary this app has
-   * not seen, and it saves a request. Otherwise the verdict comes from what
-   * Mercedes says the car can be commanded to do, cached in the store because
-   * both capability endpoints 401 for some cars and neither is reachable
-   * while the app is rate-limited.
+   * `setting` is for onSettings(): Homey calls it before it saves the new
+   * values, so getSetting() there still returns the old choice - reading it
+   * back made a change to the setting do nothing until the app restarted.
    */
-  async _resolvePowertrain() {
-    const override = this.getSetting('powertrain') || 'auto';
-
-    if (override === 'ev' || override === 'ice') {
-      this.log(`[INIT] Powertrain set by hand to ${override} - skipping detection`);
-      return resolvePowertrain({ override });
-    }
-
-    const cached = this.getStoreValue('powertrain');
-    let detected = cached;
-
-    try {
-      const features = await this.api.getVehicleFeatures(this.vin);
-      const classified = classifyFromFeatures(features);
-
-      if (classified !== 'unknown') {
-        detected = classified;
-        if (classified !== cached) {
-          await this.setStoreValue('powertrain', classified);
-        }
-      } else if (cached) {
-        this.log(`[INIT] Vehicle capabilities gave no verdict - keeping the cached ${cached}`);
-      }
-    } catch (error) {
-      // getVehicleFeatures() is best-effort and swallows its own failures, so
-      // this is only reached if the request itself could not be made at all.
-      this.error('[INIT] Could not read vehicle capabilities:', error.message);
-    }
-
-    const powertrain = resolvePowertrain({ override, detected });
-    this.log(`[INIT] Powertrain resolved to ${powertrain}`);
+  _resolvePowertrain(setting = this.getSetting('powertrain')) {
+    const powertrain = resolvePowertrain(setting);
+    this.log(`[INIT] Powertrain set to ${powertrain}`);
     return powertrain;
+  }
+
+  /**
+   * Put the text under the Powertrain dropdown in the owner's language, and
+   * give the dropdown a value it offers. The manifest can only carry one
+   * string for the text (see POWERTRAIN_INFO); only a change is saved.
+   */
+  async _showPowertrainInfo() {
+    let language = 'en';
+    try {
+      language = this.homey.i18n.getLanguage();
+    } catch (e) {
+      // Not worth failing init over: English is in the manifest already.
+    }
+    const changes = {};
+    const text = POWERTRAIN_INFO[language] || POWERTRAIN_INFO.en;
+    if (this.getSetting('powertrain_info') !== text) changes.powertrain_info = text;
+
+    // 'auto' is no longer one of the dropdown's values - a device a test
+    // build with detection left on it would show an empty choice. It already
+    // counts as electric (resolvePowertrain()), so this only makes the
+    // dropdown say so.
+    const powertrain = this.getSetting('powertrain');
+    if (powertrain !== 'ev' && powertrain !== 'ice') changes.powertrain = 'ev';
+
+    if (Object.keys(changes).length === 0) return;
+    try {
+      await this.setSettings(changes);
+    } catch (e) {
+      this.log('[INIT] Could not write the powertrain explanation:', e.message);
+    }
   }
 
   /**
@@ -604,9 +606,7 @@ class MercedesVehicleDevice extends Homey.Device {
    *
    * That last part is what closes #79: the low-battery alert follows the
    * device's `energy.batteries` declaration, which the driver used to make for
-   * every car. An `unknown` car keeps its capabilities - removing one destroys
-   * its history and breaks any flow using it, far too destructive to do on a
-   * guess - but declares no battery, so it cannot raise the alert either.
+   * every car.
    */
   async _applyPowertrainCapabilities(powertrain) {
     const plan = capabilityPlan(powertrain);
@@ -667,9 +667,8 @@ class MercedesVehicleDevice extends Homey.Device {
     // Applied here as well as in onInit so a wrong verdict is corrected the
     // moment the owner says so, without restarting the app.
     if (changedKeys.includes('powertrain')) {
-      const override = newSettings.powertrain || 'auto';
-      this.log(`[SETTINGS] Powertrain override set to ${override}`);
-      await this._applyPowertrainCapabilities(await this._resolvePowertrain());
+      this.log(`[SETTINGS] Powertrain changed to ${newSettings.powertrain}`);
+      await this._applyPowertrainCapabilities(this._resolvePowertrain(newSettings.powertrain));
     }
 
     // Handle auto refresh toggle or polling interval changes
