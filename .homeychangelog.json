@@ -216,5 +216,10 @@
     "en": "Stopping preconditioning from Homey now works. The stop command was sent in a form Mercedes did not recognise, so the climate kept running until it was stopped in the Mercedes app.",
     "nl": "Het stoppen van voorconditionering vanuit Homey werkt nu. De stopopdracht werd verstuurd in een vorm die Mercedes niet herkende, waardoor de klimaatregeling bleef draaien tot ze in de Mercedes-app werd gestopt.",
     "de": "Das Beenden der Vorklimatisierung aus Homey funktioniert jetzt. Der Stoppbefehl wurde in einer Form gesendet, die Mercedes nicht erkannte, sodass die Klimatisierung weiterlief, bis sie in der Mercedes-App beendet wurde."
+  },
+  "1.1.56": {
+    "en": "When the car refuses a lock or unlock command, Homey now shows the lock state the car actually has, instead of the state that was requested.",
+    "nl": "Als de auto een vergrendel- of ontgrendelopdracht weigert, toont Homey nu de vergrendelstatus die de auto werkelijk heeft, in plaats van de gevraagde status.",
+    "de": "Wenn das Fahrzeug einen Ver- oder Entriegelungsbefehl ablehnt, zeigt Homey jetzt den tatsächlichen Verriegelungsstatus des Fahrzeugs an statt des angeforderten."
   }
 }
