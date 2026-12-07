@@ -226,5 +226,10 @@
     "en": "Petrol and diesel cars no longer report a battery level or raise low-battery alerts. The powertrain is detected from what Mercedes reports your car can do, and can be set by hand under Powertrain in the device settings.",
     "nl": "Benzine- en dieselauto's melden geen accuniveau meer en geven geen waarschuwingen voor een lage accu. De aandrijflijn wordt bepaald op basis van wat Mercedes over uw auto meldt en kan handmatig worden ingesteld bij Aandrijflijn in de apparaatinstellingen.",
     "de": "Benzin- und Dieselfahrzeuge melden keinen Batteriestand mehr und lösen keine Warnungen wegen niedriger Batterie aus. Der Antrieb wird anhand der von Mercedes gemeldeten Fahrzeugfunktionen erkannt und kann in den Geräteeinstellungen unter Antrieb manuell eingestellt werden."
+  },
+  "1.1.58": {
+    "en": "Petrol and diesel cars can now be set to Petrol / diesel under Powertrain in the device settings: the battery level and charging values disappear and Homey stops raising low-battery alerts. Takes effect when you save. Electric is the default.",
+    "nl": "Benzine- en dieselauto's kunnen nu op Benzine / diesel worden gezet bij Aandrijflijn in de apparaatinstellingen: accuniveau en laadwaarden verdwijnen en Homey geeft geen waarschuwingen voor een lage accu meer. Wordt toegepast zodra u opslaat. Elektrisch is de standaard.",
+    "de": "Benzin- und Dieselfahrzeuge lassen sich jetzt in den Geräteeinstellungen unter Antrieb auf Benzin / Diesel stellen: Batteriestand und Ladewerte verschwinden, und Homey löst keine Warnungen wegen niedriger Batterie mehr aus. Wird beim Speichern übernommen. Elektro ist die Voreinstellung."
   }
 }
