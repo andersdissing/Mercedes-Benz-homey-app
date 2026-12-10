@@ -4,8 +4,9 @@ const Homey = require('homey');
 const { installRedactedLogging } = require('../../lib/log-redactor');
 const { describePushStaleness } = require('../../lib/staleness-message');
 const { mergePrecondState, isPrecondRunning, describePrecondState } = require('../../lib/precond-status');
-const { resolvePowertrain, capabilityPlan, POWERTRAIN_INFO } = require('../../lib/powertrain');
+const { EV, resolvePowertrain, capabilityPlan, POWERTRAIN_INFO } = require('../../lib/powertrain');
 const { parseDisplayNumber } = require('../../lib/display-value');
+const { evChargingState } = require('../../lib/ev-charging-state');
 
 const KWH_PER_100KM = ['KWH_PER_100KM', 'UNSPECIFIED_ELECTRICITY_CONSUMPTION_UNIT'];
 const KILOMETERS = ['KILOMETERS', 'UNSPECIFIED_DISTANCE_UNIT'];
@@ -608,7 +609,7 @@ class MercedesVehicleDevice extends Homey.Device {
    * device's `energy.batteries` declaration, which the driver used to make for
    * every car.
    */
-  async _applyPowertrainCapabilities(powertrain) {
+  async _applyPowertrainCapabilities(powertrain, listInEnergy) {
     const plan = capabilityPlan(powertrain);
 
     for (const cap of plan.add) {
@@ -644,11 +645,8 @@ class MercedesVehicleDevice extends Homey.Device {
       this.registerCapabilityListener('onoff_charging', this.onCapabilityCharging.bind(this));
     }
 
-    try {
-      await this.setEnergy(plan.batteries ? { batteries: ['OTHER'] } : {});
-    } catch (e) {
-      this.error('[INIT] Could not update the energy declaration:', e.message);
-    }
+    // Class, energy declaration and ev_charging_state - see _applyEnergyListing().
+    await this._applyEnergyListing(powertrain, listInEnergy);
   }
 
   /**
@@ -668,7 +666,10 @@ class MercedesVehicleDevice extends Homey.Device {
     // moment the owner says so, without restarting the app.
     if (changedKeys.includes('powertrain')) {
       this.log(`[SETTINGS] Powertrain changed to ${newSettings.powertrain}`);
-      await this._applyPowertrainCapabilities(this._resolvePowertrain(newSettings.powertrain));
+      await this._applyPowertrainCapabilities(this._resolvePowertrain(newSettings.powertrain), newSettings.energy_ev);
+    } else if (changedKeys.includes('energy_ev')) {
+      this.log(`[SETTINGS] Show in Homey Energy changed to ${newSettings.energy_ev}`);
+      await this._applyEnergyListing(newSettings.powertrain, newSettings.energy_ev);
     }
 
     // Handle auto refresh toggle or polling interval changes
@@ -1127,6 +1128,102 @@ class MercedesVehicleDevice extends Homey.Device {
 
     this.log(`[UPDATE] Setting ${spec.label} to: ${value} ${spec.unitLabel}`);
     await this.setCapabilityValue(spec.capability, value);
+  }
+
+  /**
+   * Whether this car is listed in Homey Energy as an electric vehicle.
+   *
+   * Opt-in: the `energy_ev` device setting, off by default, and only for an
+   * electric / plug-in hybrid powertrain. Listed means class `car`,
+   * `energy.electricCar` and the `ev_charging_state` capability beside
+   * measure_battery (Homey 12.4.5+). Otherwise the device keeps class `other`
+   * and the energy declaration the powertrain asks for.
+   *
+   * `listInEnergy` and `powertrain` are passed by onSettings(): Homey calls it
+   * before it saves the new values, so getSetting() would still return the
+   * old ones.
+   */
+  _wantsEnergyListing(powertrain, listInEnergy) {
+    if (listInEnergy === undefined) listInEnergy = this.getSetting('energy_ev');
+    return listInEnergy === true && resolvePowertrain(powertrain) === EV;
+  }
+
+  async _applyEnergyListing(powertrain, listInEnergy) {
+    const listed = this._wantsEnergyListing(powertrain, listInEnergy);
+    const batteries = capabilityPlan(resolvePowertrain(powertrain)).batteries;
+
+    try {
+      const wantedClass = listed ? 'car' : 'other';
+      if (this.getClass() !== wantedClass) {
+        this.log(`[ENERGY] Setting device class to ${wantedClass}`);
+        await this.setClass(wantedClass);
+      }
+    } catch (e) {
+      this.error('[ENERGY] Could not set the device class:', e.message);
+    }
+
+    try {
+      // An EV is exempt from Homey's battery-type list, so electricCar
+      // replaces batteries: ['OTHER'].
+      await this.setEnergy(listed ? { electricCar: true } : (batteries ? { batteries: ['OTHER'] } : {}));
+    } catch (e) {
+      this.error('[ENERGY] Could not update the energy declaration:', e.message);
+    }
+
+    if (listed && !this.hasCapability('ev_charging_state')) {
+      if (!this._homeySupportsEvChargingState()) {
+        this.log('[ENERGY] ev_charging_state needs Homey 12.4.5 or later - listed without a charging state');
+      } else {
+        try {
+          this.log('[ENERGY] Listing the car in Homey Energy - adding ev_charging_state');
+          await this.addCapability('ev_charging_state');
+        } catch (e) {
+          this.error('[ENERGY] Could not add ev_charging_state:', e.message);
+        }
+      }
+    } else if (!listed && this.hasCapability('ev_charging_state')) {
+      try {
+        this.log('[ENERGY] No longer listed in Homey Energy - removing ev_charging_state');
+        await this.removeCapability('ev_charging_state');
+      } catch (e) {
+        this.error('[ENERGY] Could not remove ev_charging_state:', e.message);
+      }
+    }
+
+    if (listed) await this._updateEvChargingState({});
+  }
+
+  _homeySupportsEvChargingState() {
+    const version = String((this.homey && this.homey.version) || '');
+    const parts = version.split(/[.-]/).slice(0, 3).map((n) => parseInt(n, 10));
+    if (parts.length < 3 || parts.some((n) => !Number.isFinite(n))) return true;
+    const [major, minor, patch] = parts;
+    if (major !== 12) return major > 12;
+    if (minor !== 4) return minor > 4;
+    return patch >= 5;
+  }
+
+  /**
+   * ev_charging_state for Homey Energy, from the connector and charging
+   * values the update just wrote (see lib/ev-charging-state.js).
+   */
+  async _updateEvChargingState(data) {
+    if (!this.hasCapability('ev_charging_state')) return;
+
+    // A partial update may carry no chargingstatus; keep the last one so a
+    // paused or discharging car is not read as merely plugged in.
+    const status = data.chargingstatus ?? data.chargingStatus;
+    if (status !== undefined && status !== null) this._lastChargingStatus = String(status);
+
+    const state = evChargingState({
+      connected: this.hasCapability('onoff_connector') ? this.getCapabilityValue('onoff_connector') : null,
+      charging: this.hasCapability('onoff_charging') ? this.getCapabilityValue('onoff_charging') : null,
+      status: this._lastChargingStatus,
+    });
+    if (state === null || state === this.getCapabilityValue('ev_charging_state')) return;
+
+    this.log(`[UPDATE] Setting EV charging state to: ${state}`);
+    await this.setCapabilityValue('ev_charging_state', state);
   }
 
   /**
@@ -1800,6 +1897,12 @@ class MercedesVehicleDevice extends Homey.Device {
         }
       } catch (e) {
         this.error('[UPDATE] Error updating connector status:', e.message);
+      }
+
+      try {
+        await this._updateEvChargingState(data);
+      } catch (e) {
+        this.error('[UPDATE] Error updating EV charging state:', e.message);
       }
 
       // Selected charge program (text)

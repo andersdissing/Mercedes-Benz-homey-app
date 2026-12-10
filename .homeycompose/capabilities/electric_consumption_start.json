@@ -3,8 +3,7 @@
   "title": {
     "en": "Trip Consumption",
     "nl": "Ritverbruik",
-    "de": "Fahrtverbrauch",
-    "no": "Gjennomsnittsforbruk fra start"
+    "de": "Fahrtverbrauch"
   },
   "units": {
     "en": "kWh/100 km"

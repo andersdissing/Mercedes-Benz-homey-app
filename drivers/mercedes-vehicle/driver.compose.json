@@ -144,6 +144,21 @@
             "de": "Zum Antrieb"
           },
           "value": "Takes effect when you save. Petrol / diesel removes the battery level, electric range and charging values and stops low-battery alerts; fuel, AdBlue and the 12 V battery stay. Their Insights history is deleted and flows using them stop working. Switching back to Electric brings them back, empty."
+        },
+        {
+          "id": "energy_ev",
+          "type": "checkbox",
+          "label": {
+            "en": "Show in Homey Energy",
+            "nl": "Tonen in Homey Energie",
+            "de": "In Homey Energie anzeigen"
+          },
+          "hint": {
+            "en": "List this car in Homey Energy as an electric vehicle, with its battery level and charging state. Only for Electric / plug-in hybrid. Requires Homey 12.4.5 or later.",
+            "nl": "Toon deze auto in Homey Energie als elektrisch voertuig, met accuniveau en laadstatus. Alleen voor Elektrisch / plug-in hybride. Vereist Homey 12.4.5 of later.",
+            "de": "Dieses Fahrzeug in Homey Energie als Elektrofahrzeug anzeigen, mit Batteriestand und Ladestatus. Nur für Elektro / Plug-in-Hybrid. Erfordert Homey 12.4.5 oder neuer."
+          },
+          "value": false
         }
       ]
     },

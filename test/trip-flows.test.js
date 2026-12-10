@@ -49,7 +49,7 @@ const fired = (device, id) => device.triggers.filter((t) => t.id === id);
 
 // --- definitions -------------------------------------------------------------
 
-test('every new card is in English and Norwegian, and only offered for cars that have the figure', () => {
+test('every new card is in English, Dutch and German, and only offered for cars that have the figure', () => {
   const expected = {
     'triggers/starter_battery_changed': 'starter_battery_level',
     'triggers/trip_ended': 'electric_consumption_start',
@@ -60,21 +60,22 @@ test('every new card is in English and Norwegian, and only offered for cars that
   for (const [file, capability] of Object.entries(expected)) {
     const [kind, id] = file.split('/');
     const def = card(kind, id);
-    assert.ok(def.title.en && def.title.no, `${id}: title en/no`);
+    assert.ok(def.title.en && def.title.nl && def.title.de, `${id}: title en/nl/de`);
+    assert.equal(def.title.no, undefined, `${id}: no stray Norwegian`);
     const deviceArg = def.args.find((a) => a.type === 'device');
     assert.equal(deviceArg.filter, `driver_id=mercedes-vehicle&capabilities=${capability}`, id);
   }
-  assert.equal(card('triggers', 'starter_battery_changed').title.no, '12 V-batteriet endret seg');
-  assert.equal(card('triggers', 'trip_ended').title.no, 'Tur avsluttet');
-  assert.deepEqual(card('triggers', 'trip_ended').tokens.map((t) => [t.name, t.type, t.title.no]), [
-    ['distance_start', 'number', 'Kjørt strekning fra start (km)'],
-    ['driving_time_start', 'number', 'Kjøretid fra start (min)'],
-    ['consumption_start', 'number', 'Gjennomsnittsforbruk fra start (kWh/100 km)'],
-    ['energy_start', 'number', 'Energi fra start (kWh)'],
-    ['average_speed_start', 'number', 'Gjennomsnittshastighet fra start (km/h)'],
+  assert.equal(card('triggers', 'starter_battery_changed').title.en, '12 V battery changed');
+  assert.equal(card('triggers', 'trip_ended').title.en, 'Trip ended');
+  assert.deepEqual(card('triggers', 'trip_ended').tokens.map((t) => [t.name, t.type, t.title.de]), [
+    ['distance_start', 'number', 'Strecke ab Start (km)'],
+    ['driving_time_start', 'number', 'Fahrzeit ab Start (min)'],
+    ['consumption_start', 'number', 'Durchschnittsverbrauch ab Start (kWh/100 km)'],
+    ['energy_start', 'number', 'Energie ab Start (kWh)'],
+    ['average_speed_start', 'number', 'Durchschnittsgeschwindigkeit ab Start (km/h)'],
   ], 'named as the car names them: the figures can cover more than one drive');
-  assert.deepEqual(card('conditions', 'starter_battery_at_least').args[1].values.map((v) => [v.id, v.label.no]), [
-    ['1', 'Grønn-gul'], ['2', 'Gul'], ['3', 'Oransje'], ['4', 'Rød'],
+  assert.deepEqual(card('conditions', 'starter_battery_at_least').args[1].values.map((v) => [v.id, v.label.de]), [
+    ['1', 'Grün-Gelb'], ['2', 'Gelb'], ['3', 'Orange'], ['4', 'Rot'],
   ]);
 });
 
@@ -118,10 +119,10 @@ test('12 V battery changed: fires on a real change, with level by severity and t
 });
 
 test('12 V battery changed: the colour is in the Homey\'s language', async () => {
-  const device = makeDevice({ language: 'no' });
+  const device = makeDevice({ language: 'de' });
   await device.updateCapabilities({ starterBatteryState: 0 });
   await device.updateCapabilities({ starterBatteryState: 4 });
-  assert.deepEqual(fired(device, 'starter_battery_changed')[0].tokens, { level: 1, colour: 'Grønn-gul' });
+  assert.deepEqual(fired(device, 'starter_battery_changed')[0].tokens, { level: 1, colour: 'Grün-Gelb' });
 });
 
 test('12 V battery changed: Dutch and German Homeys get the colour in their language too', async () => {
@@ -277,7 +278,7 @@ test('consumption and distance since reset are above: strictly above the thresho
 
 // --- languages ----------------------------------------------------------------
 
-test('the new cards and the 12 V battery are in English, Dutch, German and Norwegian', () => {
+test('the new cards and the 12 V battery are in English, Dutch and German, like the rest of the app', () => {
   const files = [
     ['flow/triggers', 'starter_battery_changed'],
     ['flow/triggers', 'trip_ended'],
@@ -292,7 +293,7 @@ test('the new cards and the 12 V battery are in English, Dutch, German and Norwe
     if (Array.isArray(node)) return node.forEach((child) => walk(child, where));
     if (!node || typeof node !== 'object') return;
     if (typeof node.en === 'string') {
-      for (const language of ['nl', 'de', 'no']) {
+      for (const language of ['nl', 'de']) {
         if (typeof node[language] !== 'string') missing.push(`${where}: "${node.en}" has no ${language}`);
       }
     }
