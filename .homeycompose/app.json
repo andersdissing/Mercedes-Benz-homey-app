@@ -1,6 +1,6 @@
 {
   "id": "com.mercedes.mbapi",
-  "version": "1.1.58",
+  "version": "1.1.59",
   "compatibility": ">=12.4.5",
   "sdk": 3,
   "platforms": [

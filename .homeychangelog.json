@@ -231,5 +231,10 @@
     "en": "Petrol and diesel cars can now be set to Petrol / diesel under Powertrain in the device settings: the battery level and charging values disappear and Homey stops raising low-battery alerts. Takes effect when you save. Electric is the default.",
     "nl": "Benzine- en dieselauto's kunnen nu op Benzine / diesel worden gezet bij Aandrijflijn in de apparaatinstellingen: accuniveau en laadwaarden verdwijnen en Homey geeft geen waarschuwingen voor een lage accu meer. Wordt toegepast zodra u opslaat. Elektrisch is de standaard.",
     "de": "Benzin- und Dieselfahrzeuge lassen sich jetzt in den Geräteeinstellungen unter Antrieb auf Benzin / Diesel stellen: Batteriestand und Ladewerte verschwinden, und Homey löst keine Warnungen wegen niedriger Batterie mehr aus. Wird beim Speichern übernommen. Elektro ist die Voreinstellung."
+  },
+  "1.1.59": {
+    "en": "Electric cars can now be shown in Homey Energy as an electric vehicle, with their state of charge and whether they are plugged in, charging or paused. Turn on 'Show in Homey Energy as an electric car' in the device settings; it is off by default. Requires Homey 12.4.5 or newer. The device is now of type Car. The few Norwegian texts have been removed until the app is fully translated.",
+    "nl": "Elektrische auto's kunnen nu in Homey Energy worden getoond als elektrisch voertuig, met de laadtoestand en of ze zijn aangesloten, laden of gepauzeerd zijn. Zet 'Tonen in Homey Energy als elektrische auto' aan in de apparaatinstellingen; dit staat standaard uit. Vereist Homey 12.4.5 of nieuwer. Het apparaat is nu van het type Auto. De enkele Noorse teksten zijn verwijderd totdat de app volledig vertaald is.",
+    "de": "Elektroautos können jetzt in Homey Energy als Elektrofahrzeug angezeigt werden, mit Ladestand und ob sie angeschlossen sind, laden oder pausieren. Aktivieren Sie 'In Homey Energy als Elektroauto anzeigen' in den Geräteeinstellungen; standardmäßig ist es aus. Erfordert Homey 12.4.5 oder neuer. Das Gerät ist jetzt vom Typ Auto. Die vereinzelten norwegischen Texte wurden entfernt, bis die App vollständig übersetzt ist."
   }
 }
