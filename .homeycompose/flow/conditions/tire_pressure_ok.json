@@ -1,4 +1,5 @@
 {
+  "id": "tire_pressure_ok",
   "icon": "/assets/icon.svg",
   "title": {
     "en": "Tire pressure is !{{OK|too low}}",

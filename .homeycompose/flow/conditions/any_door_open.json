@@ -1,4 +1,5 @@
 {
+  "id": "any_door_open",
   "icon": "/assets/icon.svg",
   "title": {
     "en": "Any door is !{{open|closed}}",

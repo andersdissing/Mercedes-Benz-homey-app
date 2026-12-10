@@ -1,4 +1,5 @@
 {
+  "id": "is_locked",
   "icon": "/assets/icon.svg",
   "title": {
     "en": "Vehicle is !{{locked|unlocked}}",

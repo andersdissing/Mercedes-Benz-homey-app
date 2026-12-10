@@ -1,4 +1,5 @@
 {
+  "id": "windows_closed",
   "icon": "/assets/icon.svg",
   "title": {
     "en": "All windows are !{{closed|open}}",

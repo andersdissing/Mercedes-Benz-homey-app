@@ -1,4 +1,5 @@
 {
+  "id": "is_connector_connected",
   "icon": "/assets/icon.svg",
   "title": {
     "en": "Connector is !{{connected|not connected}}",
