@@ -3,7 +3,8 @@
   "title": {
     "en": "Connector Status",
     "nl": "Connectorstatus",
-    "de": "Anschlussstatus"
+    "de": "Anschlussstatus",
+    "fr": "État du câble"
   },
   "getable": true,
   "setable": false,

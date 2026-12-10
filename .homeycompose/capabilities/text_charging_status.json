@@ -3,7 +3,8 @@
   "title": {
     "en": "Charging Status",
     "nl": "Laadstatus",
-    "de": "Ladestatus"
+    "de": "Ladestatus",
+    "fr": "État de la recharge"
   },
   "getable": true,
   "setable": false,

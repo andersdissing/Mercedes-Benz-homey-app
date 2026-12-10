@@ -3,7 +3,8 @@
   "title": {
     "en": "Window, Front Left",
     "nl": "Raam, Links Voor",
-    "de": "Fenster, Vorne Links"
+    "de": "Fenster, Vorne Links",
+    "fr": "Vitre avant gauche"
   },
   "getable": true,
   "setable": false,

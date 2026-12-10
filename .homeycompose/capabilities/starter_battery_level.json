@@ -3,7 +3,8 @@
   "title": {
     "en": "12 V battery level",
     "nl": "12V-accuniveau",
-    "de": "12V-Batteriestufe"
+    "de": "12V-Batteriestufe",
+    "fr": "Niveau de la batterie 12 V"
   },
   "decimals": 0,
   "min": 0,

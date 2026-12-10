@@ -3,7 +3,8 @@
   "title": {
     "en": "Last Geofence Time",
     "nl": "Laatste Geofence Tijd",
-    "de": "Letzte Geofence Zeit"
+    "de": "Letzte Geofence Zeit",
+    "fr": "Heure du dernier géorepérage"
   },
   "getable": true,
   "setable": false,

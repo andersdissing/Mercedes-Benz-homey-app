@@ -3,7 +3,8 @@
   "title": {
     "en": "Sunroof Status",
     "nl": "Schuifdak Status",
-    "de": "Schiebedach Status"
+    "de": "Schiebedach Status",
+    "fr": "État du toit ouvrant"
   },
   "getable": true,
   "setable": false,

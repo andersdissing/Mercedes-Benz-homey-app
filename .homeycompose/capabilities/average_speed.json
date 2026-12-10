@@ -3,7 +3,8 @@
   "title": {
     "en": "Average Speed",
     "nl": "Gemiddelde Snelheid",
-    "de": "Durchschnittsgeschwindigkeit"
+    "de": "Durchschnittsgeschwindigkeit",
+    "fr": "Vitesse moyenne"
   },
   "units": {
     "en": "km/h"

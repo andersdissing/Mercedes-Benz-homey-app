@@ -3,7 +3,8 @@
   "title": {
     "en": "Battery Temperature",
     "nl": "Batterijtemperatuur",
-    "de": "Batterietemperatur"
+    "de": "Batterietemperatur",
+    "fr": "Température de la batterie"
   },
   "units": {
     "en": "°C"

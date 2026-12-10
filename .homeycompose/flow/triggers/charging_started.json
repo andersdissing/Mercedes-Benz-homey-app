@@ -3,7 +3,8 @@
   "title": {
     "en": "Charging started",
     "nl": "Opladen gestart",
-    "de": "Laden gestartet"
+    "de": "Laden gestartet",
+    "fr": "Recharge démarrée"
   },
   "args": [
     {
@@ -19,7 +20,8 @@
       "title": {
         "en": "Charging power",
         "nl": "Laadvermogen",
-        "de": "Ladeleistung"
+        "de": "Ladeleistung",
+        "fr": "Puissance de recharge"
       },
       "example": 11
     }

@@ -3,12 +3,14 @@
   "title": {
     "en": "Open windows",
     "nl": "Open ramen",
-    "de": "Fenster öffnen"
+    "de": "Fenster öffnen",
+    "fr": "Ouvrir les vitres"
   },
   "hint": {
     "en": "Requires PIN to be configured in device settings",
     "nl": "Vereist dat PIN is geconfigureerd in apparaatinstellingen",
-    "de": "Erfordert PIN-Konfiguration in den Geräteeinstellungen"
+    "de": "Erfordert PIN-Konfiguration in den Geräteeinstellungen",
+    "fr": "Nécessite le code PIN dans les réglages de l'appareil"
   },
   "args": [
     {

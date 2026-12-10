@@ -3,12 +3,14 @@
   "title": {
     "en": "Charge Power",
     "nl": "Laadvermogen",
-    "de": "Ladeleistung"
+    "de": "Ladeleistung",
+    "fr": "Puissance de recharge"
   },
   "label": {
     "en": "Charge Power",
     "nl": "Laadvermogen",
-    "de": "Ladeleistung"
+    "de": "Ladeleistung",
+    "fr": "Puissance de recharge"
   },
   "units": {
     "en": "kW"

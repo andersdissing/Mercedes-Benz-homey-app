@@ -3,12 +3,14 @@
   "title": {
     "en": "Electric Range",
     "nl": "Elektrisch Bereik",
-    "de": "Elektrische Reichweite"
+    "de": "Elektrische Reichweite",
+    "fr": "Autonomie électrique"
   },
   "label": {
     "en": "Range (EV)",
     "nl": "Bereik (EV)",
-    "de": "Reichweite (EV)"
+    "de": "Reichweite (EV)",
+    "fr": "Autonomie (élec.)"
   },
   "units": {
     "en": "km"

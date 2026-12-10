@@ -3,12 +3,14 @@
   "title": {
     "en": "AdBlue Level",
     "nl": "AdBlue Niveau",
-    "de": "AdBlue Füllstand"
+    "de": "AdBlue Füllstand",
+    "fr": "Niveau d'AdBlue"
   },
   "label": {
     "en": "AdBlue",
     "nl": "AdBlue",
-    "de": "AdBlue"
+    "de": "AdBlue",
+    "fr": "AdBlue"
   },
   "units": {
     "en": "%"

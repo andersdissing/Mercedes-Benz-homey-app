@@ -3,7 +3,8 @@
   "title": {
     "en": "Charge Program",
     "nl": "Laadprogramma",
-    "de": "Ladeprogramm"
+    "de": "Ladeprogramm",
+    "fr": "Programme de charge"
   },
   "getable": true,
   "setable": false,

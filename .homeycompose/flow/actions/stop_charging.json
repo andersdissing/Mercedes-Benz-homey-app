@@ -4,7 +4,8 @@
   "title": {
     "en": "Pause charging",
     "nl": "Pauzeer opladen",
-    "de": "Laden pausieren"
+    "de": "Laden pausieren",
+    "fr": "Mettre la recharge en pause"
   },
   "args": [
     {

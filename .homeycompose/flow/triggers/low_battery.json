@@ -3,7 +3,8 @@
   "title": {
     "en": "Battery is low",
     "nl": "Batterij is laag",
-    "de": "Batterie ist niedrig"
+    "de": "Batterie ist niedrig",
+    "fr": "La batterie est faible"
   },
   "args": [
     {
@@ -19,7 +20,8 @@
       "title": {
         "en": "Battery level",
         "nl": "Batterijniveau",
-        "de": "Batteriestand"
+        "de": "Batteriestand",
+        "fr": "Niveau de batterie"
       },
       "example": 15
     }

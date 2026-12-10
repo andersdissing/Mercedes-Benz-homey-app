@@ -3,7 +3,8 @@
   "title": {
     "en": "Trip Distance",
     "nl": "Ritafstand",
-    "de": "Fahrtstrecke"
+    "de": "Fahrtstrecke",
+    "fr": "Distance du trajet"
   },
   "units": {
     "en": "km"

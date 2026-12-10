@@ -3,7 +3,8 @@
   "title": {
     "en": "Connector Connected",
     "nl": "Connector aangesloten",
-    "de": "Stecker verbunden"
+    "de": "Stecker verbunden",
+    "fr": "Câble branché"
   },
   "getable": true,
   "setable": false,

@@ -2,17 +2,20 @@
   "title": {
     "en": "Configure seat heating",
     "nl": "Stoelverwarming instellen",
-    "de": "Sitzheizung konfigurieren"
+    "de": "Sitzheizung konfigurieren",
+    "fr": "Régler le chauffage des sièges"
   },
   "titleFormatted": {
     "en": "Configure seat heating (FL: [[front_left]], FR: [[front_right]], RL: [[rear_left]], RR: [[rear_right]])",
     "nl": "Stoelverwarming instellen (LV: [[front_left]], RV: [[front_right]], LA: [[rear_left]], RA: [[rear_right]])",
-    "de": "Sitzheizung konfigurieren (VL: [[front_left]], VR: [[front_right]], HL: [[rear_left]], HR: [[rear_right]])"
+    "de": "Sitzheizung konfigurieren (VL: [[front_left]], VR: [[front_right]], HL: [[rear_left]], HR: [[rear_right]])",
+    "fr": "Régler le chauffage des sièges (AvG : [[front_left]], AvD : [[front_right]], ArG : [[rear_left]], ArD : [[rear_right]])"
   },
   "hint": {
     "en": "Enables or disables seat heating for each seat during preconditioning.",
     "nl": "Schakelt stoelverwarming voor elke stoel in of uit tijdens voorklimatisering.",
-    "de": "Aktiviert oder deaktiviert die Sitzheizung für jeden Sitz während der Vorklimatisierung."
+    "de": "Aktiviert oder deaktiviert die Sitzheizung für jeden Sitz während der Vorklimatisierung.",
+    "fr": "Active ou désactive le chauffage de chaque siège pendant le préconditionnement."
   },
   "args": [
     {
@@ -26,7 +29,8 @@
       "title": {
         "en": "Front left",
         "nl": "Linksvoor",
-        "de": "Vorne links"
+        "de": "Vorne links",
+        "fr": "Avant gauche"
       }
     },
     {
@@ -35,7 +39,8 @@
       "title": {
         "en": "Front right",
         "nl": "Rechtsvoor",
-        "de": "Vorne rechts"
+        "de": "Vorne rechts",
+        "fr": "Avant droit"
       }
     },
     {
@@ -44,7 +49,8 @@
       "title": {
         "en": "Rear left",
         "nl": "Linksachter",
-        "de": "Hinten links"
+        "de": "Hinten links",
+        "fr": "Arrière gauche"
       }
     },
     {
@@ -53,7 +59,8 @@
       "title": {
         "en": "Rear right",
         "nl": "Rechtsachter",
-        "de": "Hinten rechts"
+        "de": "Hinten rechts",
+        "fr": "Arrière droit"
       }
     }
   ]

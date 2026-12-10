@@ -2,12 +2,14 @@
   "title": {
     "en": "Start preconditioning",
     "nl": "Start voorklimatisering",
-    "de": "Vorklimatisierung starten"
+    "de": "Vorklimatisierung starten",
+    "fr": "Démarrer le préconditionnement"
   },
   "hint": {
     "en": "Starts the electric climate control (preconditioning) for the vehicle. Works best when plugged in.",
     "nl": "Start de elektrische klimaatregeling (voorklimatisering) voor het voertuig. Werkt het beste wanneer aangesloten.",
-    "de": "Startet die elektrische Klimaanlage (Vorklimatisierung) für das Fahrzeug. Funktioniert am besten bei angeschlossenem Ladekabel."
+    "de": "Startet die elektrische Klimaanlage (Vorklimatisierung) für das Fahrzeug. Funktioniert am besten bei angeschlossenem Ladekabel.",
+    "fr": "Démarre la climatisation électrique (préconditionnement) du véhicule. Fonctionne mieux quand il est branché."
   },
   "args": [
     {

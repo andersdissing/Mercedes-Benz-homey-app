@@ -3,7 +3,8 @@
   "title": {
     "en": "Last Geofence Event",
     "nl": "Laatste Geofence Event",
-    "de": "Letztes Geofence Ereignis"
+    "de": "Letztes Geofence Ereignis",
+    "fr": "Dernier événement de géorepérage"
   },
   "getable": true,
   "setable": false,

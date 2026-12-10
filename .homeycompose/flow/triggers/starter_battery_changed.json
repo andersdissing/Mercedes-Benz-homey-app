@@ -3,12 +3,14 @@
   "title": {
     "en": "12 V battery changed",
     "nl": "12V-accu veranderd",
-    "de": "12V-Batterie geändert"
+    "de": "12V-Batterie geändert",
+    "fr": "La batterie 12 V a changé"
   },
   "hint": {
     "en": "Fires when the car's rating of its 12 V battery changes. Level by severity: green 0, green-yellow 1, yellow 2, orange 3, red 4.",
     "nl": "Wordt geactiveerd wanneer de beoordeling van de 12V-accu door de auto verandert. Niveau naar ernst: groen 0, groen-geel 1, geel 2, oranje 3, rood 4.",
-    "de": "Wird ausgelöst, wenn sich die Bewertung der 12V-Batterie durch das Fahrzeug ändert. Stufe nach Schweregrad: grün 0, grün-gelb 1, gelb 2, orange 3, rot 4."
+    "de": "Wird ausgelöst, wenn sich die Bewertung der 12V-Batterie durch das Fahrzeug ändert. Stufe nach Schweregrad: grün 0, grün-gelb 1, gelb 2, orange 3, rot 4.",
+    "fr": "Se déclenche quand l'évaluation de la batterie 12 V par la voiture change. Niveau par gravité : vert 0, vert-jaune 1, jaune 2, orange 3, rouge 4."
   },
   "args": [
     {
@@ -24,7 +26,8 @@
       "title": {
         "en": "Level (0-4)",
         "nl": "Niveau (0-4)",
-        "de": "Stufe (0-4)"
+        "de": "Stufe (0-4)",
+        "fr": "Niveau (0-4)"
       },
       "example": 2
     },
@@ -34,12 +37,14 @@
       "title": {
         "en": "Colour",
         "nl": "Kleur",
-        "de": "Farbe"
+        "de": "Farbe",
+        "fr": "Couleur"
       },
       "example": {
         "en": "Yellow",
         "nl": "Geel",
-        "de": "Gelb"
+        "de": "Gelb",
+        "fr": "Jaune"
       }
     }
   ]

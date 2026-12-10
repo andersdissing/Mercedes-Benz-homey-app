@@ -3,7 +3,8 @@
   "title": {
     "en": "A window was closed",
     "nl": "Een raam is gesloten",
-    "de": "Ein Fenster wurde geschlossen"
+    "de": "Ein Fenster wurde geschlossen",
+    "fr": "Une vitre a été fermée"
   },
   "args": [
     {
@@ -19,7 +20,8 @@
       "title": {
         "en": "Window",
         "nl": "Raam",
-        "de": "Fenster"
+        "de": "Fenster",
+        "fr": "Vitre"
       },
       "example": "front_left"
     }

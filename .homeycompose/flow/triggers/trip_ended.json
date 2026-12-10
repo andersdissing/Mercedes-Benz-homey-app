@@ -3,12 +3,14 @@
   "title": {
     "en": "Trip ended",
     "nl": "Rit beëindigd",
-    "de": "Fahrt beendet"
+    "de": "Fahrt beendet",
+    "fr": "Trajet terminé"
   },
   "hint": {
     "en": "Fires when the ignition is switched off after a drive, once the car has sent its final figures (at most 3 minutes later, with the latest figures it has). The tags are the car's own \"from start\" figures, which can cover more than one drive if the car has not reset them in between. Trips under 2 km, and consumption shown as 99.9, are skipped.",
     "nl": "Wordt geactiveerd wanneer het contact na een rit wordt uitgeschakeld, zodra de auto zijn laatste waarden heeft verzonden (uiterlijk 3 minuten later, met de laatste waarden die hij heeft). De tags zijn de eigen \"vanaf start\"-waarden van de auto, die meer dan één rit kunnen omvatten als de auto ze tussendoor niet heeft gereset. Ritten korter dan 2 km en een verbruik van 99,9 worden overgeslagen.",
-    "de": "Wird ausgelöst, wenn die Zündung nach einer Fahrt ausgeschaltet wird, sobald das Fahrzeug seine letzten Werte gesendet hat (spätestens 3 Minuten danach, mit den letzten Werten, die es hat). Die Tags sind die eigenen \"ab Start\"-Werte des Fahrzeugs, die mehr als eine Fahrt umfassen können, wenn das Fahrzeug sie zwischendurch nicht zurückgesetzt hat. Fahrten unter 2 km und ein Verbrauch von 99,9 werden übersprungen."
+    "de": "Wird ausgelöst, wenn die Zündung nach einer Fahrt ausgeschaltet wird, sobald das Fahrzeug seine letzten Werte gesendet hat (spätestens 3 Minuten danach, mit den letzten Werten, die es hat). Die Tags sind die eigenen \"ab Start\"-Werte des Fahrzeugs, die mehr als eine Fahrt umfassen können, wenn das Fahrzeug sie zwischendurch nicht zurückgesetzt hat. Fahrten unter 2 km und ein Verbrauch von 99,9 werden übersprungen.",
+    "fr": "Se déclenche quand le contact est coupé après un trajet, une fois que la voiture a envoyé ses chiffres finaux (au plus 3 minutes après, avec les derniers chiffres disponibles). Les variables sont les chiffres « depuis le départ » de la voiture, qui peuvent couvrir plusieurs trajets si la voiture ne les a pas remis à zéro entre-temps. Les trajets de moins de 2 km et les consommations affichées à 99,9 sont ignorés."
   },
   "args": [
     {
@@ -24,7 +26,8 @@
       "title": {
         "en": "Distance from start (km)",
         "nl": "Afstand vanaf start (km)",
-        "de": "Strecke ab Start (km)"
+        "de": "Strecke ab Start (km)",
+        "fr": "Distance depuis le départ (km)"
       },
       "example": 52.5
     },
@@ -34,7 +37,8 @@
       "title": {
         "en": "Driving time from start (min)",
         "nl": "Rijtijd vanaf start (min)",
-        "de": "Fahrzeit ab Start (min)"
+        "de": "Fahrzeit ab Start (min)",
+        "fr": "Temps de conduite depuis le départ (min)"
       },
       "example": 101
     },
@@ -44,7 +48,8 @@
       "title": {
         "en": "Average consumption from start (kWh/100 km)",
         "nl": "Gemiddeld verbruik vanaf start (kWh/100 km)",
-        "de": "Durchschnittsverbrauch ab Start (kWh/100 km)"
+        "de": "Durchschnittsverbrauch ab Start (kWh/100 km)",
+        "fr": "Consommation moyenne depuis le départ (kWh/100 km)"
       },
       "example": 21.5
     },
@@ -54,7 +59,8 @@
       "title": {
         "en": "Energy from start (kWh)",
         "nl": "Energie vanaf start (kWh)",
-        "de": "Energie ab Start (kWh)"
+        "de": "Energie ab Start (kWh)",
+        "fr": "Énergie depuis le départ (kWh)"
       },
       "example": 11.29
     },
@@ -64,7 +70,8 @@
       "title": {
         "en": "Average speed from start (km/h)",
         "nl": "Gemiddelde snelheid vanaf start (km/h)",
-        "de": "Durchschnittsgeschwindigkeit ab Start (km/h)"
+        "de": "Durchschnittsgeschwindigkeit ab Start (km/h)",
+        "fr": "Vitesse moyenne depuis le départ (km/h)"
       },
       "example": 31
     }

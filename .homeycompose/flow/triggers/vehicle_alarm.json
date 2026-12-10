@@ -3,7 +3,8 @@
   "title": {
     "en": "Vehicle alarm triggered",
     "nl": "Voertuigalarm geactiveerd",
-    "de": "Fahrzeugalarm ausgelöst"
+    "de": "Fahrzeugalarm ausgelöst",
+    "fr": "L'alarme du véhicule s'est déclenchée"
   },
   "args": [
     {
@@ -19,7 +20,8 @@
       "title": {
         "en": "Reason",
         "nl": "Reden",
-        "de": "Grund"
+        "de": "Grund",
+        "fr": "Raison"
       },
       "example": "DOOR_FRONT_LEFT"
     }

@@ -3,17 +3,20 @@
   "title": {
     "en": "Vehicle !{{is|is not}} in geofence zone ...",
     "nl": "Voertuig !{{is|is niet}} in geofence zone ...",
-    "de": "Fahrzeug !{{ist|ist nicht}} in Geofence-Zone ..."
+    "de": "Fahrzeug !{{ist|ist nicht}} in Geofence-Zone ...",
+    "fr": "Le véhicule !{{est|n'est pas}} dans la zone de géorepérage ..."
   },
   "titleFormatted": {
     "en": "Vehicle !{{is|is not}} in geofence zone [[zone_name]]",
     "nl": "Voertuig !{{is|is niet}} in geofence zone [[zone_name]]",
-    "de": "Fahrzeug !{{ist|ist nicht}} in Geofence-Zone [[zone_name]]"
+    "de": "Fahrzeug !{{ist|ist nicht}} in Geofence-Zone [[zone_name]]",
+    "fr": "Le véhicule !{{est|n'est pas}} dans la zone de géorepérage [[zone_name]]"
   },
   "hint": {
     "en": "This card checks if the vehicle is currently inside a specified geofence zone.",
     "nl": "Deze kaart controleert of het voertuig zich momenteel in een opgegeven geofence zone bevindt.",
-    "de": "Diese Karte prüft, ob das Fahrzeug sich gerade in einer bestimmten Geofence-Zone befindet."
+    "de": "Diese Karte prüft, ob das Fahrzeug sich gerade in einer bestimmten Geofence-Zone befindet.",
+    "fr": "Cette carte vérifie si le véhicule se trouve actuellement dans une zone de géorepérage donnée."
   },
   "args": [
     {
@@ -27,12 +30,14 @@
       "title": {
         "en": "Zone name",
         "nl": "Zone naam",
-        "de": "Zonenname"
+        "de": "Zonenname",
+        "fr": "Nom de la zone"
       },
       "placeholder": {
         "en": "Home",
         "nl": "Thuis",
-        "de": "Zuhause"
+        "de": "Zuhause",
+        "fr": "Domicile"
       }
     }
   ]

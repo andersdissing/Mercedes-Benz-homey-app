@@ -3,7 +3,8 @@
   "title": {
     "en": "Driving Time",
     "nl": "Rijtijd",
-    "de": "Fahrzeit"
+    "de": "Fahrzeit",
+    "fr": "Temps de conduite"
   },
   "units": {
     "en": "min"

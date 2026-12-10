@@ -3,12 +3,14 @@
   "title": {
     "en": "Vehicle command failed",
     "nl": "Voertuigopdracht mislukt",
-    "de": "Fahrzeugbefehl fehlgeschlagen"
+    "de": "Fahrzeugbefehl fehlgeschlagen",
+    "fr": "Échec d'une commande du véhicule"
   },
   "hint": {
     "en": "Triggers when the car reports that a command did not complete. Mercedes confirms this about 12 seconds after the command is sent, which is after the action card has already finished, so this is how a late failure becomes visible.",
     "nl": "Wordt geactiveerd wanneer de auto meldt dat een opdracht niet is voltooid. Mercedes bevestigt dit ongeveer 12 seconden na verzending, nadat de actiekaart al klaar is.",
-    "de": "Wird ausgelöst, wenn das Fahrzeug meldet, dass ein Befehl nicht ausgeführt wurde. Mercedes bestätigt dies etwa 12 Sekunden nach dem Senden, also nachdem die Aktionskarte bereits beendet ist."
+    "de": "Wird ausgelöst, wenn das Fahrzeug meldet, dass ein Befehl nicht ausgeführt wurde. Mercedes bestätigt dies etwa 12 Sekunden nach dem Senden, also nachdem die Aktionskarte bereits beendet ist.",
+    "fr": "Se déclenche quand la voiture signale qu'une commande n'a pas abouti. Mercedes le confirme environ 12 secondes après l'envoi, une fois la carte d'action déjà terminée : c'est ainsi qu'un échec tardif devient visible."
   },
   "args": [
     {
@@ -24,7 +26,8 @@
       "title": {
         "en": "Command",
         "nl": "Opdracht",
-        "de": "Befehl"
+        "de": "Befehl",
+        "fr": "Commande"
       },
       "example": "windowsClose"
     },
@@ -34,7 +37,8 @@
       "title": {
         "en": "Reason",
         "nl": "Reden",
-        "de": "Grund"
+        "de": "Grund",
+        "fr": "Raison"
       },
       "example": "CMD_TIMEOUT"
     }

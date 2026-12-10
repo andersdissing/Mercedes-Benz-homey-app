@@ -166,3 +166,20 @@ test('no Norwegian left over in the manifest', () => {
   const text = JSON.stringify(require('../app.json'));
   assert.equal(/"no":/.test(text), false);
 });
+
+test('every translated text in the manifest is also in French', () => {
+  const missing = [];
+  const walk = (o) => {
+    if (Array.isArray(o)) return o.forEach(walk);
+    if (!o || typeof o !== 'object') return;
+    if (typeof o.en === 'string' && ('nl' in o || 'de' in o) && !o.fr) missing.push(o.en);
+    Object.values(o).forEach(walk);
+  };
+  walk(require('../app.json'));
+  assert.deepEqual(missing, []);
+});
+
+test('French locale has every key the English one has', () => {
+  const keys = (o, p = '') => Object.entries(o).flatMap(([k, v]) => (v && typeof v === 'object' ? keys(v, `${p}${k}.`) : [`${p}${k}`]));
+  assert.deepEqual(keys(require('../locales/fr.json')).sort(), keys(require('../locales/en.json')).sort());
+});

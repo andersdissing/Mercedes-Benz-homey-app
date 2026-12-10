@@ -3,7 +3,8 @@
   "title": {
     "en": "12 V battery",
     "nl": "12V-accu",
-    "de": "12V-Batterie"
+    "de": "12V-Batterie",
+    "fr": "Batterie 12 V"
   },
   "values": [
     {
@@ -11,7 +12,8 @@
       "title": {
         "en": "Green",
         "nl": "Groen",
-        "de": "Grün"
+        "de": "Grün",
+        "fr": "Vert"
       }
     },
     {
@@ -19,7 +21,8 @@
       "title": {
         "en": "Yellow",
         "nl": "Geel",
-        "de": "Gelb"
+        "de": "Gelb",
+        "fr": "Jaune"
       }
     },
     {
@@ -27,7 +30,8 @@
       "title": {
         "en": "Red",
         "nl": "Rood",
-        "de": "Rot"
+        "de": "Rot",
+        "fr": "Rouge"
       }
     },
     {
@@ -35,7 +39,8 @@
       "title": {
         "en": "Orange",
         "nl": "Oranje",
-        "de": "Orange"
+        "de": "Orange",
+        "fr": "Orange"
       }
     },
     {
@@ -43,7 +48,8 @@
       "title": {
         "en": "Green-Yellow",
         "nl": "Groen-geel",
-        "de": "Grün-Gelb"
+        "de": "Grün-Gelb",
+        "fr": "Vert-jaune"
       }
     }
   ],

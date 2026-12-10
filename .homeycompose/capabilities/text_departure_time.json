@@ -3,7 +3,8 @@
   "title": {
     "en": "Departure Time",
     "nl": "Vertrektijd",
-    "de": "Abfahrtszeit"
+    "de": "Abfahrtszeit",
+    "fr": "Heure de départ"
   },
   "getable": true,
   "setable": false,
