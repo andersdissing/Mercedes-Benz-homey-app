@@ -2,17 +2,20 @@
   "title": {
     "en": "Tilt sunroof",
     "nl": "Kantel schuifdak",
-    "de": "Schiebedach kippen"
+    "de": "Schiebedach kippen",
+    "fr": "Entrouvrir le toit ouvrant"
   },
   "titleFormatted": {
     "en": "Tilt the sunroof",
     "nl": "Kantel het schuifdak",
-    "de": "Schiebedach kippen"
+    "de": "Schiebedach kippen",
+    "fr": "Entrouvrir le toit ouvrant"
   },
   "hint": {
     "en": "Tilts/lifts the sunroof for ventilation.",
     "nl": "Kantelt het schuifdak voor ventilatie.",
-    "de": "Kippt das Schiebedach zur Belüftung."
+    "de": "Kippt das Schiebedach zur Belüftung.",
+    "fr": "Entrouvre le toit ouvrant pour aérer."
   },
   "args": [
     {

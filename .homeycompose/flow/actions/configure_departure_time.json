@@ -2,17 +2,20 @@
   "title": {
     "en": "Set departure time",
     "nl": "Stel vertrektijd in",
-    "de": "Abfahrtszeit einstellen"
+    "de": "Abfahrtszeit einstellen",
+    "fr": "Régler l'heure de départ"
   },
   "titleFormatted": {
     "en": "Set departure time to [[hour]]:[[minute]] ([[mode]])",
     "nl": "Stel vertrektijd in op [[hour]]:[[minute]] ([[mode]])",
-    "de": "Abfahrtszeit auf [[hour]]:[[minute]] einstellen ([[mode]])"
+    "de": "Abfahrtszeit auf [[hour]]:[[minute]] einstellen ([[mode]])",
+    "fr": "Régler l'heure de départ à [[hour]]:[[minute]] ([[mode]])"
   },
   "hint": {
     "en": "Configures the departure time for preconditioning. The vehicle will be ready at this time.",
     "nl": "Configureert de vertrektijd voor voorklimatisering. Het voertuig is klaar op dit tijdstip.",
-    "de": "Konfiguriert die Abfahrtszeit für die Vorklimatisierung. Das Fahrzeug ist zu diesem Zeitpunkt bereit."
+    "de": "Konfiguriert die Abfahrtszeit für die Vorklimatisierung. Das Fahrzeug ist zu diesem Zeitpunkt bereit.",
+    "fr": "Règle l'heure de départ pour le préconditionnement. Le véhicule sera prêt à cette heure."
   },
   "args": [
     {
@@ -26,7 +29,8 @@
       "title": {
         "en": "Hour",
         "nl": "Uur",
-        "de": "Stunde"
+        "de": "Stunde",
+        "fr": "Heure"
       },
       "min": 0,
       "max": 23,
@@ -38,7 +42,8 @@
       "title": {
         "en": "Minute",
         "nl": "Minuut",
-        "de": "Minute"
+        "de": "Minute",
+        "fr": "Minute"
       },
       "min": 0,
       "max": 59,
@@ -50,7 +55,8 @@
       "title": {
         "en": "Mode",
         "nl": "Modus",
-        "de": "Modus"
+        "de": "Modus",
+        "fr": "Mode"
       },
       "values": [
         {
@@ -58,7 +64,8 @@
           "label": {
             "en": "Disabled",
             "nl": "Uitgeschakeld",
-            "de": "Deaktiviert"
+            "de": "Deaktiviert",
+            "fr": "Désactivé"
           }
         },
         {
@@ -66,7 +73,8 @@
           "label": {
             "en": "Single use",
             "nl": "Eenmalig",
-            "de": "Einmalig"
+            "de": "Einmalig",
+            "fr": "Une seule fois"
           }
         },
         {
@@ -74,7 +82,8 @@
           "label": {
             "en": "Weekly",
             "nl": "Wekelijks",
-            "de": "Wöchentlich"
+            "de": "Wöchentlich",
+            "fr": "Chaque semaine"
           }
         }
       ]

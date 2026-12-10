@@ -3,7 +3,8 @@
   "title": {
     "en": "Charging",
     "nl": "Opladen",
-    "de": "Laden"
+    "de": "Laden",
+    "fr": "En charge"
   },
   "getable": true,
   "setable": true,

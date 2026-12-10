@@ -3,7 +3,8 @@
   "title": {
     "en": "Parking Brake",
     "nl": "Handrem",
-    "de": "Feststellbremse"
+    "de": "Feststellbremse",
+    "fr": "Frein de stationnement"
   },
   "getable": true,
   "setable": false,

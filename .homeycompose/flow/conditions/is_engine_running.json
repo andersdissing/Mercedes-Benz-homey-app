@@ -3,17 +3,20 @@
   "title": {
     "en": "Engine is !{{running|stopped}}",
     "nl": "Motor is !{{aan|uit}}",
-    "de": "Motor ist !{{an|aus}}"
+    "de": "Motor ist !{{an|aus}}",
+    "fr": "Le moteur !{{tourne|est arrêté}}"
   },
   "titleFormatted": {
     "en": "Engine is !{{running|stopped}}",
     "nl": "Motor is !{{aan|uit}}",
-    "de": "Motor ist !{{an|aus}}"
+    "de": "Motor ist !{{an|aus}}",
+    "fr": "Le moteur !{{tourne|est arrêté}}"
   },
   "hint": {
     "en": "This card checks if the vehicle engine is running.",
     "nl": "Deze kaart controleert of de motor van het voertuig draait.",
-    "de": "Diese Karte prüft, ob der Fahrzeugmotor läuft."
+    "de": "Diese Karte prüft, ob der Fahrzeugmotor läuft.",
+    "fr": "Cette carte vérifie si le moteur du véhicule tourne."
   },
   "args": [
     {

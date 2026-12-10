@@ -1,0 +1,29 @@
+{
+  "pair": {
+    "login_failed": "Échec de la connexion. Vérifiez vos identifiants et réessayez.",
+    "fetch_vehicles_failed": "Impossible de récupérer les véhicules. Veuillez réessayer.",
+    "no_vehicles_found": "Aucun véhicule trouvé dans la région __region__. Vérifiez que la région correspond à celle où votre compte Mercedes me a été créé, et que ce compte est administrateur / propriétaire du véhicule.",
+    "vehicles_region_mismatch": "Connexion réussie, mais la recherche des véhicules a échoué pour la région __region__. Votre compte Mercedes me est peut-être enregistré dans une autre région : réessayez en choisissant la bonne région.",
+    "login_credentials": {
+      "title": "Se connecter à Mercedes me",
+      "username": "E-mail",
+      "password": "Mot de passe",
+      "region": "Région",
+      "region_hint": "Choisissez la région où votre compte Mercedes me a été créé - elle peut différer de celle où vous habitez.",
+      "region_europe": "Europe",
+      "region_north_america": "Amérique du Nord",
+      "region_asia_pacific": "Asie-Pacifique",
+      "region_china": "Chine",
+      "submit": "Se connecter"
+    }
+  },
+  "error": {
+    "auth_failed": "Échec de l'authentification. Veuillez rajouter l'appareil.",
+    "pin_required": "Le code PIN de sécurité est nécessaire pour cette opération. Renseignez-le dans les réglages de l'appareil.",
+    "lock_failed": "Impossible de changer l'état du verrouillage. Veuillez réessayer.",
+    "engine_control_failed": "Impossible de piloter le moteur. Vérifiez que le code PIN est renseigné et que le véhicule prend en charge le démarrage à distance.",
+    "climate_control_failed": "Impossible de piloter la climatisation. Veuillez réessayer.",
+    "charging_control_failed": "Impossible de piloter la recharge. Veuillez réessayer.",
+    "flash_lights_failed": "Impossible de faire clignoter les feux. Veuillez réessayer."
+  }
+}

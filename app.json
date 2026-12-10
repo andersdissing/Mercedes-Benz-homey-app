@@ -1,7 +1,7 @@
 {
   "_comment": "This file is generated. Please edit .homeycompose/app.json instead.",
   "id": "com.mercedes.mbapi",
-  "version": "1.1.58",
+  "version": "1.1.59",
   "compatibility": ">=12.3.0",
   "sdk": 3,
   "platforms": [
@@ -10,12 +10,14 @@
   "name": {
     "en": "Mercedes-Benz",
     "nl": "Mercedes-Benz",
-    "de": "Mercedes-Benz"
+    "de": "Mercedes-Benz",
+    "fr": "Mercedes-Benz"
   },
   "description": {
     "en": "Stay connected to your Mercedes-Benz, wherever you are",
     "nl": "Blijf verbonden met je Mercedes-Benz, waar je ook bent",
-    "de": "Bleiben Sie mit Ihrem Mercedes-Benz verbunden, wo auch immer Sie sind"
+    "de": "Bleiben Sie mit Ihrem Mercedes-Benz verbunden, wo auch immer Sie sind",
+    "fr": "Restez connecté à votre Mercedes-Benz, où que vous soyez"
   },
   "category": [
     "appliances"
@@ -25,7 +27,8 @@
       "name": {
         "en": "Car Status",
         "nl": "Auto Status",
-        "de": "Fahrzeugstatus"
+        "de": "Fahrzeugstatus",
+        "fr": "État de la voiture"
       },
       "height": 160,
       "devices": {
@@ -124,7 +127,8 @@
         "title": {
           "en": "Charging completed",
           "nl": "Opladen voltooid",
-          "de": "Laden abgeschlossen"
+          "de": "Laden abgeschlossen",
+          "fr": "Recharge terminée"
         },
         "args": [
           {
@@ -140,7 +144,8 @@
             "title": {
               "en": "Battery level",
               "nl": "Batterijniveau",
-              "de": "Batteriestand"
+              "de": "Batteriestand",
+              "fr": "Niveau de batterie"
             },
             "example": 100
           }
@@ -151,7 +156,8 @@
         "title": {
           "en": "Charging started",
           "nl": "Opladen gestart",
-          "de": "Laden gestartet"
+          "de": "Laden gestartet",
+          "fr": "Recharge démarrée"
         },
         "args": [
           {
@@ -167,7 +173,8 @@
             "title": {
               "en": "Charging power",
               "nl": "Laadvermogen",
-              "de": "Ladeleistung"
+              "de": "Ladeleistung",
+              "fr": "Puissance de recharge"
             },
             "example": 11
           }
@@ -178,7 +185,8 @@
         "title": {
           "en": "Charging stopped",
           "nl": "Opladen gestopt",
-          "de": "Laden gestoppt"
+          "de": "Laden gestoppt",
+          "fr": "Recharge arrêtée"
         },
         "args": [
           {
@@ -193,12 +201,14 @@
         "title": {
           "en": "Vehicle command failed",
           "nl": "Voertuigopdracht mislukt",
-          "de": "Fahrzeugbefehl fehlgeschlagen"
+          "de": "Fahrzeugbefehl fehlgeschlagen",
+          "fr": "Échec d'une commande du véhicule"
         },
         "hint": {
           "en": "Triggers when the car reports that a command did not complete. Mercedes confirms this about 12 seconds after the command is sent, which is after the action card has already finished, so this is how a late failure becomes visible.",
           "nl": "Wordt geactiveerd wanneer de auto meldt dat een opdracht niet is voltooid. Mercedes bevestigt dit ongeveer 12 seconden na verzending, nadat de actiekaart al klaar is.",
-          "de": "Wird ausgelöst, wenn das Fahrzeug meldet, dass ein Befehl nicht ausgeführt wurde. Mercedes bestätigt dies etwa 12 Sekunden nach dem Senden, also nachdem die Aktionskarte bereits beendet ist."
+          "de": "Wird ausgelöst, wenn das Fahrzeug meldet, dass ein Befehl nicht ausgeführt wurde. Mercedes bestätigt dies etwa 12 Sekunden nach dem Senden, also nachdem die Aktionskarte bereits beendet ist.",
+          "fr": "Se déclenche quand la voiture signale qu'une commande n'a pas abouti. Mercedes le confirme environ 12 secondes après l'envoi, une fois la carte d'action déjà terminée : c'est ainsi qu'un échec tardif devient visible."
         },
         "args": [
           {
@@ -214,7 +224,8 @@
             "title": {
               "en": "Command",
               "nl": "Opdracht",
-              "de": "Befehl"
+              "de": "Befehl",
+              "fr": "Commande"
             },
             "example": "windowsClose"
           },
@@ -224,7 +235,8 @@
             "title": {
               "en": "Reason",
               "nl": "Reden",
-              "de": "Grund"
+              "de": "Grund",
+              "fr": "Raison"
             },
             "example": "CMD_TIMEOUT"
           }
@@ -235,7 +247,8 @@
         "title": {
           "en": "Charger was connected",
           "nl": "Lader is aangesloten",
-          "de": "Ladegerät wurde angeschlossen"
+          "de": "Ladegerät wurde angeschlossen",
+          "fr": "Le câble de recharge a été branché"
         },
         "args": [
           {
@@ -250,7 +263,8 @@
         "title": {
           "en": "Charger was disconnected",
           "nl": "Lader is losgekoppeld",
-          "de": "Ladegerät wurde getrennt"
+          "de": "Ladegerät wurde getrennt",
+          "fr": "Le câble de recharge a été débranché"
         },
         "args": [
           {
@@ -265,7 +279,8 @@
         "title": {
           "en": "A door was closed",
           "nl": "Een deur is gesloten",
-          "de": "Eine Tür wurde geschlossen"
+          "de": "Eine Tür wurde geschlossen",
+          "fr": "Une portière a été fermée"
         },
         "args": [
           {
@@ -281,7 +296,8 @@
             "title": {
               "en": "Door",
               "nl": "Deur",
-              "de": "Tür"
+              "de": "Tür",
+              "fr": "Portière"
             },
             "example": "front_left"
           }
@@ -292,7 +308,8 @@
         "title": {
           "en": "A door was opened",
           "nl": "Een deur is geopend",
-          "de": "Eine Tür wurde geöffnet"
+          "de": "Eine Tür wurde geöffnet",
+          "fr": "Une portière a été ouverte"
         },
         "args": [
           {
@@ -308,7 +325,8 @@
             "title": {
               "en": "Door",
               "nl": "Deur",
-              "de": "Tür"
+              "de": "Tür",
+              "fr": "Portière"
             },
             "example": "front_left"
           }
@@ -319,7 +337,8 @@
         "title": {
           "en": "Engine was started",
           "nl": "Motor is gestart",
-          "de": "Motor wurde gestartet"
+          "de": "Motor wurde gestartet",
+          "fr": "Le moteur a démarré"
         },
         "args": [
           {
@@ -334,7 +353,8 @@
         "title": {
           "en": "Engine was stopped",
           "nl": "Motor is gestopt",
-          "de": "Motor wurde gestoppt"
+          "de": "Motor wurde gestoppt",
+          "fr": "Le moteur s'est arrêté"
         },
         "args": [
           {
@@ -349,7 +369,8 @@
         "title": {
           "en": "Vehicle entered geofence zone",
           "nl": "Voertuig heeft geofence zone betreden",
-          "de": "Fahrzeug hat Geofence-Zone betreten"
+          "de": "Fahrzeug hat Geofence-Zone betreten",
+          "fr": "Le véhicule est entré dans une zone de géorepérage"
         },
         "args": [
           {
@@ -365,7 +386,8 @@
             "title": {
               "en": "Zone name",
               "nl": "Zone naam",
-              "de": "Zonenname"
+              "de": "Zonenname",
+              "fr": "Nom de la zone"
             },
             "example": "Home"
           }
@@ -376,7 +398,8 @@
         "title": {
           "en": "Vehicle left geofence zone",
           "nl": "Voertuig heeft geofence zone verlaten",
-          "de": "Fahrzeug hat Geofence-Zone verlassen"
+          "de": "Fahrzeug hat Geofence-Zone verlassen",
+          "fr": "Le véhicule a quitté une zone de géorepérage"
         },
         "args": [
           {
@@ -392,7 +415,8 @@
             "title": {
               "en": "Zone name",
               "nl": "Zone naam",
-              "de": "Zonenname"
+              "de": "Zonenname",
+              "fr": "Nom de la zone"
             },
             "example": "Home"
           }
@@ -403,7 +427,8 @@
         "title": {
           "en": "Battery is low",
           "nl": "Batterij is laag",
-          "de": "Batterie ist niedrig"
+          "de": "Batterie ist niedrig",
+          "fr": "La batterie est faible"
         },
         "args": [
           {
@@ -419,7 +444,8 @@
             "title": {
               "en": "Battery level",
               "nl": "Batterijniveau",
-              "de": "Batteriestand"
+              "de": "Batteriestand",
+              "fr": "Niveau de batterie"
             },
             "example": 15
           }
@@ -431,13 +457,13 @@
           "en": "12 V battery changed",
           "nl": "12V-accu veranderd",
           "de": "12V-Batterie geändert",
-          "no": "12 V-batteriet endret seg"
+          "fr": "La batterie 12 V a changé"
         },
         "hint": {
           "en": "Fires when the car's rating of its 12 V battery changes. Level by severity: green 0, green-yellow 1, yellow 2, orange 3, red 4.",
           "nl": "Wordt geactiveerd wanneer de beoordeling van de 12V-accu door de auto verandert. Niveau naar ernst: groen 0, groen-geel 1, geel 2, oranje 3, rood 4.",
           "de": "Wird ausgelöst, wenn sich die Bewertung der 12V-Batterie durch das Fahrzeug ändert. Stufe nach Schweregrad: grün 0, grün-gelb 1, gelb 2, orange 3, rot 4.",
-          "no": "Utløses når bilens vurdering av 12 V-batteriet endrer seg. Nivå etter alvor: grønn 0, grønn-gul 1, gul 2, oransje 3, rød 4."
+          "fr": "Se déclenche quand l'évaluation de la batterie 12 V par la voiture change. Niveau par gravité : vert 0, vert-jaune 1, jaune 2, orange 3, rouge 4."
         },
         "args": [
           {
@@ -454,7 +480,7 @@
               "en": "Level (0-4)",
               "nl": "Niveau (0-4)",
               "de": "Stufe (0-4)",
-              "no": "Nivå (0-4)"
+              "fr": "Niveau (0-4)"
             },
             "example": 2
           },
@@ -465,13 +491,13 @@
               "en": "Colour",
               "nl": "Kleur",
               "de": "Farbe",
-              "no": "Farge"
+              "fr": "Couleur"
             },
             "example": {
               "en": "Yellow",
               "nl": "Geel",
               "de": "Gelb",
-              "no": "Gul"
+              "fr": "Jaune"
             }
           }
         ]
@@ -482,13 +508,13 @@
           "en": "Trip ended",
           "nl": "Rit beëindigd",
           "de": "Fahrt beendet",
-          "no": "Tur avsluttet"
+          "fr": "Trajet terminé"
         },
         "hint": {
           "en": "Fires when the ignition is switched off after a drive, once the car has sent its final figures (at most 3 minutes later, with the latest figures it has). The tags are the car's own \"from start\" figures, which can cover more than one drive if the car has not reset them in between. Trips under 2 km, and consumption shown as 99.9, are skipped.",
           "nl": "Wordt geactiveerd wanneer het contact na een rit wordt uitgeschakeld, zodra de auto zijn laatste waarden heeft verzonden (uiterlijk 3 minuten later, met de laatste waarden die hij heeft). De tags zijn de eigen \"vanaf start\"-waarden van de auto, die meer dan één rit kunnen omvatten als de auto ze tussendoor niet heeft gereset. Ritten korter dan 2 km en een verbruik van 99,9 worden overgeslagen.",
           "de": "Wird ausgelöst, wenn die Zündung nach einer Fahrt ausgeschaltet wird, sobald das Fahrzeug seine letzten Werte gesendet hat (spätestens 3 Minuten danach, mit den letzten Werten, die es hat). Die Tags sind die eigenen \"ab Start\"-Werte des Fahrzeugs, die mehr als eine Fahrt umfassen können, wenn das Fahrzeug sie zwischendurch nicht zurückgesetzt hat. Fahrten unter 2 km und ein Verbrauch von 99,9 werden übersprungen.",
-          "no": "Utløses når tenningen slås av etter en kjøretur, når bilen har sendt de siste verdiene (senest 3 minutter etter, med de siste verdiene den har). Taggene er bilens egne \"fra start\"-verdier, som kan gjelde flere turer hvis bilen ikke har nullstilt dem i mellomtiden. Turer under 2 km, og forbruk vist som 99,9, hoppes over."
+          "fr": "Se déclenche quand le contact est coupé après un trajet, une fois que la voiture a envoyé ses chiffres finaux (au plus 3 minutes après, avec les derniers chiffres disponibles). Les variables sont les chiffres « depuis le départ » de la voiture, qui peuvent couvrir plusieurs trajets si la voiture ne les a pas remis à zéro entre-temps. Les trajets de moins de 2 km et les consommations affichées à 99,9 sont ignorés."
         },
         "args": [
           {
@@ -505,7 +531,7 @@
               "en": "Distance from start (km)",
               "nl": "Afstand vanaf start (km)",
               "de": "Strecke ab Start (km)",
-              "no": "Kjørt strekning fra start (km)"
+              "fr": "Distance depuis le départ (km)"
             },
             "example": 52.5
           },
@@ -516,7 +542,7 @@
               "en": "Driving time from start (min)",
               "nl": "Rijtijd vanaf start (min)",
               "de": "Fahrzeit ab Start (min)",
-              "no": "Kjøretid fra start (min)"
+              "fr": "Temps de conduite depuis le départ (min)"
             },
             "example": 101
           },
@@ -527,7 +553,7 @@
               "en": "Average consumption from start (kWh/100 km)",
               "nl": "Gemiddeld verbruik vanaf start (kWh/100 km)",
               "de": "Durchschnittsverbrauch ab Start (kWh/100 km)",
-              "no": "Gjennomsnittsforbruk fra start (kWh/100 km)"
+              "fr": "Consommation moyenne depuis le départ (kWh/100 km)"
             },
             "example": 21.5
           },
@@ -538,7 +564,7 @@
               "en": "Energy from start (kWh)",
               "nl": "Energie vanaf start (kWh)",
               "de": "Energie ab Start (kWh)",
-              "no": "Energi fra start (kWh)"
+              "fr": "Énergie depuis le départ (kWh)"
             },
             "example": 11.29
           },
@@ -549,7 +575,7 @@
               "en": "Average speed from start (km/h)",
               "nl": "Gemiddelde snelheid vanaf start (km/h)",
               "de": "Durchschnittsgeschwindigkeit ab Start (km/h)",
-              "no": "Gjennomsnittshastighet fra start (km/h)"
+              "fr": "Vitesse moyenne depuis le départ (km/h)"
             },
             "example": 31
           }
@@ -560,7 +586,8 @@
         "title": {
           "en": "Vehicle alarm triggered",
           "nl": "Voertuigalarm geactiveerd",
-          "de": "Fahrzeugalarm ausgelöst"
+          "de": "Fahrzeugalarm ausgelöst",
+          "fr": "L'alarme du véhicule s'est déclenchée"
         },
         "args": [
           {
@@ -576,7 +603,8 @@
             "title": {
               "en": "Reason",
               "nl": "Reden",
-              "de": "Grund"
+              "de": "Grund",
+              "fr": "Raison"
             },
             "example": "DOOR_FRONT_LEFT"
           }
@@ -588,7 +616,8 @@
         "title": {
           "en": "Vehicle was locked",
           "nl": "Voertuig is vergrendeld",
-          "de": "Fahrzeug wurde verriegelt"
+          "de": "Fahrzeug wurde verriegelt",
+          "fr": "Le véhicule a été verrouillé"
         },
         "args": [
           {
@@ -604,7 +633,8 @@
         "title": {
           "en": "Vehicle was unlocked",
           "nl": "Voertuig is ontgrendeld",
-          "de": "Fahrzeug wurde entriegelt"
+          "de": "Fahrzeug wurde entriegelt",
+          "fr": "Le véhicule a été déverrouillé"
         },
         "args": [
           {
@@ -619,7 +649,8 @@
         "title": {
           "en": "Warning light activated",
           "nl": "Waarschuwingslampje geactiveerd",
-          "de": "Warnleuchte aktiviert"
+          "de": "Warnleuchte aktiviert",
+          "fr": "Un voyant d'alerte s'est allumé"
         },
         "args": [
           {
@@ -634,7 +665,8 @@
         "title": {
           "en": "A window was closed",
           "nl": "Een raam is gesloten",
-          "de": "Ein Fenster wurde geschlossen"
+          "de": "Ein Fenster wurde geschlossen",
+          "fr": "Une vitre a été fermée"
         },
         "args": [
           {
@@ -650,7 +682,8 @@
             "title": {
               "en": "Window",
               "nl": "Raam",
-              "de": "Fenster"
+              "de": "Fenster",
+              "fr": "Vitre"
             },
             "example": "front_left"
           }
@@ -661,7 +694,8 @@
         "title": {
           "en": "A window was opened",
           "nl": "Een raam is geopend",
-          "de": "Ein Fenster wurde geöffnet"
+          "de": "Ein Fenster wurde geöffnet",
+          "fr": "Une vitre a été ouverte"
         },
         "args": [
           {
@@ -677,7 +711,8 @@
             "title": {
               "en": "Window",
               "nl": "Raam",
-              "de": "Fenster"
+              "de": "Fenster",
+              "fr": "Vitre"
             },
             "example": "front_left"
           }
@@ -690,17 +725,20 @@
         "title": {
           "en": "Any door is !{{open|closed}}",
           "nl": "Een deur is !{{open|gesloten}}",
-          "de": "Eine Tür ist !{{offen|geschlossen}}"
+          "de": "Eine Tür ist !{{offen|geschlossen}}",
+          "fr": "Portières : !{{au moins une ouverte|toutes fermées}}"
         },
         "titleFormatted": {
           "en": "Any door is !{{open|closed}}",
           "nl": "Een deur is !{{open|gesloten}}",
-          "de": "Eine Tür ist !{{offen|geschlossen}}"
+          "de": "Eine Tür ist !{{offen|geschlossen}}",
+          "fr": "Portières : !{{au moins une ouverte|toutes fermées}}"
         },
         "hint": {
           "en": "This card checks if any door (including trunk and hood) is open.",
           "nl": "Deze kaart controleert of een deur (inclusief kofferbak en motorkap) open is.",
-          "de": "Diese Karte prüft, ob eine Tür (einschließlich Kofferraum und Motorhaube) geöffnet ist."
+          "de": "Diese Karte prüft, ob eine Tür (einschließlich Kofferraum und Motorhaube) geöffnet ist.",
+          "fr": "Cette carte vérifie si une portière (coffre et capot compris) est ouverte."
         },
         "args": [
           {
@@ -716,17 +754,20 @@
         "title": {
           "en": "Battery level !{{is above|is below}} ...",
           "nl": "Batterijniveau !{{is boven|is onder}} ...",
-          "de": "Batteriestand !{{ist über|ist unter}} ..."
+          "de": "Batteriestand !{{ist über|ist unter}} ...",
+          "fr": "Le niveau de batterie !{{est supérieur|est inférieur}} à ..."
         },
         "titleFormatted": {
           "en": "Battery level !{{is above|is below}} [[threshold]]%",
           "nl": "Batterijniveau !{{is boven|is onder}} [[threshold]]%",
-          "de": "Batteriestand !{{ist über|ist unter}} [[threshold]]%"
+          "de": "Batteriestand !{{ist über|ist unter}} [[threshold]]%",
+          "fr": "Le niveau de batterie !{{est supérieur|est inférieur}} à [[threshold]] %"
         },
         "hint": {
           "en": "This card checks if the battery level is above or below a specified percentage.",
           "nl": "Deze kaart controleert of het batterijniveau boven of onder een opgegeven percentage is.",
-          "de": "Diese Karte prüft, ob der Batteriestand über oder unter einem bestimmten Prozentsatz liegt."
+          "de": "Diese Karte prüft, ob der Batteriestand über oder unter einem bestimmten Prozentsatz liegt.",
+          "fr": "Cette carte vérifie si le niveau de batterie est supérieur ou inférieur à un pourcentage donné."
         },
         "args": [
           {
@@ -740,7 +781,8 @@
             "title": {
               "en": "Threshold %",
               "nl": "Drempel %",
-              "de": "Schwellenwert %"
+              "de": "Schwellenwert %",
+              "fr": "Seuil %"
             },
             "min": 0,
             "max": 100,
@@ -755,19 +797,19 @@
           "en": "Consumption since reset !{{is|is not}} above ...",
           "nl": "Verbruik sinds reset !{{is|is niet}} boven ...",
           "de": "Verbrauch seit Zurücksetzen !{{ist|ist nicht}} über ...",
-          "no": "Snittforbruk fra tilbakestilling !{{er|er ikke}} over ..."
+          "fr": "La consommation depuis la remise à zéro !{{est|n'est pas}} supérieure à ..."
         },
         "titleFormatted": {
           "en": "Consumption since reset !{{is|is not}} above [[consumption]] kWh/100 km",
           "nl": "Verbruik sinds reset !{{is|is niet}} boven [[consumption]] kWh/100 km",
           "de": "Verbrauch seit Zurücksetzen !{{ist|ist nicht}} über [[consumption]] kWh/100 km",
-          "no": "Snittforbruk fra tilbakestilling !{{er|er ikke}} over [[consumption]] kWh/100 km"
+          "fr": "La consommation depuis la remise à zéro !{{est|n'est pas}} supérieure à [[consumption]] kWh/100 km"
         },
         "hint": {
           "en": "Compares the average consumption since the trip computer was last reset.",
           "nl": "Vergelijkt het gemiddelde verbruik sinds de boordcomputer voor het laatst is gereset.",
           "de": "Vergleicht den Durchschnittsverbrauch seit dem letzten Zurücksetzen des Bordcomputers.",
-          "no": "Sammenligner gjennomsnittsforbruket siden tripptelleren sist ble tilbakestilt."
+          "fr": "Compare la consommation moyenne depuis la dernière remise à zéro de l'ordinateur de bord."
         },
         "args": [
           {
@@ -782,7 +824,7 @@
               "en": "kWh/100 km",
               "nl": "kWh/100 km",
               "de": "kWh/100 km",
-              "no": "kWh/100 km"
+              "fr": "kWh/100 km"
             },
             "min": 0,
             "max": 100,
@@ -796,19 +838,19 @@
           "en": "Distance since reset !{{is|is not}} above ...",
           "nl": "Afstand sinds reset !{{is|is niet}} boven ...",
           "de": "Strecke seit Zurücksetzen !{{ist|ist nicht}} über ...",
-          "no": "Kjørt strekning fra tilbakestilling !{{er|er ikke}} over ..."
+          "fr": "La distance depuis la remise à zéro !{{est|n'est pas}} supérieure à ..."
         },
         "titleFormatted": {
           "en": "Distance since reset !{{is|is not}} above [[distance]] km",
           "nl": "Afstand sinds reset !{{is|is niet}} boven [[distance]] km",
           "de": "Strecke seit Zurücksetzen !{{ist|ist nicht}} über [[distance]] km",
-          "no": "Kjørt strekning fra tilbakestilling !{{er|er ikke}} over [[distance]] km"
+          "fr": "La distance depuis la remise à zéro !{{est|n'est pas}} supérieure à [[distance]] km"
         },
         "hint": {
           "en": "Compares the distance driven since the trip computer was last reset - useful as a reminder to reset it in the car.",
           "nl": "Vergelijkt de afgelegde afstand sinds de boordcomputer voor het laatst is gereset, handig als herinnering om hem in de auto te resetten.",
           "de": "Vergleicht die gefahrene Strecke seit dem letzten Zurücksetzen des Bordcomputers, nützlich als Erinnerung, ihn im Fahrzeug zurückzusetzen.",
-          "no": "Sammenligner kjørt strekning siden tripptelleren sist ble tilbakestilt, nyttig som påminnelse om å nullstille den i bilen."
+          "fr": "Compare la distance parcourue depuis la dernière remise à zéro de l'ordinateur de bord - pratique pour penser à la remettre à zéro dans la voiture."
         },
         "args": [
           {
@@ -823,7 +865,7 @@
               "en": "km",
               "nl": "km",
               "de": "km",
-              "no": "km"
+              "fr": "km"
             },
             "min": 0,
             "max": 1000000,
@@ -836,12 +878,14 @@
         "title": {
           "en": "Auxiliary heating !{{is|is not}} active",
           "nl": "Standverwarming !{{is|is niet}} actief",
-          "de": "Standheizung !{{ist|ist nicht}} aktiv"
+          "de": "Standheizung !{{ist|ist nicht}} aktiv",
+          "fr": "Le chauffage d'appoint !{{est|n'est pas}} actif"
         },
         "hint": {
           "en": "This card checks if auxiliary heating is currently active.",
           "nl": "Deze kaart controleert of de standverwarming momenteel actief is.",
-          "de": "Diese Karte prüft, ob die Standheizung gerade aktiv ist."
+          "de": "Diese Karte prüft, ob die Standheizung gerade aktiv ist.",
+          "fr": "Cette carte vérifie si le chauffage d'appoint est actuellement actif."
         },
         "args": [
           {
@@ -857,17 +901,20 @@
         "title": {
           "en": "Vehicle is !{{charging|not charging}}",
           "nl": "Voertuig is !{{aan het opladen|niet aan het opladen}}",
-          "de": "Fahrzeug !{{lädt|lädt nicht}}"
+          "de": "Fahrzeug !{{lädt|lädt nicht}}",
+          "fr": "Le véhicule !{{est en charge|n'est pas en charge}}"
         },
         "titleFormatted": {
           "en": "Vehicle is !{{charging|not charging}}",
           "nl": "Voertuig is !{{aan het opladen|niet aan het opladen}}",
-          "de": "Fahrzeug !{{lädt|lädt nicht}}"
+          "de": "Fahrzeug !{{lädt|lädt nicht}}",
+          "fr": "Le véhicule !{{est en charge|n'est pas en charge}}"
         },
         "hint": {
           "en": "This card checks if the vehicle is currently charging.",
           "nl": "Deze kaart controleert of het voertuig momenteel aan het opladen is.",
-          "de": "Diese Karte prüft, ob das Fahrzeug gerade lädt."
+          "de": "Diese Karte prüft, ob das Fahrzeug gerade lädt.",
+          "fr": "Cette carte vérifie si le véhicule est actuellement en charge."
         },
         "args": [
           {
@@ -883,12 +930,14 @@
         "title": {
           "en": "Connector is !{{connected|not connected}}",
           "nl": "Connector is !{{aangesloten|niet aangesloten}}",
-          "de": "Stecker ist !{{verbunden|nicht verbunden}}"
+          "de": "Stecker ist !{{verbunden|nicht verbunden}}",
+          "fr": "Le câble !{{est branché|n'est pas branché}}"
         },
         "titleFormatted": {
           "en": "Connector is !{{connected|not connected}}",
           "nl": "Connector is !{{aangesloten|niet aangesloten}}",
-          "de": "Stecker ist !{{verbunden|nicht verbunden}}"
+          "de": "Stecker ist !{{verbunden|nicht verbunden}}",
+          "fr": "Le câble !{{est branché|n'est pas branché}}"
         },
         "hint": {
           "en": "Checks if the charge connector is currently plugged in."
@@ -907,17 +956,20 @@
         "title": {
           "en": "Engine is !{{running|stopped}}",
           "nl": "Motor is !{{aan|uit}}",
-          "de": "Motor ist !{{an|aus}}"
+          "de": "Motor ist !{{an|aus}}",
+          "fr": "Le moteur !{{tourne|est arrêté}}"
         },
         "titleFormatted": {
           "en": "Engine is !{{running|stopped}}",
           "nl": "Motor is !{{aan|uit}}",
-          "de": "Motor ist !{{an|aus}}"
+          "de": "Motor ist !{{an|aus}}",
+          "fr": "Le moteur !{{tourne|est arrêté}}"
         },
         "hint": {
           "en": "This card checks if the vehicle engine is running.",
           "nl": "Deze kaart controleert of de motor van het voertuig draait.",
-          "de": "Diese Karte prüft, ob der Fahrzeugmotor läuft."
+          "de": "Diese Karte prüft, ob der Fahrzeugmotor läuft.",
+          "fr": "Cette carte vérifie si le moteur du véhicule tourne."
         },
         "args": [
           {
@@ -933,17 +985,20 @@
         "title": {
           "en": "Vehicle !{{is|is not}} in geofence zone ...",
           "nl": "Voertuig !{{is|is niet}} in geofence zone ...",
-          "de": "Fahrzeug !{{ist|ist nicht}} in Geofence-Zone ..."
+          "de": "Fahrzeug !{{ist|ist nicht}} in Geofence-Zone ...",
+          "fr": "Le véhicule !{{est|n'est pas}} dans la zone de géorepérage ..."
         },
         "titleFormatted": {
           "en": "Vehicle !{{is|is not}} in geofence zone [[zone_name]]",
           "nl": "Voertuig !{{is|is niet}} in geofence zone [[zone_name]]",
-          "de": "Fahrzeug !{{ist|ist nicht}} in Geofence-Zone [[zone_name]]"
+          "de": "Fahrzeug !{{ist|ist nicht}} in Geofence-Zone [[zone_name]]",
+          "fr": "Le véhicule !{{est|n'est pas}} dans la zone de géorepérage [[zone_name]]"
         },
         "hint": {
           "en": "This card checks if the vehicle is currently inside a specified geofence zone.",
           "nl": "Deze kaart controleert of het voertuig zich momenteel in een opgegeven geofence zone bevindt.",
-          "de": "Diese Karte prüft, ob das Fahrzeug sich gerade in einer bestimmten Geofence-Zone befindet."
+          "de": "Diese Karte prüft, ob das Fahrzeug sich gerade in einer bestimmten Geofence-Zone befindet.",
+          "fr": "Cette carte vérifie si le véhicule se trouve actuellement dans une zone de géorepérage donnée."
         },
         "args": [
           {
@@ -957,12 +1012,14 @@
             "title": {
               "en": "Zone name",
               "nl": "Zone naam",
-              "de": "Zonenname"
+              "de": "Zonenname",
+              "fr": "Nom de la zone"
             },
             "placeholder": {
               "en": "Home",
               "nl": "Thuis",
-              "de": "Zuhause"
+              "de": "Zuhause",
+              "fr": "Domicile"
             }
           }
         ],
@@ -973,17 +1030,20 @@
         "title": {
           "en": "Vehicle is !{{locked|unlocked}}",
           "nl": "Voertuig is !{{vergrendeld|ontgrendeld}}",
-          "de": "Fahrzeug ist !{{verriegelt|entriegelt}}"
+          "de": "Fahrzeug ist !{{verriegelt|entriegelt}}",
+          "fr": "Le véhicule est !{{verrouillé|déverrouillé}}"
         },
         "titleFormatted": {
           "en": "Vehicle is !{{locked|unlocked}}",
           "nl": "Voertuig is !{{vergrendeld|ontgrendeld}}",
-          "de": "Fahrzeug ist !{{verriegelt|entriegelt}}"
+          "de": "Fahrzeug ist !{{verriegelt|entriegelt}}",
+          "fr": "Le véhicule est !{{verrouillé|déverrouillé}}"
         },
         "hint": {
           "en": "This card checks if the vehicle doors are locked.",
           "nl": "Deze kaart controleert of de voertuigdeuren vergrendeld zijn.",
-          "de": "Diese Karte prüft, ob die Fahrzeugtüren verriegelt sind."
+          "de": "Diese Karte prüft, ob die Fahrzeugtüren verriegelt sind.",
+          "fr": "Cette carte vérifie si les portières du véhicule sont verrouillées."
         },
         "args": [
           {
@@ -995,21 +1055,25 @@
         "id": "is_locked"
       },
       {
+        "id": "is_preconditioning",
         "icon": "/assets/icon.svg",
         "title": {
           "en": "Preconditioning is !{{active|inactive}}",
           "nl": "Voorconditionering is !{{actief|inactief}}",
-          "de": "Vorklimatisierung ist !{{aktiv|inaktiv}}"
+          "de": "Vorklimatisierung ist !{{aktiv|inaktiv}}",
+          "fr": "Le préconditionnement est !{{actif|inactif}}"
         },
         "titleFormatted": {
           "en": "Preconditioning is !{{active|inactive}}",
           "nl": "Voorconditionering is !{{actief|inactief}}",
-          "de": "Vorklimatisierung ist !{{aktiv|inaktiv}}"
+          "de": "Vorklimatisierung ist !{{aktiv|inaktiv}}",
+          "fr": "Le préconditionnement est !{{actif|inactif}}"
         },
         "hint": {
           "en": "This card checks if the vehicle's preconditioning/climate control is currently active.",
           "nl": "Deze kaart controleert of de voorconditionering/klimaatregeling van het voertuig momenteel actief is.",
-          "de": "Diese Karte prüft, ob die Vorklimatisierung des Fahrzeugs gerade aktiv ist."
+          "de": "Diese Karte prüft, ob die Vorklimatisierung des Fahrzeugs gerade aktiv ist.",
+          "fr": "Cette carte vérifie si le préconditionnement / la climatisation du véhicule est actuellement actif."
         },
         "args": [
           {
@@ -1017,8 +1081,7 @@
             "name": "device",
             "filter": "driver_id=mercedes-vehicle"
           }
-        ],
-        "id": "is_preconditioning"
+        ]
       },
       {
         "id": "starter_battery_at_least",
@@ -1026,19 +1089,19 @@
           "en": "12 V battery !{{is|is not}} at least ...",
           "nl": "12V-accu !{{is|is niet}} minstens ...",
           "de": "12V-Batterie !{{ist|ist nicht}} mindestens ...",
-          "no": "12 V-batteriet !{{er|er ikke}} minst ..."
+          "fr": "La batterie 12 V !{{est|n'est pas}} au moins ..."
         },
         "titleFormatted": {
           "en": "12 V battery !{{is|is not}} at least [[colour]]",
           "nl": "12V-accu !{{is|is niet}} minstens [[colour]]",
           "de": "12V-Batterie !{{ist|ist nicht}} mindestens [[colour]]",
-          "no": "12 V-batteriet !{{er|er ikke}} minst [[colour]]"
+          "fr": "La batterie 12 V !{{est|n'est pas}} au moins [[colour]]"
         },
         "hint": {
           "en": "Compares the car's rating of its 12 V battery by severity: green, green-yellow, yellow, orange, red.",
           "nl": "Vergelijkt de beoordeling van de 12V-accu door de auto naar ernst: groen, groen-geel, geel, oranje, rood.",
           "de": "Vergleicht die Bewertung der 12V-Batterie durch das Fahrzeug nach Schweregrad: grün, grün-gelb, gelb, orange, rot.",
-          "no": "Sammenligner bilens vurdering av 12 V-batteriet etter alvor: grønn, grønn-gul, gul, oransje, rød."
+          "fr": "Compare l'évaluation de la batterie 12 V par la voiture, par gravité : vert, vert-jaune, jaune, orange, rouge."
         },
         "args": [
           {
@@ -1053,7 +1116,7 @@
               "en": "Colour",
               "nl": "Kleur",
               "de": "Farbe",
-              "no": "Farge"
+              "fr": "Couleur"
             },
             "values": [
               {
@@ -1062,7 +1125,7 @@
                   "en": "Green-Yellow",
                   "nl": "Groen-geel",
                   "de": "Grün-Gelb",
-                  "no": "Grønn-gul"
+                  "fr": "Vert-jaune"
                 }
               },
               {
@@ -1071,7 +1134,7 @@
                   "en": "Yellow",
                   "nl": "Geel",
                   "de": "Gelb",
-                  "no": "Gul"
+                  "fr": "Jaune"
                 }
               },
               {
@@ -1080,7 +1143,7 @@
                   "en": "Orange",
                   "nl": "Oranje",
                   "de": "Orange",
-                  "no": "Oransje"
+                  "fr": "Orange"
                 }
               },
               {
@@ -1089,7 +1152,7 @@
                   "en": "Red",
                   "nl": "Rood",
                   "de": "Rot",
-                  "no": "Rød"
+                  "fr": "Rouge"
                 }
               }
             ]
@@ -1101,17 +1164,20 @@
         "title": {
           "en": "Sunroof is !{{open|closed}}",
           "nl": "Schuifdak is !{{open|gesloten}}",
-          "de": "Schiebedach ist !{{offen|geschlossen}}"
+          "de": "Schiebedach ist !{{offen|geschlossen}}",
+          "fr": "Le toit ouvrant est !{{ouvert|fermé}}"
         },
         "titleFormatted": {
           "en": "Sunroof is !{{open|closed}}",
           "nl": "Schuifdak is !{{open|gesloten}}",
-          "de": "Schiebedach ist !{{offen|geschlossen}}"
+          "de": "Schiebedach ist !{{offen|geschlossen}}",
+          "fr": "Le toit ouvrant est !{{ouvert|fermé}}"
         },
         "hint": {
           "en": "This card checks if the sunroof is open or tilted.",
           "nl": "Deze kaart controleert of het schuifdak open of gekanteld is.",
-          "de": "Diese Karte prüft, ob das Schiebedach offen oder gekippt ist."
+          "de": "Diese Karte prüft, ob das Schiebedach offen oder gekippt ist.",
+          "fr": "Cette carte vérifie si le toit ouvrant est ouvert ou entrouvert."
         },
         "args": [
           {
@@ -1127,17 +1193,20 @@
         "title": {
           "en": "Tire pressure is !{{OK|too low}}",
           "nl": "Bandenspanning is !{{OK|te laag}}",
-          "de": "Reifendruck ist !{{OK|zu niedrig}}"
+          "de": "Reifendruck ist !{{OK|zu niedrig}}",
+          "fr": "La pression des pneus est !{{correcte|trop basse}}"
         },
         "titleFormatted": {
           "en": "Tire pressure is !{{OK|too low}}",
           "nl": "Bandenspanning is !{{OK|te laag}}",
-          "de": "Reifendruck ist !{{OK|zu niedrig}}"
+          "de": "Reifendruck ist !{{OK|zu niedrig}}",
+          "fr": "La pression des pneus est !{{correcte|trop basse}}"
         },
         "hint": {
           "en": "This card checks if all tire pressures are within acceptable range (>= 2.0 bar).",
           "nl": "Deze kaart controleert of alle bandenspanningen binnen het acceptabele bereik liggen (>= 2.0 bar).",
-          "de": "Diese Karte prüft, ob alle Reifendrücke im akzeptablen Bereich liegen (>= 2.0 bar)."
+          "de": "Diese Karte prüft, ob alle Reifendrücke im akzeptablen Bereich liegen (>= 2.0 bar).",
+          "fr": "Cette carte vérifie si la pression de tous les pneus est dans la plage acceptable (>= 2,0 bar)."
         },
         "args": [
           {
@@ -1153,17 +1222,20 @@
         "title": {
           "en": "Warning light is !{{active|inactive}}",
           "nl": "Waarschuwingslampje is !{{actief|inactief}}",
-          "de": "Warnleuchte ist !{{aktiv|inaktiv}}"
+          "de": "Warnleuchte ist !{{aktiv|inaktiv}}",
+          "fr": "Un voyant d'alerte est !{{allumé|éteint}}"
         },
         "titleFormatted": {
           "en": "Warning light is !{{active|inactive}}",
           "nl": "Waarschuwingslampje is !{{actief|inactief}}",
-          "de": "Warnleuchte ist !{{aktiv|inaktiv}}"
+          "de": "Warnleuchte ist !{{aktiv|inaktiv}}",
+          "fr": "Un voyant d'alerte est !{{allumé|éteint}}"
         },
         "hint": {
           "en": "This card checks if any warning light (washer fluid, coolant, brake fluid, engine) is active.",
           "nl": "Deze kaart controleert of een waarschuwingslampje (ruitenwisservloeistof, koelvloeistof, remvloeistof, motor) actief is.",
-          "de": "Diese Karte prüft, ob eine Warnleuchte (Wischwasser, Kühlmittel, Bremsflüssigkeit, Motor) aktiv ist."
+          "de": "Diese Karte prüft, ob eine Warnleuchte (Wischwasser, Kühlmittel, Bremsflüssigkeit, Motor) aktiv ist.",
+          "fr": "Cette carte vérifie si un voyant d'alerte (lave-glace, liquide de refroidissement, liquide de frein, moteur) est allumé."
         },
         "args": [
           {
@@ -1179,17 +1251,20 @@
         "title": {
           "en": "All windows are !{{closed|open}}",
           "nl": "Alle ramen zijn !{{gesloten|open}}",
-          "de": "Alle Fenster sind !{{geschlossen|offen}}"
+          "de": "Alle Fenster sind !{{geschlossen|offen}}",
+          "fr": "Toutes les vitres sont !{{fermées|ouvertes}}"
         },
         "titleFormatted": {
           "en": "All windows are !{{closed|open}}",
           "nl": "Alle ramen zijn !{{gesloten|open}}",
-          "de": "Alle Fenster sind !{{geschlossen|offen}}"
+          "de": "Alle Fenster sind !{{geschlossen|offen}}",
+          "fr": "Toutes les vitres sont !{{fermées|ouvertes}}"
         },
         "hint": {
           "en": "This card checks if all vehicle windows are closed.",
           "nl": "Deze kaart controleert of alle ramen van het voertuig gesloten zijn.",
-          "de": "Diese Karte prüft, ob alle Fahrzeugfenster geschlossen sind."
+          "de": "Diese Karte prüft, ob alle Fahrzeugfenster geschlossen sind.",
+          "fr": "Cette carte vérifie si toutes les vitres du véhicule sont fermées."
         },
         "args": [
           {
@@ -1206,17 +1281,20 @@
         "title": {
           "en": "Close sunroof",
           "nl": "Sluit schuifdak",
-          "de": "Schiebedach schließen"
+          "de": "Schiebedach schließen",
+          "fr": "Fermer le toit ouvrant"
         },
         "titleFormatted": {
           "en": "Close the sunroof",
           "nl": "Sluit het schuifdak",
-          "de": "Schiebedach schließen"
+          "de": "Schiebedach schließen",
+          "fr": "Fermer le toit ouvrant"
         },
         "hint": {
           "en": "Closes the sunroof.",
           "nl": "Sluit het schuifdak.",
-          "de": "Schließt das Schiebedach."
+          "de": "Schließt das Schiebedach.",
+          "fr": "Ferme le toit ouvrant."
         },
         "args": [
           {
@@ -1232,7 +1310,8 @@
         "title": {
           "en": "Close windows",
           "nl": "Sluit ramen",
-          "de": "Fenster schließen"
+          "de": "Fenster schließen",
+          "fr": "Fermer les vitres"
         },
         "args": [
           {
@@ -1246,17 +1325,20 @@
         "title": {
           "en": "Set departure time",
           "nl": "Stel vertrektijd in",
-          "de": "Abfahrtszeit einstellen"
+          "de": "Abfahrtszeit einstellen",
+          "fr": "Régler l'heure de départ"
         },
         "titleFormatted": {
           "en": "Set departure time to [[hour]]:[[minute]] ([[mode]])",
           "nl": "Stel vertrektijd in op [[hour]]:[[minute]] ([[mode]])",
-          "de": "Abfahrtszeit auf [[hour]]:[[minute]] einstellen ([[mode]])"
+          "de": "Abfahrtszeit auf [[hour]]:[[minute]] einstellen ([[mode]])",
+          "fr": "Régler l'heure de départ à [[hour]]:[[minute]] ([[mode]])"
         },
         "hint": {
           "en": "Configures the departure time for preconditioning. The vehicle will be ready at this time.",
           "nl": "Configureert de vertrektijd voor voorklimatisering. Het voertuig is klaar op dit tijdstip.",
-          "de": "Konfiguriert die Abfahrtszeit für die Vorklimatisierung. Das Fahrzeug ist zu diesem Zeitpunkt bereit."
+          "de": "Konfiguriert die Abfahrtszeit für die Vorklimatisierung. Das Fahrzeug ist zu diesem Zeitpunkt bereit.",
+          "fr": "Règle l'heure de départ pour le préconditionnement. Le véhicule sera prêt à cette heure."
         },
         "args": [
           {
@@ -1270,7 +1352,8 @@
             "title": {
               "en": "Hour",
               "nl": "Uur",
-              "de": "Stunde"
+              "de": "Stunde",
+              "fr": "Heure"
             },
             "min": 0,
             "max": 23,
@@ -1282,7 +1365,8 @@
             "title": {
               "en": "Minute",
               "nl": "Minuut",
-              "de": "Minute"
+              "de": "Minute",
+              "fr": "Minute"
             },
             "min": 0,
             "max": 59,
@@ -1294,7 +1378,8 @@
             "title": {
               "en": "Mode",
               "nl": "Modus",
-              "de": "Modus"
+              "de": "Modus",
+              "fr": "Mode"
             },
             "values": [
               {
@@ -1302,7 +1387,8 @@
                 "label": {
                   "en": "Disabled",
                   "nl": "Uitgeschakeld",
-                  "de": "Deaktiviert"
+                  "de": "Deaktiviert",
+                  "fr": "Désactivé"
                 }
               },
               {
@@ -1310,7 +1396,8 @@
                 "label": {
                   "en": "Single use",
                   "nl": "Eenmalig",
-                  "de": "Einmalig"
+                  "de": "Einmalig",
+                  "fr": "Une seule fois"
                 }
               },
               {
@@ -1318,7 +1405,8 @@
                 "label": {
                   "en": "Weekly",
                   "nl": "Wekelijks",
-                  "de": "Wöchentlich"
+                  "de": "Wöchentlich",
+                  "fr": "Chaque semaine"
                 }
               }
             ]
@@ -1330,17 +1418,20 @@
         "title": {
           "en": "Set maximum charge level",
           "nl": "Stel maximaal laadniveau in",
-          "de": "Maximalen Ladestand einstellen"
+          "de": "Maximalen Ladestand einstellen",
+          "fr": "Régler le niveau de charge maximal"
         },
         "titleFormatted": {
           "en": "Set maximum charge to [[max_soc]]%",
           "nl": "Stel maximale lading in op [[max_soc]]%",
-          "de": "Maximale Ladung auf [[max_soc]]% einstellen"
+          "de": "Maximale Ladung auf [[max_soc]]% einstellen",
+          "fr": "Régler la charge maximale à [[max_soc]] %"
         },
         "hint": {
           "en": "Sets the maximum battery charge level (state of charge) for the vehicle.",
           "nl": "Stelt het maximale batterij laadniveau in voor het voertuig.",
-          "de": "Legt den maximalen Batterieladestand für das Fahrzeug fest."
+          "de": "Legt den maximalen Batterieladestand für das Fahrzeug fest.",
+          "fr": "Règle le niveau de charge maximal de la batterie du véhicule."
         },
         "args": [
           {
@@ -1354,7 +1445,8 @@
             "title": {
               "en": "Maximum charge %",
               "nl": "Maximaal laden %",
-              "de": "Maximale Ladung %"
+              "de": "Maximale Ladung %",
+              "fr": "Charge maximale %"
             },
             "min": 30,
             "max": 100,
@@ -1367,17 +1459,20 @@
         "title": {
           "en": "Configure seat heating",
           "nl": "Stoelverwarming instellen",
-          "de": "Sitzheizung konfigurieren"
+          "de": "Sitzheizung konfigurieren",
+          "fr": "Régler le chauffage des sièges"
         },
         "titleFormatted": {
           "en": "Configure seat heating (FL: [[front_left]], FR: [[front_right]], RL: [[rear_left]], RR: [[rear_right]])",
           "nl": "Stoelverwarming instellen (LV: [[front_left]], RV: [[front_right]], LA: [[rear_left]], RA: [[rear_right]])",
-          "de": "Sitzheizung konfigurieren (VL: [[front_left]], VR: [[front_right]], HL: [[rear_left]], HR: [[rear_right]])"
+          "de": "Sitzheizung konfigurieren (VL: [[front_left]], VR: [[front_right]], HL: [[rear_left]], HR: [[rear_right]])",
+          "fr": "Régler le chauffage des sièges (AvG : [[front_left]], AvD : [[front_right]], ArG : [[rear_left]], ArD : [[rear_right]])"
         },
         "hint": {
           "en": "Enables or disables seat heating for each seat during preconditioning.",
           "nl": "Schakelt stoelverwarming voor elke stoel in of uit tijdens voorklimatisering.",
-          "de": "Aktiviert oder deaktiviert die Sitzheizung für jeden Sitz während der Vorklimatisierung."
+          "de": "Aktiviert oder deaktiviert die Sitzheizung für jeden Sitz während der Vorklimatisierung.",
+          "fr": "Active ou désactive le chauffage de chaque siège pendant le préconditionnement."
         },
         "args": [
           {
@@ -1391,7 +1486,8 @@
             "title": {
               "en": "Front left",
               "nl": "Linksvoor",
-              "de": "Vorne links"
+              "de": "Vorne links",
+              "fr": "Avant gauche"
             }
           },
           {
@@ -1400,7 +1496,8 @@
             "title": {
               "en": "Front right",
               "nl": "Rechtsvoor",
-              "de": "Vorne rechts"
+              "de": "Vorne rechts",
+              "fr": "Avant droit"
             }
           },
           {
@@ -1409,7 +1506,8 @@
             "title": {
               "en": "Rear left",
               "nl": "Linksachter",
-              "de": "Hinten links"
+              "de": "Hinten links",
+              "fr": "Arrière gauche"
             }
           },
           {
@@ -1418,7 +1516,8 @@
             "title": {
               "en": "Rear right",
               "nl": "Rechtsachter",
-              "de": "Hinten rechts"
+              "de": "Hinten rechts",
+              "fr": "Arrière droit"
             }
           }
         ],
@@ -1428,17 +1527,20 @@
         "title": {
           "en": "Set cabin temperature",
           "nl": "Stel cabinetemperatuur in",
-          "de": "Innenraumtemperatur einstellen"
+          "de": "Innenraumtemperatur einstellen",
+          "fr": "Régler la température de l'habitacle"
         },
         "titleFormatted": {
           "en": "Set cabin temperature to [[temperature]]°C",
           "nl": "Stel cabinetemperatuur in op [[temperature]]°C",
-          "de": "Innenraumtemperatur auf [[temperature]]°C einstellen"
+          "de": "Innenraumtemperatur auf [[temperature]]°C einstellen",
+          "fr": "Régler la température de l'habitacle à [[temperature]] °C"
         },
         "hint": {
           "en": "Sets the target temperature for the vehicle's climate control.",
           "nl": "Stelt de doeltemperatuur in voor de klimaatregeling van het voertuig.",
-          "de": "Legt die Zieltemperatur für die Klimaanlage des Fahrzeugs fest."
+          "de": "Legt die Zieltemperatur für die Klimaanlage des Fahrzeugs fest.",
+          "fr": "Règle la température de consigne de la climatisation du véhicule."
         },
         "args": [
           {
@@ -1452,7 +1554,8 @@
             "title": {
               "en": "Temperature (°C)",
               "nl": "Temperatuur (°C)",
-              "de": "Temperatur (°C)"
+              "de": "Temperatur (°C)",
+              "fr": "Température (°C)"
             },
             "min": 16,
             "max": 28,
@@ -1466,7 +1569,8 @@
         "title": {
           "en": "Flash lights",
           "nl": "Knipperlichten",
-          "de": "Lichter blinken"
+          "de": "Lichter blinken",
+          "fr": "Faire clignoter les feux"
         },
         "args": [
           {
@@ -1481,7 +1585,8 @@
         "title": {
           "en": "Lock vehicle",
           "nl": "Vergrendel voertuig",
-          "de": "Fahrzeug verriegeln"
+          "de": "Fahrzeug verriegeln",
+          "fr": "Verrouiller le véhicule"
         },
         "args": [
           {
@@ -1495,17 +1600,20 @@
         "title": {
           "en": "Open sunroof",
           "nl": "Open schuifdak",
-          "de": "Schiebedach öffnen"
+          "de": "Schiebedach öffnen",
+          "fr": "Ouvrir le toit ouvrant"
         },
         "titleFormatted": {
           "en": "Open the sunroof",
           "nl": "Open het schuifdak",
-          "de": "Schiebedach öffnen"
+          "de": "Schiebedach öffnen",
+          "fr": "Ouvrir le toit ouvrant"
         },
         "hint": {
           "en": "Opens the sunroof. Requires PIN configuration in device settings.",
           "nl": "Opent het schuifdak. PIN-configuratie in apparaatinstellingen vereist.",
-          "de": "Öffnet das Schiebedach. Erfordert PIN-Konfiguration in den Geräteeinstellungen."
+          "de": "Öffnet das Schiebedach. Erfordert PIN-Konfiguration in den Geräteeinstellungen.",
+          "fr": "Ouvre le toit ouvrant. Nécessite le code PIN dans les réglages de l'appareil."
         },
         "args": [
           {
@@ -1521,12 +1629,14 @@
         "title": {
           "en": "Open windows",
           "nl": "Open ramen",
-          "de": "Fenster öffnen"
+          "de": "Fenster öffnen",
+          "fr": "Ouvrir les vitres"
         },
         "hint": {
           "en": "Requires PIN to be configured in device settings",
           "nl": "Vereist dat PIN is geconfigureerd in apparaatinstellingen",
-          "de": "Erfordert PIN-Konfiguration in den Geräteeinstellungen"
+          "de": "Erfordert PIN-Konfiguration in den Geräteeinstellungen",
+          "fr": "Nécessite le code PIN dans les réglages de l'appareil"
         },
         "args": [
           {
@@ -1541,17 +1651,20 @@
         "title": {
           "en": "Refresh vehicle data",
           "nl": "Voertuiggegevens vernieuwen",
-          "de": "Fahrzeugdaten aktualisieren"
+          "de": "Fahrzeugdaten aktualisieren",
+          "fr": "Actualiser les données du véhicule"
         },
         "titleFormatted": {
           "en": "Refresh vehicle data",
           "nl": "Voertuiggegevens vernieuwen",
-          "de": "Fahrzeugdaten aktualisieren"
+          "de": "Fahrzeugdaten aktualisieren",
+          "fr": "Actualiser les données du véhicule"
         },
         "hint": {
           "en": "Manually refresh all vehicle data from the Mercedes API",
           "nl": "Handmatig alle voertuiggegevens vernieuwen van de Mercedes API",
-          "de": "Alle Fahrzeugdaten manuell von der Mercedes-API aktualisieren"
+          "de": "Alle Fahrzeugdaten manuell von der Mercedes-API aktualisieren",
+          "fr": "Actualise manuellement toutes les données du véhicule depuis l'API Mercedes"
         },
         "args": [
           {
@@ -1565,17 +1678,20 @@
         "title": {
           "en": "Send route to car",
           "nl": "Stuur route naar auto",
-          "de": "Route an Auto senden"
+          "de": "Route an Auto senden",
+          "fr": "Envoyer un itinéraire à la voiture"
         },
         "titleFormatted": {
           "en": "Send route [[title]] ([[latitude]], [[longitude]])",
           "nl": "Stuur route [[title]] ([[latitude]], [[longitude]])",
-          "de": "Route [[title]] senden ([[latitude]], [[longitude]])"
+          "de": "Route [[title]] senden ([[latitude]], [[longitude]])",
+          "fr": "Envoyer l'itinéraire [[title]] ([[latitude]], [[longitude]])"
         },
         "hint": {
           "en": "Sends a destination to the vehicle's navigation system.",
           "nl": "Stuurt een bestemming naar het navigatiesysteem van het voertuig.",
-          "de": "Sendet ein Ziel an das Navigationssystem des Fahrzeugs."
+          "de": "Sendet ein Ziel an das Navigationssystem des Fahrzeugs.",
+          "fr": "Envoie une destination au système de navigation du véhicule."
         },
         "args": [
           {
@@ -1589,12 +1705,14 @@
             "title": {
               "en": "Destination name",
               "nl": "Bestemmingsnaam",
-              "de": "Zielname"
+              "de": "Zielname",
+              "fr": "Nom de la destination"
             },
             "placeholder": {
               "en": "Home",
               "nl": "Thuis",
-              "de": "Zuhause"
+              "de": "Zuhause",
+              "fr": "Domicile"
             }
           },
           {
@@ -1603,12 +1721,14 @@
             "title": {
               "en": "Latitude",
               "nl": "Breedtegraad",
-              "de": "Breitengrad"
+              "de": "Breitengrad",
+              "fr": "Latitude"
             },
             "placeholder": {
               "en": "52.3676",
               "nl": "52.3676",
-              "de": "52.3676"
+              "de": "52.3676",
+              "fr": "52.3676"
             }
           },
           {
@@ -1617,12 +1737,14 @@
             "title": {
               "en": "Longitude",
               "nl": "Lengtegraad",
-              "de": "Längengrad"
+              "de": "Längengrad",
+              "fr": "Longitude"
             },
             "placeholder": {
               "en": "4.9041",
               "nl": "4.9041",
-              "de": "4.9041"
+              "de": "4.9041",
+              "fr": "4.9041"
             }
           }
         ],
@@ -1632,17 +1754,20 @@
         "title": {
           "en": "Sound horn",
           "nl": "Claxonneer",
-          "de": "Hupe betätigen"
+          "de": "Hupe betätigen",
+          "fr": "Klaxonner"
         },
         "titleFormatted": {
           "en": "Sound horn ([[mode]])",
           "nl": "Claxonneer ([[mode]])",
-          "de": "Hupe betätigen ([[mode]])"
+          "de": "Hupe betätigen ([[mode]])",
+          "fr": "Klaxonner ([[mode]])"
         },
         "hint": {
           "en": "Sounds the vehicle's horn. Use with care as this may disturb others.",
           "nl": "Laat de claxon van het voertuig klinken. Gebruik met zorg, dit kan anderen storen.",
-          "de": "Betätigt die Fahrzeughupe. Mit Vorsicht verwenden, da dies andere stören kann."
+          "de": "Betätigt die Fahrzeughupe. Mit Vorsicht verwenden, da dies andere stören kann.",
+          "fr": "Fait retentir le klaxon du véhicule. À utiliser avec précaution, cela peut déranger les autres."
         },
         "args": [
           {
@@ -1656,7 +1781,8 @@
             "title": {
               "en": "Mode",
               "nl": "Modus",
-              "de": "Modus"
+              "de": "Modus",
+              "fr": "Mode"
             },
             "values": [
               {
@@ -1664,7 +1790,8 @@
                 "label": {
                   "en": "Horn and lights",
                   "nl": "Claxon en lichten",
-                  "de": "Hupe und Lichter"
+                  "de": "Hupe und Lichter",
+                  "fr": "Klaxon et feux"
                 }
               },
               {
@@ -1672,7 +1799,8 @@
                 "label": {
                   "en": "Horn only",
                   "nl": "Alleen claxon",
-                  "de": "Nur Hupe"
+                  "de": "Nur Hupe",
+                  "fr": "Klaxon seul"
                 }
               },
               {
@@ -1680,7 +1808,8 @@
                 "label": {
                   "en": "Panic alarm",
                   "nl": "Paniek alarm",
-                  "de": "Panikalarm"
+                  "de": "Panikalarm",
+                  "fr": "Alarme panique"
                 }
               }
             ]
@@ -1694,7 +1823,8 @@
         "title": {
           "en": "Resume charging",
           "nl": "Hervat opladen",
-          "de": "Laden fortsetzen"
+          "de": "Laden fortsetzen",
+          "fr": "Reprendre la recharge"
         },
         "args": [
           {
@@ -1709,7 +1839,8 @@
         "title": {
           "en": "Start climate control",
           "nl": "Start klimaatregeling",
-          "de": "Klimatisierung starten"
+          "de": "Klimatisierung starten",
+          "fr": "Démarrer la climatisation"
         },
         "args": [
           {
@@ -1724,12 +1855,14 @@
         "title": {
           "en": "Start engine",
           "nl": "Start motor",
-          "de": "Motor starten"
+          "de": "Motor starten",
+          "fr": "Démarrer le moteur"
         },
         "hint": {
           "en": "Requires PIN to be configured in device settings",
           "nl": "Vereist dat PIN is geconfigureerd in apparaatinstellingen",
-          "de": "Erfordert PIN-Konfiguration in den Geräteeinstellungen"
+          "de": "Erfordert PIN-Konfiguration in den Geräteeinstellungen",
+          "fr": "Nécessite le code PIN dans les réglages de l'appareil"
         },
         "args": [
           {
@@ -1743,12 +1876,14 @@
         "title": {
           "en": "Start preconditioning",
           "nl": "Start voorklimatisering",
-          "de": "Vorklimatisierung starten"
+          "de": "Vorklimatisierung starten",
+          "fr": "Démarrer le préconditionnement"
         },
         "hint": {
           "en": "Starts the electric climate control (preconditioning) for the vehicle. Works best when plugged in.",
           "nl": "Start de elektrische klimaatregeling (voorklimatisering) voor het voertuig. Werkt het beste wanneer aangesloten.",
-          "de": "Startet die elektrische Klimaanlage (Vorklimatisierung) für das Fahrzeug. Funktioniert am besten bei angeschlossenem Ladekabel."
+          "de": "Startet die elektrische Klimaanlage (Vorklimatisierung) für das Fahrzeug. Funktioniert am besten bei angeschlossenem Ladekabel.",
+          "fr": "Démarre la climatisation électrique (préconditionnement) du véhicule. Fonctionne mieux quand il est branché."
         },
         "args": [
           {
@@ -1765,7 +1900,8 @@
         "title": {
           "en": "Pause charging",
           "nl": "Pauzeer opladen",
-          "de": "Laden pausieren"
+          "de": "Laden pausieren",
+          "fr": "Mettre la recharge en pause"
         },
         "args": [
           {
@@ -1780,7 +1916,8 @@
         "title": {
           "en": "Stop climate control",
           "nl": "Stop klimaatregeling",
-          "de": "Klimatisierung stoppen"
+          "de": "Klimatisierung stoppen",
+          "fr": "Arrêter la climatisation"
         },
         "args": [
           {
@@ -1795,7 +1932,8 @@
         "title": {
           "en": "Stop engine",
           "nl": "Stop motor",
-          "de": "Motor stoppen"
+          "de": "Motor stoppen",
+          "fr": "Arrêter le moteur"
         },
         "args": [
           {
@@ -1809,12 +1947,14 @@
         "title": {
           "en": "Stop preconditioning",
           "nl": "Stop voorklimatisering",
-          "de": "Vorklimatisierung stoppen"
+          "de": "Vorklimatisierung stoppen",
+          "fr": "Arrêter le préconditionnement"
         },
         "hint": {
           "en": "Stops the electric climate control (preconditioning) for the vehicle.",
           "nl": "Stopt de elektrische klimaatregeling (voorklimatisering) voor het voertuig.",
-          "de": "Stoppt die elektrische Klimaanlage (Vorklimatisierung) für das Fahrzeug."
+          "de": "Stoppt die elektrische Klimaanlage (Vorklimatisierung) für das Fahrzeug.",
+          "fr": "Arrête la climatisation électrique (préconditionnement) du véhicule."
         },
         "args": [
           {
@@ -1829,17 +1969,20 @@
         "title": {
           "en": "Tilt sunroof",
           "nl": "Kantel schuifdak",
-          "de": "Schiebedach kippen"
+          "de": "Schiebedach kippen",
+          "fr": "Entrouvrir le toit ouvrant"
         },
         "titleFormatted": {
           "en": "Tilt the sunroof",
           "nl": "Kantel het schuifdak",
-          "de": "Schiebedach kippen"
+          "de": "Schiebedach kippen",
+          "fr": "Entrouvrir le toit ouvrant"
         },
         "hint": {
           "en": "Tilts/lifts the sunroof for ventilation.",
           "nl": "Kantelt het schuifdak voor ventilatie.",
-          "de": "Kippt das Schiebedach zur Belüftung."
+          "de": "Kippt das Schiebedach zur Belüftung.",
+          "fr": "Entrouvre le toit ouvrant pour aérer."
         },
         "args": [
           {
@@ -1855,12 +1998,14 @@
         "title": {
           "en": "Unlock vehicle",
           "nl": "Ontgrendel voertuig",
-          "de": "Fahrzeug entriegeln"
+          "de": "Fahrzeug entriegeln",
+          "fr": "Déverrouiller le véhicule"
         },
         "hint": {
           "en": "Requires PIN to be configured in device settings",
           "nl": "Vereist dat PIN is geconfigureerd in apparaatinstellingen",
-          "de": "Erfordert PIN-Konfiguration in den Geräteeinstellungen"
+          "de": "Erfordert PIN-Konfiguration in den Geräteeinstellungen",
+          "fr": "Nécessite le code PIN dans les réglages de l'appareil"
         },
         "args": [
           {
@@ -1877,7 +2022,8 @@
       "name": {
         "en": "Mercedes-Benz Vehicle",
         "nl": "Mercedes-Benz Voertuig",
-        "de": "Mercedes-Benz Fahrzeug"
+        "de": "Mercedes-Benz Fahrzeug",
+        "fr": "Véhicule Mercedes-Benz"
       },
       "class": "other",
       "connectivity": [
@@ -1974,7 +2120,8 @@
           "label": {
             "en": "Vehicle",
             "nl": "Voertuig",
-            "de": "Fahrzeug"
+            "de": "Fahrzeug",
+            "fr": "Véhicule"
           },
           "children": [
             {
@@ -1983,12 +2130,14 @@
               "label": {
                 "en": "Powertrain",
                 "nl": "Aandrijflijn",
-                "de": "Antrieb"
+                "de": "Antrieb",
+                "fr": "Motorisation"
               },
               "hint": {
                 "en": "Choose Petrol / diesel for a car without a high-voltage battery, so Homey stops showing a battery level and raising low-battery alerts for it.",
                 "nl": "Kies Benzine / diesel voor een auto zonder hoogvoltaccu, zodat Homey er geen accuniveau meer voor toont en geen waarschuwingen voor een lage accu meer geeft.",
-                "de": "Wählen Sie Benzin / Diesel für ein Fahrzeug ohne Hochvoltbatterie, damit Homey keinen Batteriestand mehr anzeigt und keine Warnungen wegen niedriger Batterie mehr auslöst."
+                "de": "Wählen Sie Benzin / Diesel für ein Fahrzeug ohne Hochvoltbatterie, damit Homey keinen Batteriestand mehr anzeigt und keine Warnungen wegen niedriger Batterie mehr auslöst.",
+                "fr": "Choisissez Essence / diesel pour une voiture sans batterie haute tension : Homey n'affiche plus de niveau de batterie et ne déclenche plus d'alertes de batterie faible pour elle."
               },
               "value": "ev",
               "values": [
@@ -1997,7 +2146,8 @@
                   "label": {
                     "en": "Electric / plug-in hybrid",
                     "nl": "Elektrisch / plug-in hybride",
-                    "de": "Elektro / Plug-in-Hybrid"
+                    "de": "Elektro / Plug-in-Hybrid",
+                    "fr": "Électrique / hybride rechargeable"
                   }
                 },
                 {
@@ -2005,7 +2155,8 @@
                   "label": {
                     "en": "Petrol / diesel",
                     "nl": "Benzine / diesel",
-                    "de": "Benzin / Diesel"
+                    "de": "Benzin / Diesel",
+                    "fr": "Essence / diesel"
                   }
                 }
               ]
@@ -2016,9 +2167,27 @@
               "label": {
                 "en": "About Powertrain",
                 "nl": "Over Aandrijflijn",
-                "de": "Zum Antrieb"
+                "de": "Zum Antrieb",
+                "fr": "À propos de la motorisation"
               },
               "value": "Takes effect when you save. Petrol / diesel removes the battery level, electric range and charging values and stops low-battery alerts; fuel, AdBlue and the 12 V battery stay. Their Insights history is deleted and flows using them stop working. Switching back to Electric brings them back, empty."
+            },
+            {
+              "id": "energy_ev",
+              "type": "checkbox",
+              "label": {
+                "en": "Show in Homey Energy",
+                "nl": "Tonen in Homey Energie",
+                "de": "In Homey Energie anzeigen",
+                "fr": "Afficher dans Homey Énergie"
+              },
+              "hint": {
+                "en": "List this car in Homey Energy as an electric vehicle, with its battery level and charging state. Only for Electric / plug-in hybrid. Requires Homey 12.4.5 or later.",
+                "nl": "Toon deze auto in Homey Energie als elektrisch voertuig, met accuniveau en laadstatus. Alleen voor Elektrisch / plug-in hybride. Vereist Homey 12.4.5 of later.",
+                "de": "Dieses Fahrzeug in Homey Energie als Elektrofahrzeug anzeigen, mit Batteriestand und Ladestatus. Nur für Elektro / Plug-in-Hybrid. Erfordert Homey 12.4.5 oder neuer.",
+                "fr": "Affiche cette voiture dans Homey Énergie comme véhicule électrique, avec son niveau de batterie et son état de charge. Uniquement pour Électrique / hybride rechargeable. Nécessite Homey 12.4.5 ou plus récent."
+              },
+              "value": false
             }
           ]
         },
@@ -2027,7 +2196,8 @@
           "label": {
             "en": "Data Refresh",
             "nl": "Gegevens verversen",
-            "de": "Datenaktualisierung"
+            "de": "Datenaktualisierung",
+            "fr": "Actualisation des données"
           },
           "children": [
             {
@@ -2036,12 +2206,14 @@
               "label": {
                 "en": "Disable automatic refresh",
                 "nl": "Automatisch vernieuwen uitschakelen",
-                "de": "Automatische Aktualisierung deaktivieren"
+                "de": "Automatische Aktualisierung deaktivieren",
+                "fr": "Désactiver l'actualisation automatique"
               },
               "hint": {
                 "en": "Turn off automatic refresh and use a flow trigger to retrieve data instead.",
                 "nl": "Schakel automatisch vernieuwen uit en gebruik een flow-trigger om gegevens op te halen.",
-                "de": "Deaktivieren Sie die automatische Aktualisierung und verwenden Sie stattdessen einen Flow-Trigger zum Abrufen von Daten."
+                "de": "Deaktivieren Sie die automatische Aktualisierung und verwenden Sie stattdessen einen Flow-Trigger zum Abrufen von Daten.",
+                "fr": "Désactive l'actualisation automatique ; utilisez plutôt un Flow pour récupérer les données."
               },
               "value": false
             },
@@ -2051,12 +2223,14 @@
               "label": {
                 "en": "Refresh interval (seconds)",
                 "nl": "Verversingsinterval (seconden)",
-                "de": "Aktualisierungsintervall (Sekunden)"
+                "de": "Aktualisierungsintervall (Sekunden)",
+                "fr": "Intervalle d'actualisation (secondes)"
               },
               "hint": {
                 "en": "How often the app should pull data from the Mercedes API. Lower values provide more frequent updates but may drain your car's 12V battery faster. Recommended: 120-300 seconds.",
                 "nl": "Hoe vaak de app gegevens moet ophalen van de Mercedes API. Lagere waarden zorgen voor frequentere updates, maar kunnen de 12V-accu van uw auto sneller leegmaken. Aanbevolen: 120-300 seconden.",
-                "de": "Wie oft die App Daten von der Mercedes-API abrufen soll. Niedrigere Werte bieten häufigere Updates, können aber die 12V-Batterie Ihres Autos schneller entladen. Empfohlen: 120-300 Sekunden."
+                "de": "Wie oft die App Daten von der Mercedes-API abrufen soll. Niedrigere Werte bieten häufigere Updates, können aber die 12V-Batterie Ihres Autos schneller entladen. Empfohlen: 120-300 Sekunden.",
+                "fr": "Fréquence à laquelle l'app récupère les données depuis l'API Mercedes. Une valeur plus basse donne des mises à jour plus fréquentes mais peut décharger plus vite la batterie 12 V de la voiture. Recommandé : 120 à 300 secondes."
               },
               "value": 1800,
               "min": 30,
@@ -2064,7 +2238,8 @@
               "units": {
                 "en": "seconds",
                 "nl": "seconden",
-                "de": "Sekunden"
+                "de": "Sekunden",
+                "fr": "secondes"
               }
             }
           ]
@@ -2074,7 +2249,8 @@
           "label": {
             "en": "Security",
             "nl": "Beveiliging",
-            "de": "Sicherheit"
+            "de": "Sicherheit",
+            "fr": "Sécurité"
           },
           "children": [
             {
@@ -2083,12 +2259,14 @@
               "label": {
                 "en": "Security PIN",
                 "nl": "Beveiligings-PIN",
-                "de": "Sicherheits-PIN"
+                "de": "Sicherheits-PIN",
+                "fr": "Code PIN de sécurité"
               },
               "hint": {
                 "en": "Your Mercedes me PIN is required for operations like unlocking the vehicle and starting the engine.",
                 "nl": "Uw Mercedes me PIN is nodig voor handelingen zoals het ontgrendelen van het voertuig en het starten van de motor.",
-                "de": "Ihre Mercedes me PIN wird für Vorgänge wie das Entriegeln des Fahrzeugs und das Starten des Motors benötigt."
+                "de": "Ihre Mercedes me PIN wird für Vorgänge wie das Entriegeln des Fahrzeugs und das Starten des Motors benötigt.",
+                "fr": "Votre code PIN Mercedes me est nécessaire pour des opérations comme déverrouiller le véhicule ou démarrer le moteur."
               },
               "value": ""
             }
@@ -2104,7 +2282,8 @@
       "title": {
         "en": "Theft Alarm",
         "nl": "Diefstalalarm",
-        "de": "Diebstahlalarm"
+        "de": "Diebstahlalarm",
+        "fr": "Alarme antivol"
       },
       "getable": true,
       "setable": false,
@@ -2116,7 +2295,8 @@
       "title": {
         "en": "Average Speed",
         "nl": "Gemiddelde Snelheid",
-        "de": "Durchschnittsgeschwindigkeit"
+        "de": "Durchschnittsgeschwindigkeit",
+        "fr": "Vitesse moyenne"
       },
       "units": {
         "en": "km/h"
@@ -2134,7 +2314,8 @@
       "title": {
         "en": "Climate active",
         "nl": "Klimaat actief",
-        "de": "Klimaanlage aktiv"
+        "de": "Klimaanlage aktiv",
+        "fr": "Climatisation active"
       },
       "getable": true,
       "setable": true,
@@ -2144,12 +2325,14 @@
       "insightsTitleTrue": {
         "en": "Climate turned on",
         "nl": "Klimaat aan",
-        "de": "Klimaanlage an"
+        "de": "Klimaanlage an",
+        "fr": "Climatisation activée"
       },
       "insightsTitleFalse": {
         "en": "Climate turned off",
         "nl": "Klimaat uit",
-        "de": "Klimaanlage aus"
+        "de": "Klimaanlage aus",
+        "fr": "Climatisation désactivée"
       }
     },
     "distance_electrical": {
@@ -2157,7 +2340,8 @@
       "title": {
         "en": "Electric Distance",
         "nl": "Elektrische Afstand",
-        "de": "Elektrische Strecke"
+        "de": "Elektrische Strecke",
+        "fr": "Distance électrique"
       },
       "units": {
         "en": "km"
@@ -2176,7 +2360,7 @@
         "en": "Distance Since Reset",
         "nl": "Afstand sinds reset",
         "de": "Strecke seit Zurücksetzen",
-        "no": "Kjørt strekning fra tilbakestilling"
+        "fr": "Distance depuis la remise à zéro"
       },
       "units": {
         "en": "km"
@@ -2195,7 +2379,8 @@
       "title": {
         "en": "Trip Distance",
         "nl": "Ritafstand",
-        "de": "Fahrtstrecke"
+        "de": "Fahrtstrecke",
+        "fr": "Distance du trajet"
       },
       "units": {
         "en": "km"
@@ -2213,7 +2398,8 @@
       "title": {
         "en": "Door, Front Left",
         "nl": "Deur, Links Voor",
-        "de": "Tür, Vorne Links"
+        "de": "Tür, Vorne Links",
+        "fr": "Portière avant gauche"
       },
       "getable": true,
       "setable": false,
@@ -2225,7 +2411,8 @@
       "title": {
         "en": "Door, Front Right",
         "nl": "Deur, Rechts Voor",
-        "de": "Tür, Vorne Rechts"
+        "de": "Tür, Vorne Rechts",
+        "fr": "Portière avant droite"
       },
       "getable": true,
       "setable": false,
@@ -2237,7 +2424,8 @@
       "title": {
         "en": "Hood",
         "nl": "Motorkap",
-        "de": "Motorhaube"
+        "de": "Motorhaube",
+        "fr": "Capot"
       },
       "getable": true,
       "setable": false,
@@ -2249,7 +2437,8 @@
       "title": {
         "en": "Door, Rear Left",
         "nl": "Deur, Links Achter",
-        "de": "Tür, Hinten Links"
+        "de": "Tür, Hinten Links",
+        "fr": "Portière arrière gauche"
       },
       "getable": true,
       "setable": false,
@@ -2261,7 +2450,8 @@
       "title": {
         "en": "Door, Rear Right",
         "nl": "Deur, Rechts Achter",
-        "de": "Tür, Hinten Rechts"
+        "de": "Tür, Hinten Rechts",
+        "fr": "Portière arrière droite"
       },
       "getable": true,
       "setable": false,
@@ -2273,7 +2463,8 @@
       "title": {
         "en": "Trunk",
         "nl": "Kofferbak",
-        "de": "Kofferraum"
+        "de": "Kofferraum",
+        "fr": "Coffre"
       },
       "getable": true,
       "setable": false,
@@ -2285,7 +2476,8 @@
       "title": {
         "en": "Driving Time",
         "nl": "Rijtijd",
-        "de": "Fahrzeit"
+        "de": "Fahrzeit",
+        "fr": "Temps de conduite"
       },
       "units": {
         "en": "min"
@@ -2303,7 +2495,8 @@
       "title": {
         "en": "Eco Score Acceleration",
         "nl": "Eco Score Acceleratie",
-        "de": "Eco Score Beschleunigung"
+        "de": "Eco Score Beschleunigung",
+        "fr": "Eco Score accélération"
       },
       "decimals": 0,
       "min": 0,
@@ -2318,7 +2511,8 @@
       "title": {
         "en": "Eco Score Constant",
         "nl": "Eco Score Constant",
-        "de": "Eco Score Konstant"
+        "de": "Eco Score Konstant",
+        "fr": "Eco Score régularité"
       },
       "decimals": 0,
       "min": 0,
@@ -2333,7 +2527,8 @@
       "title": {
         "en": "Eco Score Freewheel",
         "nl": "Eco Score Vrijloop",
-        "de": "Eco Score Freilauf"
+        "de": "Eco Score Freilauf",
+        "fr": "Eco Score roue libre"
       },
       "decimals": 0,
       "min": 0,
@@ -2349,7 +2544,7 @@
         "en": "Consumption Since Reset",
         "nl": "Verbruik sinds reset",
         "de": "Verbrauch seit Zurücksetzen",
-        "no": "Gjennomsnittsforbruk fra tilbakestilling"
+        "fr": "Consommation depuis la remise à zéro"
       },
       "units": {
         "en": "kWh/100 km"
@@ -2369,7 +2564,7 @@
         "en": "Trip Consumption",
         "nl": "Ritverbruik",
         "de": "Fahrtverbrauch",
-        "no": "Gjennomsnittsforbruk fra start"
+        "fr": "Consommation du trajet"
       },
       "units": {
         "en": "kWh/100 km"
@@ -2388,7 +2583,8 @@
       "title": {
         "en": "Engine running",
         "nl": "Motor draait",
-        "de": "Motor läuft"
+        "de": "Motor läuft",
+        "fr": "Moteur en marche"
       },
       "getable": true,
       "setable": false,
@@ -2398,12 +2594,14 @@
       "insightsTitleTrue": {
         "en": "Engine started",
         "nl": "Motor gestart",
-        "de": "Motor gestartet"
+        "de": "Motor gestartet",
+        "fr": "Moteur démarré"
       },
       "insightsTitleFalse": {
         "en": "Engine stopped",
         "nl": "Motor gestopt",
-        "de": "Motor gestoppt"
+        "de": "Motor gestoppt",
+        "fr": "Moteur arrêté"
       }
     },
     "ignition_on": {
@@ -2411,7 +2609,8 @@
       "title": {
         "en": "Ignition on",
         "nl": "Ontsteking aan",
-        "de": "Zündung an"
+        "de": "Zündung an",
+        "fr": "Contact mis"
       },
       "getable": true,
       "setable": false,
@@ -2420,12 +2619,14 @@
       "insightsTitleTrue": {
         "en": "Ignition turned on",
         "nl": "Ontsteking aan",
-        "de": "Zündung eingeschaltet"
+        "de": "Zündung eingeschaltet",
+        "fr": "Contact mis"
       },
       "insightsTitleFalse": {
         "en": "Ignition turned off",
         "nl": "Ontsteking uit",
-        "de": "Zündung ausgeschaltet"
+        "de": "Zündung ausgeschaltet",
+        "fr": "Contact coupé"
       }
     },
     "measure_adblue_level": {
@@ -2433,12 +2634,14 @@
       "title": {
         "en": "AdBlue Level",
         "nl": "AdBlue Niveau",
-        "de": "AdBlue Füllstand"
+        "de": "AdBlue Füllstand",
+        "fr": "Niveau d'AdBlue"
       },
       "label": {
         "en": "AdBlue",
         "nl": "AdBlue",
-        "de": "AdBlue"
+        "de": "AdBlue",
+        "fr": "AdBlue"
       },
       "units": {
         "en": "%"
@@ -2457,7 +2660,8 @@
       "title": {
         "en": "Battery Temperature",
         "nl": "Batterijtemperatuur",
-        "de": "Batterietemperatur"
+        "de": "Batterietemperatur",
+        "fr": "Température de la batterie"
       },
       "units": {
         "en": "°C"
@@ -2475,12 +2679,14 @@
       "title": {
         "en": "Charge Power",
         "nl": "Laadvermogen",
-        "de": "Ladeleistung"
+        "de": "Ladeleistung",
+        "fr": "Puissance de recharge"
       },
       "label": {
         "en": "Charge Power",
         "nl": "Laadvermogen",
-        "de": "Ladeleistung"
+        "de": "Ladeleistung",
+        "fr": "Puissance de recharge"
       },
       "units": {
         "en": "kW"
@@ -2497,7 +2703,8 @@
       "title": {
         "en": "Climate Setpoint",
         "nl": "Ingestelde temperatuur",
-        "de": "Solltemperatur"
+        "de": "Solltemperatur",
+        "fr": "Consigne de climatisation"
       },
       "units": {
         "en": "°C"
@@ -2515,12 +2722,14 @@
       "title": {
         "en": "Fuel Level",
         "nl": "Brandstofniveau",
-        "de": "Tankfüllstand"
+        "de": "Tankfüllstand",
+        "fr": "Niveau de carburant"
       },
       "label": {
         "en": "Fuel",
         "nl": "Brandstof",
-        "de": "Tank"
+        "de": "Tank",
+        "fr": "Carburant"
       },
       "units": {
         "en": "%"
@@ -2539,7 +2748,8 @@
       "title": {
         "en": "Heading",
         "nl": "Richting",
-        "de": "Kurs"
+        "de": "Kurs",
+        "fr": "Cap"
       },
       "units": {
         "en": "°"
@@ -2558,7 +2768,8 @@
       "title": {
         "en": "Latitude",
         "nl": "Breedtegraad",
-        "de": "Breitengrad"
+        "de": "Breitengrad",
+        "fr": "Latitude"
       },
       "decimals": 6,
       "icon": "/assets/icons/latitude.svg",
@@ -2571,7 +2782,8 @@
       "title": {
         "en": "Longitude",
         "nl": "Lengtegraad",
-        "de": "Längengrad"
+        "de": "Längengrad",
+        "fr": "Longitude"
       },
       "decimals": 6,
       "icon": "/assets/icons/longitude.svg",
@@ -2584,12 +2796,14 @@
       "title": {
         "en": "Max SoC",
         "nl": "Max Laadniveau",
-        "de": "Max Ladezustand"
+        "de": "Max Ladezustand",
+        "fr": "Charge max."
       },
       "label": {
         "en": "Max SoC",
         "nl": "Max Laadniveau",
-        "de": "Max Ladezustand"
+        "de": "Max Ladezustand",
+        "fr": "Charge max."
       },
       "units": {
         "en": "%"
@@ -2608,12 +2822,14 @@
       "title": {
         "en": "Oil Level",
         "nl": "Oliepeil",
-        "de": "Ölstand"
+        "de": "Ölstand",
+        "fr": "Niveau d'huile"
       },
       "label": {
         "en": "Oil",
         "nl": "Olie",
-        "de": "Öl"
+        "de": "Öl",
+        "fr": "Huile"
       },
       "units": {
         "en": "%"
@@ -2632,12 +2848,14 @@
       "title": {
         "en": "Electric Range",
         "nl": "Elektrisch Bereik",
-        "de": "Elektrische Reichweite"
+        "de": "Elektrische Reichweite",
+        "fr": "Autonomie électrique"
       },
       "label": {
         "en": "Range (EV)",
         "nl": "Bereik (EV)",
-        "de": "Reichweite (EV)"
+        "de": "Reichweite (EV)",
+        "fr": "Autonomie (élec.)"
       },
       "units": {
         "en": "km"
@@ -2654,12 +2872,14 @@
       "title": {
         "en": "Liquid Range",
         "nl": "Brandstof Bereik",
-        "de": "Kraftstoff Reichweite"
+        "de": "Kraftstoff Reichweite",
+        "fr": "Autonomie carburant"
       },
       "label": {
         "en": "Range (Fuel)",
         "nl": "Bereik (Brandstof)",
-        "de": "Reichweite (Kraftstoff)"
+        "de": "Reichweite (Kraftstoff)",
+        "fr": "Autonomie (carburant)"
       },
       "units": {
         "en": "km"
@@ -2676,12 +2896,14 @@
       "title": {
         "en": "Service in Days",
         "nl": "Service over Dagen",
-        "de": "Service in Tagen"
+        "de": "Service in Tagen",
+        "fr": "Entretien dans (jours)"
       },
       "units": {
         "en": "days",
         "nl": "dagen",
-        "de": "Tage"
+        "de": "Tage",
+        "fr": "jours"
       },
       "decimals": 0,
       "getable": true,
@@ -2694,7 +2916,8 @@
       "title": {
         "en": "Odometer",
         "nl": "Kilometerstand",
-        "de": "Kilometerstand"
+        "de": "Kilometerstand",
+        "fr": "Kilométrage"
       },
       "units": {
         "en": "km"
@@ -2712,7 +2935,8 @@
       "title": {
         "en": "Auxiliary heating",
         "nl": "Standverwarming",
-        "de": "Standheizung"
+        "de": "Standheizung",
+        "fr": "Chauffage d'appoint"
       },
       "getable": true,
       "setable": false,
@@ -2722,12 +2946,14 @@
       "insightsTitleTrue": {
         "en": "Auxiliary heating on",
         "nl": "Standverwarming aan",
-        "de": "Standheizung an"
+        "de": "Standheizung an",
+        "fr": "Chauffage d'appoint allumé"
       },
       "insightsTitleFalse": {
         "en": "Auxiliary heating off",
         "nl": "Standverwarming uit",
-        "de": "Standheizung aus"
+        "de": "Standheizung aus",
+        "fr": "Chauffage d'appoint éteint"
       }
     },
     "onoff_charging": {
@@ -2735,7 +2961,8 @@
       "title": {
         "en": "Charging",
         "nl": "Opladen",
-        "de": "Laden"
+        "de": "Laden",
+        "fr": "En charge"
       },
       "getable": true,
       "setable": true,
@@ -2747,7 +2974,8 @@
       "title": {
         "en": "Connector Connected",
         "nl": "Connector aangesloten",
-        "de": "Stecker verbunden"
+        "de": "Stecker verbunden",
+        "fr": "Câble branché"
       },
       "getable": true,
       "setable": false,
@@ -2759,7 +2987,8 @@
       "title": {
         "en": "Preconditioning",
         "nl": "Voorconditionering",
-        "de": "Vorklimatisierung"
+        "de": "Vorklimatisierung",
+        "fr": "Préconditionnement"
       },
       "getable": true,
       "setable": false,
@@ -2771,7 +3000,8 @@
       "title": {
         "en": "Remote start",
         "nl": "Afstandsstart",
-        "de": "Fernstart"
+        "de": "Fernstart",
+        "fr": "Démarrage à distance"
       },
       "getable": true,
       "setable": false,
@@ -2781,12 +3011,14 @@
       "insightsTitleTrue": {
         "en": "Remote start active",
         "nl": "Afstandsstart actief",
-        "de": "Fernstart aktiv"
+        "de": "Fernstart aktiv",
+        "fr": "Démarrage à distance actif"
       },
       "insightsTitleFalse": {
         "en": "Remote start inactive",
         "nl": "Afstandsstart inactief",
-        "de": "Fernstart inaktiv"
+        "de": "Fernstart inaktiv",
+        "fr": "Démarrage à distance inactif"
       }
     },
     "parking_brake_engaged": {
@@ -2794,7 +3026,8 @@
       "title": {
         "en": "Parking Brake",
         "nl": "Handrem",
-        "de": "Feststellbremse"
+        "de": "Feststellbremse",
+        "fr": "Frein de stationnement"
       },
       "getable": true,
       "setable": false,
@@ -2807,7 +3040,7 @@
         "en": "12 V battery level",
         "nl": "12V-accuniveau",
         "de": "12V-Batteriestufe",
-        "no": "12 V batterinivå"
+        "fr": "Niveau de la batterie 12 V"
       },
       "decimals": 0,
       "min": 0,
@@ -2824,7 +3057,7 @@
         "en": "12 V battery",
         "nl": "12V-accu",
         "de": "12V-Batterie",
-        "no": "12 V batteri"
+        "fr": "Batterie 12 V"
       },
       "values": [
         {
@@ -2833,7 +3066,7 @@
             "en": "Green",
             "nl": "Groen",
             "de": "Grün",
-            "no": "Grønn"
+            "fr": "Vert"
           }
         },
         {
@@ -2842,7 +3075,7 @@
             "en": "Yellow",
             "nl": "Geel",
             "de": "Gelb",
-            "no": "Gul"
+            "fr": "Jaune"
           }
         },
         {
@@ -2851,7 +3084,7 @@
             "en": "Red",
             "nl": "Rood",
             "de": "Rot",
-            "no": "Rød"
+            "fr": "Rouge"
           }
         },
         {
@@ -2860,7 +3093,7 @@
             "en": "Orange",
             "nl": "Oranje",
             "de": "Orange",
-            "no": "Oransje"
+            "fr": "Orange"
           }
         },
         {
@@ -2869,7 +3102,7 @@
             "en": "Green-Yellow",
             "nl": "Groen-geel",
             "de": "Grün-Gelb",
-            "no": "Grønn-gul"
+            "fr": "Vert-jaune"
           }
         }
       ],
@@ -2884,7 +3117,8 @@
       "title": {
         "en": "Charge Program",
         "nl": "Laadprogramma",
-        "de": "Ladeprogramm"
+        "de": "Ladeprogramm",
+        "fr": "Programme de charge"
       },
       "getable": true,
       "setable": false,
@@ -2896,7 +3130,8 @@
       "title": {
         "en": "Charging Status",
         "nl": "Laadstatus",
-        "de": "Ladestatus"
+        "de": "Ladestatus",
+        "fr": "État de la recharge"
       },
       "getable": true,
       "setable": false,
@@ -2908,7 +3143,8 @@
       "title": {
         "en": "Connector Status",
         "nl": "Connectorstatus",
-        "de": "Anschlussstatus"
+        "de": "Anschlussstatus",
+        "fr": "État du câble"
       },
       "getable": true,
       "setable": false,
@@ -2920,7 +3156,8 @@
       "title": {
         "en": "Departure Time",
         "nl": "Vertrektijd",
-        "de": "Abfahrtszeit"
+        "de": "Abfahrtszeit",
+        "fr": "Heure de départ"
       },
       "getable": true,
       "setable": false,
@@ -2932,7 +3169,8 @@
       "title": {
         "en": "Departure Time Mode",
         "nl": "Vertrektijd Modus",
-        "de": "Abfahrtszeit Modus"
+        "de": "Abfahrtszeit Modus",
+        "fr": "Mode de l'heure de départ"
       },
       "getable": true,
       "setable": false,
@@ -2944,12 +3182,14 @@
       "title": {
         "en": "End of Charge Time",
         "nl": "Eindtijd Laden",
-        "de": "Ladeende Zeit"
+        "de": "Ladeende Zeit",
+        "fr": "Heure de fin de charge"
       },
       "label": {
         "en": "End of Charge",
         "nl": "Eindtijd Laden",
-        "de": "Ladeende"
+        "de": "Ladeende",
+        "fr": "Fin de charge"
       },
       "getable": true,
       "setable": false,
@@ -2961,7 +3201,8 @@
       "title": {
         "en": "Last Geofence Event",
         "nl": "Laatste Geofence Event",
-        "de": "Letztes Geofence Ereignis"
+        "de": "Letztes Geofence Ereignis",
+        "fr": "Dernier événement de géorepérage"
       },
       "getable": true,
       "setable": false,
@@ -2973,7 +3214,8 @@
       "title": {
         "en": "Last Geofence Zone",
         "nl": "Laatste Geofence Zone",
-        "de": "Letzte Geofence Zone"
+        "de": "Letzte Geofence Zone",
+        "fr": "Dernière zone de géorepérage"
       },
       "getable": true,
       "setable": false,
@@ -2985,7 +3227,8 @@
       "title": {
         "en": "Weekly Departure Times",
         "nl": "Wekelijkse vertrektijden",
-        "de": "Wöchentliche Abfahrtszeiten"
+        "de": "Wöchentliche Abfahrtszeiten",
+        "fr": "Heures de départ hebdomadaires"
       },
       "getable": true,
       "setable": false,
@@ -2997,7 +3240,8 @@
       "title": {
         "en": "Theft system armed",
         "nl": "Anti-diefstal systeem ingeschakeld",
-        "de": "Diebstahlsicherung aktiviert"
+        "de": "Diebstahlsicherung aktiviert",
+        "fr": "Antivol activé"
       },
       "getable": true,
       "setable": false,
@@ -3007,12 +3251,14 @@
       "insightsTitleTrue": {
         "en": "Theft system armed",
         "nl": "Anti-diefstal systeem ingeschakeld",
-        "de": "Diebstahlsicherung aktiviert"
+        "de": "Diebstahlsicherung aktiviert",
+        "fr": "Antivol activé"
       },
       "insightsTitleFalse": {
         "en": "Theft system disarmed",
         "nl": "Anti-diefstal systeem uitgeschakeld",
-        "de": "Diebstahlsicherung deaktiviert"
+        "de": "Diebstahlsicherung deaktiviert",
+        "fr": "Antivol désactivé"
       }
     },
     "time_geofence_last_event": {
@@ -3020,7 +3266,8 @@
       "title": {
         "en": "Last Geofence Time",
         "nl": "Laatste Geofence Tijd",
-        "de": "Letzte Geofence Zeit"
+        "de": "Letzte Geofence Zeit",
+        "fr": "Heure du dernier géorepérage"
       },
       "getable": true,
       "setable": false,
@@ -3032,7 +3279,8 @@
       "title": {
         "en": "Tire Pressure",
         "nl": "Bandenspanning",
-        "de": "Reifendruck"
+        "de": "Reifendruck",
+        "fr": "Pression des pneus"
       },
       "units": {
         "en": "bar"
@@ -3050,7 +3298,8 @@
       "title": {
         "en": "Window, Front Left",
         "nl": "Raam, Links Voor",
-        "de": "Fenster, Vorne Links"
+        "de": "Fenster, Vorne Links",
+        "fr": "Vitre avant gauche"
       },
       "getable": true,
       "setable": false,
@@ -3062,7 +3311,8 @@
       "title": {
         "en": "Window, Front Right",
         "nl": "Raam, Rechts Voor",
-        "de": "Fenster, Vorne Rechts"
+        "de": "Fenster, Vorne Rechts",
+        "fr": "Vitre avant droite"
       },
       "getable": true,
       "setable": false,
@@ -3074,7 +3324,8 @@
       "title": {
         "en": "Window, Rear Left",
         "nl": "Raam, Links Achter",
-        "de": "Fenster, Hinten Links"
+        "de": "Fenster, Hinten Links",
+        "fr": "Vitre arrière gauche"
       },
       "getable": true,
       "setable": false,
@@ -3086,7 +3337,8 @@
       "title": {
         "en": "Window, Rear Right",
         "nl": "Raam, Rechts Achter",
-        "de": "Fenster, Hinten Rechts"
+        "de": "Fenster, Hinten Rechts",
+        "fr": "Vitre arrière droite"
       },
       "getable": true,
       "setable": false,
@@ -3098,7 +3350,8 @@
       "title": {
         "en": "Sunroof Status",
         "nl": "Schuifdak Status",
-        "de": "Schiebedach Status"
+        "de": "Schiebedach Status",
+        "fr": "État du toit ouvrant"
       },
       "getable": true,
       "setable": false,

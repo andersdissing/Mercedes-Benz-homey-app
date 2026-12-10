@@ -2,7 +2,8 @@
   "name": {
     "en": "Mercedes-Benz Vehicle",
     "nl": "Mercedes-Benz Voertuig",
-    "de": "Mercedes-Benz Fahrzeug"
+    "de": "Mercedes-Benz Fahrzeug",
+    "fr": "Véhicule Mercedes-Benz"
   },
   "class": "other",
   "images": {
@@ -77,28 +78,32 @@
       "title": {
         "en": "Tire Pressure, Front Left",
         "nl": "Bandenspanning, Links Voor",
-        "de": "Reifendruck, Vorne Links"
+        "de": "Reifendruck, Vorne Links",
+        "fr": "Pression du pneu avant gauche"
       }
     },
     "tire_pressure_bar.tire_fr": {
       "title": {
         "en": "Tire Pressure, Front Right",
         "nl": "Bandenspanning, Rechts Voor",
-        "de": "Reifendruck, Vorne Rechts"
+        "de": "Reifendruck, Vorne Rechts",
+        "fr": "Pression du pneu avant droit"
       }
     },
     "tire_pressure_bar.tire_rl": {
       "title": {
         "en": "Tire Pressure, Rear Left",
         "nl": "Bandenspanning, Links Achter",
-        "de": "Reifendruck, Hinten Links"
+        "de": "Reifendruck, Hinten Links",
+        "fr": "Pression du pneu arrière gauche"
       }
     },
     "tire_pressure_bar.tire_rr": {
       "title": {
         "en": "Tire Pressure, Rear Right",
         "nl": "Bandenspanning, Rechts Achter",
-        "de": "Reifendruck, Hinten Rechts"
+        "de": "Reifendruck, Hinten Rechts",
+        "fr": "Pression du pneu arrière droit"
       }
     }
   },

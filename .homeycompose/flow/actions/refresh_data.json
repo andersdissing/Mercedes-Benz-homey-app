@@ -3,17 +3,20 @@
   "title": {
     "en": "Refresh vehicle data",
     "nl": "Voertuiggegevens vernieuwen",
-    "de": "Fahrzeugdaten aktualisieren"
+    "de": "Fahrzeugdaten aktualisieren",
+    "fr": "Actualiser les données du véhicule"
   },
   "titleFormatted": {
     "en": "Refresh vehicle data",
     "nl": "Voertuiggegevens vernieuwen",
-    "de": "Fahrzeugdaten aktualisieren"
+    "de": "Fahrzeugdaten aktualisieren",
+    "fr": "Actualiser les données du véhicule"
   },
   "hint": {
     "en": "Manually refresh all vehicle data from the Mercedes API",
     "nl": "Handmatig alle voertuiggegevens vernieuwen van de Mercedes API",
-    "de": "Alle Fahrzeugdaten manuell von der Mercedes-API aktualisieren"
+    "de": "Alle Fahrzeugdaten manuell von der Mercedes-API aktualisieren",
+    "fr": "Actualise manuellement toutes les données du véhicule depuis l'API Mercedes"
   },
   "args": [
     {

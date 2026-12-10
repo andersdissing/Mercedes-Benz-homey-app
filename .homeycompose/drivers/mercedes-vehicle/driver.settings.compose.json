@@ -4,7 +4,8 @@
     "label": {
       "en": "Security",
       "nl": "Beveiliging",
-      "de": "Sicherheit"
+      "de": "Sicherheit",
+      "fr": "Sécurité"
     },
     "children": [
       {
@@ -13,12 +14,14 @@
         "label": {
           "en": "Vehicle PIN",
           "nl": "Voertuig PIN",
-          "de": "Fahrzeug PIN"
+          "de": "Fahrzeug PIN",
+          "fr": "Code PIN du véhicule"
         },
         "hint": {
           "en": "Your Mercedes-Benz security PIN. Required for unlock, open windows, and open sunroof actions.",
           "nl": "Uw Mercedes-Benz beveiligings-PIN. Vereist voor ontgrendelen, ramen openen en schuifdak openen.",
-          "de": "Ihre Mercedes-Benz Sicherheits-PIN. Erforderlich für Entriegeln, Fenster öffnen und Schiebedach öffnen."
+          "de": "Ihre Mercedes-Benz Sicherheits-PIN. Erforderlich für Entriegeln, Fenster öffnen und Schiebedach öffnen.",
+          "fr": "Votre code PIN de sécurité Mercedes-Benz. Nécessaire pour déverrouiller, ouvrir les vitres et ouvrir le toit ouvrant."
         },
         "value": ""
       }
@@ -29,7 +32,8 @@
     "label": {
       "en": "Data Updates",
       "nl": "Gegevensupdates",
-      "de": "Datenaktualisierungen"
+      "de": "Datenaktualisierungen",
+      "fr": "Mises à jour des données"
     },
     "children": [
       {
@@ -38,12 +42,14 @@
         "label": {
           "en": "Polling interval (seconds)",
           "nl": "Polling interval (seconden)",
-          "de": "Abfrageintervall (Sekunden)"
+          "de": "Abfrageintervall (Sekunden)",
+          "fr": "Intervalle d'interrogation (secondes)"
         },
         "hint": {
           "en": "How often to poll for vehicle data when WebSocket is unavailable. Minimum 60 seconds.",
           "nl": "Hoe vaak voertuiggegevens worden opgevraagd wanneer WebSocket niet beschikbaar is. Minimaal 60 seconden.",
-          "de": "Wie oft Fahrzeugdaten abgefragt werden, wenn WebSocket nicht verfügbar ist. Minimum 60 Sekunden."
+          "de": "Wie oft Fahrzeugdaten abgefragt werden, wenn WebSocket nicht verfügbar ist. Minimum 60 Sekunden.",
+          "fr": "Fréquence d'interrogation des données du véhicule quand le WebSocket n'est pas disponible. Minimum 60 secondes."
         },
         "value": 180,
         "min": 60,
@@ -56,7 +62,8 @@
     "label": {
       "en": "Advanced",
       "nl": "Geavanceerd",
-      "de": "Erweitert"
+      "de": "Erweitert",
+      "fr": "Avancé"
     },
     "children": [
       {
@@ -65,12 +72,14 @@
         "label": {
           "en": "Debug mode",
           "nl": "Debug-modus",
-          "de": "Debug-Modus"
+          "de": "Debug-Modus",
+          "fr": "Mode débogage"
         },
         "hint": {
           "en": "Enable detailed logging for troubleshooting.",
           "nl": "Schakel gedetailleerde logging in voor probleemoplossing.",
-          "de": "Aktivieren Sie detaillierte Protokollierung zur Fehlerbehebung."
+          "de": "Aktivieren Sie detaillierte Protokollierung zur Fehlerbehebung.",
+          "fr": "Active une journalisation détaillée pour le dépannage."
         },
         "value": false
       }

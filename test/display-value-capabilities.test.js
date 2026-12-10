@@ -203,11 +203,11 @@ test('both are read-only, logged to Insights, with the titles asked for', () => 
 
   const distance = read('distance_reset');
   assert.equal(distance.units.en, 'km');
-  assert.equal(distance.title.no, 'Kjørt strekning fra tilbakestilling');
+  assert.equal(distance.title.de, 'Strecke seit Zurücksetzen');
 
   const consumption = read('electric_consumption_reset');
   assert.equal(consumption.units.en, 'kWh/100 km');
-  assert.equal(consumption.title.no, 'Gjennomsnittsforbruk fra tilbakestilling');
+  assert.equal(consumption.title.de, 'Verbrauch seit Zurücksetzen');
 
   for (const definition of [distance, consumption]) {
     assert.equal(definition.type, 'number');

@@ -3,12 +3,14 @@
   "title": {
     "en": "Connector is !{{connected|not connected}}",
     "nl": "Connector is !{{aangesloten|niet aangesloten}}",
-    "de": "Stecker ist !{{verbunden|nicht verbunden}}"
+    "de": "Stecker ist !{{verbunden|nicht verbunden}}",
+    "fr": "Le câble !{{est branché|n'est pas branché}}"
   },
   "titleFormatted": {
     "en": "Connector is !{{connected|not connected}}",
     "nl": "Connector is !{{aangesloten|niet aangesloten}}",
-    "de": "Stecker ist !{{verbunden|nicht verbunden}}"
+    "de": "Stecker ist !{{verbunden|nicht verbunden}}",
+    "fr": "Le câble !{{est branché|n'est pas branché}}"
   },
   "hint": {
     "en": "Checks if the charge connector is currently plugged in."

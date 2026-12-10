@@ -3,7 +3,8 @@
   "title": {
     "en": "Door, Rear Right",
     "nl": "Deur, Rechts Achter",
-    "de": "Tür, Hinten Rechts"
+    "de": "Tür, Hinten Rechts",
+    "fr": "Portière arrière droite"
   },
   "getable": true,
   "setable": false,

@@ -3,7 +3,8 @@
   "title": {
     "en": "Eco Score Constant",
     "nl": "Eco Score Constant",
-    "de": "Eco Score Konstant"
+    "de": "Eco Score Konstant",
+    "fr": "Eco Score régularité"
   },
   "decimals": 0,
   "min": 0,

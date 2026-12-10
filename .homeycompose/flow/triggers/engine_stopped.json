@@ -3,7 +3,8 @@
   "title": {
     "en": "Engine was stopped",
     "nl": "Motor is gestopt",
-    "de": "Motor wurde gestoppt"
+    "de": "Motor wurde gestoppt",
+    "fr": "Le moteur s'est arrêté"
   },
   "args": [
     {

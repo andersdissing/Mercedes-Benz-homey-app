@@ -3,7 +3,8 @@
   "title": {
     "en": "Window, Rear Left",
     "nl": "Raam, Links Achter",
-    "de": "Fenster, Hinten Links"
+    "de": "Fenster, Hinten Links",
+    "fr": "Vitre arrière gauche"
   },
   "getable": true,
   "setable": false,

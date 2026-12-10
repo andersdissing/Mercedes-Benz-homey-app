@@ -3,7 +3,8 @@
   "title": {
     "en": "Electric Distance",
     "nl": "Elektrische Afstand",
-    "de": "Elektrische Strecke"
+    "de": "Elektrische Strecke",
+    "fr": "Distance électrique"
   },
   "units": {
     "en": "km"

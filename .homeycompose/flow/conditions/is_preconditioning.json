@@ -1,19 +1,23 @@
 {
+  "id": "is_preconditioning",
   "icon": "/assets/icon.svg",
   "title": {
     "en": "Preconditioning is !{{active|inactive}}",
     "nl": "Voorconditionering is !{{actief|inactief}}",
-    "de": "Vorklimatisierung ist !{{aktiv|inaktiv}}"
+    "de": "Vorklimatisierung ist !{{aktiv|inaktiv}}",
+    "fr": "Le préconditionnement est !{{actif|inactif}}"
   },
   "titleFormatted": {
     "en": "Preconditioning is !{{active|inactive}}",
     "nl": "Voorconditionering is !{{actief|inactief}}",
-    "de": "Vorklimatisierung ist !{{aktiv|inaktiv}}"
+    "de": "Vorklimatisierung ist !{{aktiv|inaktiv}}",
+    "fr": "Le préconditionnement est !{{actif|inactif}}"
   },
   "hint": {
     "en": "This card checks if the vehicle's preconditioning/climate control is currently active.",
     "nl": "Deze kaart controleert of de voorconditionering/klimaatregeling van het voertuig momenteel actief is.",
-    "de": "Diese Karte prüft, ob die Vorklimatisierung des Fahrzeugs gerade aktiv ist."
+    "de": "Diese Karte prüft, ob die Vorklimatisierung des Fahrzeugs gerade aktiv ist.",
+    "fr": "Cette carte vérifie si le préconditionnement / la climatisation du véhicule est actuellement actif."
   },
   "args": [
     {

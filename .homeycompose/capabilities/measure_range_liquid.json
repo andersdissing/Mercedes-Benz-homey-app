@@ -3,12 +3,14 @@
   "title": {
     "en": "Liquid Range",
     "nl": "Brandstof Bereik",
-    "de": "Kraftstoff Reichweite"
+    "de": "Kraftstoff Reichweite",
+    "fr": "Autonomie carburant"
   },
   "label": {
     "en": "Range (Fuel)",
     "nl": "Bereik (Brandstof)",
-    "de": "Reichweite (Kraftstoff)"
+    "de": "Reichweite (Kraftstoff)",
+    "fr": "Autonomie (carburant)"
   },
   "units": {
     "en": "km"

@@ -3,12 +3,14 @@
   "title": {
     "en": "Oil Level",
     "nl": "Oliepeil",
-    "de": "Ölstand"
+    "de": "Ölstand",
+    "fr": "Niveau d'huile"
   },
   "label": {
     "en": "Oil",
     "nl": "Olie",
-    "de": "Öl"
+    "de": "Öl",
+    "fr": "Huile"
   },
   "units": {
     "en": "%"

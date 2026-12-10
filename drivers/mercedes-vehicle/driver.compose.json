@@ -2,7 +2,8 @@
   "name": {
     "en": "Mercedes-Benz Vehicle",
     "nl": "Mercedes-Benz Voertuig",
-    "de": "Mercedes-Benz Fahrzeug"
+    "de": "Mercedes-Benz Fahrzeug",
+    "fr": "Véhicule Mercedes-Benz"
   },
   "class": "other",
   "connectivity": [
@@ -99,7 +100,8 @@
       "label": {
         "en": "Vehicle",
         "nl": "Voertuig",
-        "de": "Fahrzeug"
+        "de": "Fahrzeug",
+        "fr": "Véhicule"
       },
       "children": [
         {
@@ -108,12 +110,14 @@
           "label": {
             "en": "Powertrain",
             "nl": "Aandrijflijn",
-            "de": "Antrieb"
+            "de": "Antrieb",
+            "fr": "Motorisation"
           },
           "hint": {
             "en": "Choose Petrol / diesel for a car without a high-voltage battery, so Homey stops showing a battery level and raising low-battery alerts for it.",
             "nl": "Kies Benzine / diesel voor een auto zonder hoogvoltaccu, zodat Homey er geen accuniveau meer voor toont en geen waarschuwingen voor een lage accu meer geeft.",
-            "de": "Wählen Sie Benzin / Diesel für ein Fahrzeug ohne Hochvoltbatterie, damit Homey keinen Batteriestand mehr anzeigt und keine Warnungen wegen niedriger Batterie mehr auslöst."
+            "de": "Wählen Sie Benzin / Diesel für ein Fahrzeug ohne Hochvoltbatterie, damit Homey keinen Batteriestand mehr anzeigt und keine Warnungen wegen niedriger Batterie mehr auslöst.",
+            "fr": "Choisissez Essence / diesel pour une voiture sans batterie haute tension : Homey n'affiche plus de niveau de batterie et ne déclenche plus d'alertes de batterie faible pour elle."
           },
           "value": "ev",
           "values": [
@@ -122,7 +126,8 @@
               "label": {
                 "en": "Electric / plug-in hybrid",
                 "nl": "Elektrisch / plug-in hybride",
-                "de": "Elektro / Plug-in-Hybrid"
+                "de": "Elektro / Plug-in-Hybrid",
+                "fr": "Électrique / hybride rechargeable"
               }
             },
             {
@@ -130,7 +135,8 @@
               "label": {
                 "en": "Petrol / diesel",
                 "nl": "Benzine / diesel",
-                "de": "Benzin / Diesel"
+                "de": "Benzin / Diesel",
+                "fr": "Essence / diesel"
               }
             }
           ]
@@ -141,9 +147,27 @@
           "label": {
             "en": "About Powertrain",
             "nl": "Over Aandrijflijn",
-            "de": "Zum Antrieb"
+            "de": "Zum Antrieb",
+            "fr": "À propos de la motorisation"
           },
           "value": "Takes effect when you save. Petrol / diesel removes the battery level, electric range and charging values and stops low-battery alerts; fuel, AdBlue and the 12 V battery stay. Their Insights history is deleted and flows using them stop working. Switching back to Electric brings them back, empty."
+        },
+        {
+          "id": "energy_ev",
+          "type": "checkbox",
+          "label": {
+            "en": "Show in Homey Energy",
+            "nl": "Tonen in Homey Energie",
+            "de": "In Homey Energie anzeigen",
+            "fr": "Afficher dans Homey Énergie"
+          },
+          "hint": {
+            "en": "List this car in Homey Energy as an electric vehicle, with its battery level and charging state. Only for Electric / plug-in hybrid. Requires Homey 12.4.5 or later.",
+            "nl": "Toon deze auto in Homey Energie als elektrisch voertuig, met accuniveau en laadstatus. Alleen voor Elektrisch / plug-in hybride. Vereist Homey 12.4.5 of later.",
+            "de": "Dieses Fahrzeug in Homey Energie als Elektrofahrzeug anzeigen, mit Batteriestand und Ladestatus. Nur für Elektro / Plug-in-Hybrid. Erfordert Homey 12.4.5 oder neuer.",
+            "fr": "Affiche cette voiture dans Homey Énergie comme véhicule électrique, avec son niveau de batterie et son état de charge. Uniquement pour Électrique / hybride rechargeable. Nécessite Homey 12.4.5 ou plus récent."
+          },
+          "value": false
         }
       ]
     },
@@ -152,7 +176,8 @@
       "label": {
         "en": "Data Refresh",
         "nl": "Gegevens verversen",
-        "de": "Datenaktualisierung"
+        "de": "Datenaktualisierung",
+        "fr": "Actualisation des données"
       },
       "children": [
         {
@@ -161,12 +186,14 @@
           "label": {
             "en": "Disable automatic refresh",
             "nl": "Automatisch vernieuwen uitschakelen",
-            "de": "Automatische Aktualisierung deaktivieren"
+            "de": "Automatische Aktualisierung deaktivieren",
+            "fr": "Désactiver l'actualisation automatique"
           },
           "hint": {
             "en": "Turn off automatic refresh and use a flow trigger to retrieve data instead.",
             "nl": "Schakel automatisch vernieuwen uit en gebruik een flow-trigger om gegevens op te halen.",
-            "de": "Deaktivieren Sie die automatische Aktualisierung und verwenden Sie stattdessen einen Flow-Trigger zum Abrufen von Daten."
+            "de": "Deaktivieren Sie die automatische Aktualisierung und verwenden Sie stattdessen einen Flow-Trigger zum Abrufen von Daten.",
+            "fr": "Désactive l'actualisation automatique ; utilisez plutôt un Flow pour récupérer les données."
           },
           "value": false
         },
@@ -176,12 +203,14 @@
           "label": {
             "en": "Refresh interval (seconds)",
             "nl": "Verversingsinterval (seconden)",
-            "de": "Aktualisierungsintervall (Sekunden)"
+            "de": "Aktualisierungsintervall (Sekunden)",
+            "fr": "Intervalle d'actualisation (secondes)"
           },
           "hint": {
             "en": "How often the app should pull data from the Mercedes API. Lower values provide more frequent updates but may drain your car's 12V battery faster. Recommended: 120-300 seconds.",
             "nl": "Hoe vaak de app gegevens moet ophalen van de Mercedes API. Lagere waarden zorgen voor frequentere updates, maar kunnen de 12V-accu van uw auto sneller leegmaken. Aanbevolen: 120-300 seconden.",
-            "de": "Wie oft die App Daten von der Mercedes-API abrufen soll. Niedrigere Werte bieten häufigere Updates, können aber die 12V-Batterie Ihres Autos schneller entladen. Empfohlen: 120-300 Sekunden."
+            "de": "Wie oft die App Daten von der Mercedes-API abrufen soll. Niedrigere Werte bieten häufigere Updates, können aber die 12V-Batterie Ihres Autos schneller entladen. Empfohlen: 120-300 Sekunden.",
+            "fr": "Fréquence à laquelle l'app récupère les données depuis l'API Mercedes. Une valeur plus basse donne des mises à jour plus fréquentes mais peut décharger plus vite la batterie 12 V de la voiture. Recommandé : 120 à 300 secondes."
           },
           "value": 1800,
           "min": 30,
@@ -189,7 +218,8 @@
           "units": {
             "en": "seconds",
             "nl": "seconden",
-            "de": "Sekunden"
+            "de": "Sekunden",
+            "fr": "secondes"
           }
         }
       ]
@@ -199,7 +229,8 @@
       "label": {
         "en": "Security",
         "nl": "Beveiliging",
-        "de": "Sicherheit"
+        "de": "Sicherheit",
+        "fr": "Sécurité"
       },
       "children": [
         {
@@ -208,12 +239,14 @@
           "label": {
             "en": "Security PIN",
             "nl": "Beveiligings-PIN",
-            "de": "Sicherheits-PIN"
+            "de": "Sicherheits-PIN",
+            "fr": "Code PIN de sécurité"
           },
           "hint": {
             "en": "Your Mercedes me PIN is required for operations like unlocking the vehicle and starting the engine.",
             "nl": "Uw Mercedes me PIN is nodig voor handelingen zoals het ontgrendelen van het voertuig en het starten van de motor.",
-            "de": "Ihre Mercedes me PIN wird für Vorgänge wie das Entriegeln des Fahrzeugs und das Starten des Motors benötigt."
+            "de": "Ihre Mercedes me PIN wird für Vorgänge wie das Entriegeln des Fahrzeugs und das Starten des Motors benötigt.",
+            "fr": "Votre code PIN Mercedes me est nécessaire pour des opérations comme déverrouiller le véhicule ou démarrer le moteur."
           },
           "value": ""
         }

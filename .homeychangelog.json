@@ -231,5 +231,11 @@
     "en": "Petrol and diesel cars can now be set to Petrol / diesel under Powertrain in the device settings: the battery level and charging values disappear and Homey stops raising low-battery alerts. Takes effect when you save. Electric is the default.",
     "nl": "Benzine- en dieselauto's kunnen nu op Benzine / diesel worden gezet bij Aandrijflijn in de apparaatinstellingen: accuniveau en laadwaarden verdwijnen en Homey geeft geen waarschuwingen voor een lage accu meer. Wordt toegepast zodra u opslaat. Elektrisch is de standaard.",
     "de": "Benzin- und Dieselfahrzeuge lassen sich jetzt in den Geräteeinstellungen unter Antrieb auf Benzin / Diesel stellen: Batteriestand und Ladewerte verschwinden, und Homey löst keine Warnungen wegen niedriger Batterie mehr aus. Wird beim Speichern übernommen. Elektro ist die Voreinstellung."
+  },
+  "1.1.59": {
+    "en": "New setting 'Show in Homey Energy' (off by default): lists an electric car in Homey Energy with its battery level and charging state (Homey 12.4.5+). The app is now available in French. Removed the incomplete Norwegian translations.",
+    "nl": "Nieuwe instelling 'Tonen in Homey Energie' (standaard uit): toont een elektrische auto in Homey Energie met accuniveau en laadstatus (Homey 12.4.5+). De app is nu ook in het Frans beschikbaar. Onvolledige Noorse vertalingen verwijderd.",
+    "de": "Neue Einstellung 'In Homey Energie anzeigen' (standardmäßig aus): zeigt ein Elektrofahrzeug in Homey Energie mit Batteriestand und Ladestatus an (Homey 12.4.5+). Die App ist jetzt auch auf Französisch verfügbar. Unvollständige norwegische Übersetzungen entfernt.",
+    "fr": "Nouveau réglage « Afficher dans Homey Énergie » (désactivé par défaut) : affiche une voiture électrique dans Homey Énergie avec son niveau de batterie et son état de charge (Homey 12.4.5+). L'app est maintenant disponible en français. Traductions norvégiennes incomplètes supprimées."
   }
 }

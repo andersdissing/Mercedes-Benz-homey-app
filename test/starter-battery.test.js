@@ -43,13 +43,13 @@ function makeDevice({ already = false } = {}) {
 
 test('the definition: read-only enum 0-4 with the agreed titles (Homey keeps no Insights for an enum)', () => {
   assert.equal(definition.type, 'enum');
-  assert.deepEqual(definition.title, { en: '12 V battery', nl: '12V-accu', de: '12V-Batterie', no: '12 V batteri' });
-  assert.deepEqual(definition.values.map((v) => [v.id, v.title.en, v.title.nl, v.title.de, v.title.no]), [
-    ['0', 'Green', 'Groen', 'Grün', 'Grønn'],
-    ['1', 'Yellow', 'Geel', 'Gelb', 'Gul'],
-    ['2', 'Red', 'Rood', 'Rot', 'Rød'],
-    ['3', 'Orange', 'Oranje', 'Orange', 'Oransje'],
-    ['4', 'Green-Yellow', 'Groen-geel', 'Grün-Gelb', 'Grønn-gul'],
+  assert.deepEqual(definition.title, { en: '12 V battery', nl: '12V-accu', de: '12V-Batterie', fr: 'Batterie 12 V' });
+  assert.deepEqual(definition.values.map((v) => [v.id, v.title.en, v.title.nl, v.title.de, v.title.fr]), [
+    ['0', 'Green', 'Groen', 'Grün', 'Vert'],
+    ['1', 'Yellow', 'Geel', 'Gelb', 'Jaune'],
+    ['2', 'Red', 'Rood', 'Rot', 'Rouge'],
+    ['3', 'Orange', 'Oranje', 'Orange', 'Orange'],
+    ['4', 'Green-Yellow', 'Groen-geel', 'Grün-Gelb', 'Vert-jaune'],
   ]);
   assert.equal(definition.setable, false);
   assert.equal(definition.getable, true);
@@ -62,7 +62,7 @@ test('the definition: read-only enum 0-4 with the agreed titles (Homey keeps no 
 
 test('the level: a read-only number 0-4 for Insights, with no tile of its own', () => {
   assert.equal(level.type, 'number');
-  assert.deepEqual(level.title, { en: '12 V battery level', nl: '12V-accuniveau', de: '12V-Batteriestufe', no: '12 V batterinivå' });
+  assert.deepEqual(level.title, { en: '12 V battery level', nl: '12V-accuniveau', de: '12V-Batteriestufe', fr: 'Niveau de la batterie 12 V' });
   assert.equal(level.setable, false);
   assert.equal(level.getable, true);
   assert.equal(level.insights, true);

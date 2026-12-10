@@ -3,12 +3,14 @@
   "title": {
     "en": "Service in Days",
     "nl": "Service over Dagen",
-    "de": "Service in Tagen"
+    "de": "Service in Tagen",
+    "fr": "Entretien dans (jours)"
   },
   "units": {
     "en": "days",
     "nl": "dagen",
-    "de": "Tage"
+    "de": "Tage",
+    "fr": "jours"
   },
   "decimals": 0,
   "getable": true,

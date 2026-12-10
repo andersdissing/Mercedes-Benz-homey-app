@@ -3,7 +3,8 @@
   "title": {
     "en": "Vehicle left geofence zone",
     "nl": "Voertuig heeft geofence zone verlaten",
-    "de": "Fahrzeug hat Geofence-Zone verlassen"
+    "de": "Fahrzeug hat Geofence-Zone verlassen",
+    "fr": "Le véhicule a quitté une zone de géorepérage"
   },
   "args": [
     {
@@ -19,7 +20,8 @@
       "title": {
         "en": "Zone name",
         "nl": "Zone naam",
-        "de": "Zonenname"
+        "de": "Zonenname",
+        "fr": "Nom de la zone"
       },
       "example": "Home"
     }

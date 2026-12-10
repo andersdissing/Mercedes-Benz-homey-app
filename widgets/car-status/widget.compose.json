@@ -2,7 +2,8 @@
   "name": {
     "en": "Car Status",
     "nl": "Auto Status",
-    "de": "Fahrzeugstatus"
+    "de": "Fahrzeugstatus",
+    "fr": "État de la voiture"
   },
   "height": 160,
   "devices": {

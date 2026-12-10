@@ -3,7 +3,8 @@
   "title": {
     "en": "Odometer",
     "nl": "Kilometerstand",
-    "de": "Kilometerstand"
+    "de": "Kilometerstand",
+    "fr": "Kilométrage"
   },
   "units": {
     "en": "km"

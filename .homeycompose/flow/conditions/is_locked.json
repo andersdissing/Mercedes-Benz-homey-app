@@ -3,17 +3,20 @@
   "title": {
     "en": "Vehicle is !{{locked|unlocked}}",
     "nl": "Voertuig is !{{vergrendeld|ontgrendeld}}",
-    "de": "Fahrzeug ist !{{verriegelt|entriegelt}}"
+    "de": "Fahrzeug ist !{{verriegelt|entriegelt}}",
+    "fr": "Le véhicule est !{{verrouillé|déverrouillé}}"
   },
   "titleFormatted": {
     "en": "Vehicle is !{{locked|unlocked}}",
     "nl": "Voertuig is !{{vergrendeld|ontgrendeld}}",
-    "de": "Fahrzeug ist !{{verriegelt|entriegelt}}"
+    "de": "Fahrzeug ist !{{verriegelt|entriegelt}}",
+    "fr": "Le véhicule est !{{verrouillé|déverrouillé}}"
   },
   "hint": {
     "en": "This card checks if the vehicle doors are locked.",
     "nl": "Deze kaart controleert of de voertuigdeuren vergrendeld zijn.",
-    "de": "Diese Karte prüft, ob die Fahrzeugtüren verriegelt sind."
+    "de": "Diese Karte prüft, ob die Fahrzeugtüren verriegelt sind.",
+    "fr": "Cette carte vérifie si les portières du véhicule sont verrouillées."
   },
   "args": [
     {

@@ -3,7 +3,8 @@
   "title": {
     "en": "Charging completed",
     "nl": "Opladen voltooid",
-    "de": "Laden abgeschlossen"
+    "de": "Laden abgeschlossen",
+    "fr": "Recharge terminée"
   },
   "args": [
     {
@@ -19,7 +20,8 @@
       "title": {
         "en": "Battery level",
         "nl": "Batterijniveau",
-        "de": "Batteriestand"
+        "de": "Batteriestand",
+        "fr": "Niveau de batterie"
       },
       "example": 100
     }

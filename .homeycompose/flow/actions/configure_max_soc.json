@@ -2,17 +2,20 @@
   "title": {
     "en": "Set maximum charge level",
     "nl": "Stel maximaal laadniveau in",
-    "de": "Maximalen Ladestand einstellen"
+    "de": "Maximalen Ladestand einstellen",
+    "fr": "Régler le niveau de charge maximal"
   },
   "titleFormatted": {
     "en": "Set maximum charge to [[max_soc]]%",
     "nl": "Stel maximale lading in op [[max_soc]]%",
-    "de": "Maximale Ladung auf [[max_soc]]% einstellen"
+    "de": "Maximale Ladung auf [[max_soc]]% einstellen",
+    "fr": "Régler la charge maximale à [[max_soc]] %"
   },
   "hint": {
     "en": "Sets the maximum battery charge level (state of charge) for the vehicle.",
     "nl": "Stelt het maximale batterij laadniveau in voor het voertuig.",
-    "de": "Legt den maximalen Batterieladestand für das Fahrzeug fest."
+    "de": "Legt den maximalen Batterieladestand für das Fahrzeug fest.",
+    "fr": "Règle le niveau de charge maximal de la batterie du véhicule."
   },
   "args": [
     {
@@ -26,7 +29,8 @@
       "title": {
         "en": "Maximum charge %",
         "nl": "Maximaal laden %",
-        "de": "Maximale Ladung %"
+        "de": "Maximale Ladung %",
+        "fr": "Charge maximale %"
       },
       "min": 30,
       "max": 100,

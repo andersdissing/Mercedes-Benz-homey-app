@@ -3,7 +3,8 @@
   "title": {
     "en": "Door, Front Left",
     "nl": "Deur, Links Voor",
-    "de": "Tür, Vorne Links"
+    "de": "Tür, Vorne Links",
+    "fr": "Portière avant gauche"
   },
   "getable": true,
   "setable": false,

@@ -3,17 +3,20 @@
   "title": {
     "en": "Vehicle is !{{charging|not charging}}",
     "nl": "Voertuig is !{{aan het opladen|niet aan het opladen}}",
-    "de": "Fahrzeug !{{lädt|lädt nicht}}"
+    "de": "Fahrzeug !{{lädt|lädt nicht}}",
+    "fr": "Le véhicule !{{est en charge|n'est pas en charge}}"
   },
   "titleFormatted": {
     "en": "Vehicle is !{{charging|not charging}}",
     "nl": "Voertuig is !{{aan het opladen|niet aan het opladen}}",
-    "de": "Fahrzeug !{{lädt|lädt nicht}}"
+    "de": "Fahrzeug !{{lädt|lädt nicht}}",
+    "fr": "Le véhicule !{{est en charge|n'est pas en charge}}"
   },
   "hint": {
     "en": "This card checks if the vehicle is currently charging.",
     "nl": "Deze kaart controleert of het voertuig momenteel aan het opladen is.",
-    "de": "Diese Karte prüft, ob das Fahrzeug gerade lädt."
+    "de": "Diese Karte prüft, ob das Fahrzeug gerade lädt.",
+    "fr": "Cette carte vérifie si le véhicule est actuellement en charge."
   },
   "args": [
     {

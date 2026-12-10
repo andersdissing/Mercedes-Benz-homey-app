@@ -3,7 +3,8 @@
   "title": {
     "en": "Departure Time Mode",
     "nl": "Vertrektijd Modus",
-    "de": "Abfahrtszeit Modus"
+    "de": "Abfahrtszeit Modus",
+    "fr": "Mode de l'heure de départ"
   },
   "getable": true,
   "setable": false,

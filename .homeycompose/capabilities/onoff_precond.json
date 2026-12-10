@@ -3,7 +3,8 @@
   "title": {
     "en": "Preconditioning",
     "nl": "Voorconditionering",
-    "de": "Vorklimatisierung"
+    "de": "Vorklimatisierung",
+    "fr": "Préconditionnement"
   },
   "getable": true,
   "setable": false,
