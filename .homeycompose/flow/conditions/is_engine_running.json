@@ -1,4 +1,5 @@
 {
+  "id": "is_engine_running",
   "icon": "/assets/icon.svg",
   "title": {
     "en": "Engine is !{{running|stopped}}",

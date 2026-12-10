@@ -1,4 +1,5 @@
 {
+  "id": "warning_active",
   "icon": "/assets/icon.svg",
   "title": {
     "en": "Warning light is !{{active|inactive}}",

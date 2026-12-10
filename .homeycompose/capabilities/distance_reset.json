@@ -3,8 +3,7 @@
   "title": {
     "en": "Distance Since Reset",
     "nl": "Afstand sinds reset",
-    "de": "Strecke seit Zurücksetzen",
-    "no": "Kjørt strekning fra tilbakestilling"
+    "de": "Strecke seit Zurücksetzen"
   },
   "units": {
     "en": "km"

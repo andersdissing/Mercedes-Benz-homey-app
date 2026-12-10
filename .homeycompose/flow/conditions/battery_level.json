@@ -1,4 +1,5 @@
 {
+  "id": "battery_level",
   "icon": "/assets/icon.svg",
   "title": {
     "en": "Battery level !{{is above|is below}} ...",

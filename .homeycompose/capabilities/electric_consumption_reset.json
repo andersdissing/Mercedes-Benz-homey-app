@@ -3,8 +3,7 @@
   "title": {
     "en": "Consumption Since Reset",
     "nl": "Verbruik sinds reset",
-    "de": "Verbrauch seit Zurücksetzen",
-    "no": "Gjennomsnittsforbruk fra tilbakestilling"
+    "de": "Verbrauch seit Zurücksetzen"
   },
   "units": {
     "en": "kWh/100 km"

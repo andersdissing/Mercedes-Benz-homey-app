@@ -1,4 +1,5 @@
 {
+  "id": "is_in_geofence",
   "icon": "/assets/icon.svg",
   "title": {
     "en": "Vehicle !{{is|is not}} in geofence zone ...",

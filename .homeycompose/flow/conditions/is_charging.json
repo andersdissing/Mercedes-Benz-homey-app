@@ -1,4 +1,5 @@
 {
+  "id": "is_charging",
   "icon": "/assets/icon.svg",
   "title": {
     "en": "Vehicle is !{{charging|not charging}}",

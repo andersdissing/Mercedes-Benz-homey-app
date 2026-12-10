@@ -3,20 +3,17 @@
   "title": {
     "en": "12 V battery !{{is|is not}} at least ...",
     "nl": "12V-accu !{{is|is niet}} minstens ...",
-    "de": "12V-Batterie !{{ist|ist nicht}} mindestens ...",
-    "no": "12 V-batteriet !{{er|er ikke}} minst ..."
+    "de": "12V-Batterie !{{ist|ist nicht}} mindestens ..."
   },
   "titleFormatted": {
     "en": "12 V battery !{{is|is not}} at least [[colour]]",
     "nl": "12V-accu !{{is|is niet}} minstens [[colour]]",
-    "de": "12V-Batterie !{{ist|ist nicht}} mindestens [[colour]]",
-    "no": "12 V-batteriet !{{er|er ikke}} minst [[colour]]"
+    "de": "12V-Batterie !{{ist|ist nicht}} mindestens [[colour]]"
   },
   "hint": {
     "en": "Compares the car's rating of its 12 V battery by severity: green, green-yellow, yellow, orange, red.",
     "nl": "Vergelijkt de beoordeling van de 12V-accu door de auto naar ernst: groen, groen-geel, geel, oranje, rood.",
-    "de": "Vergleicht die Bewertung der 12V-Batterie durch das Fahrzeug nach Schweregrad: grün, grün-gelb, gelb, orange, rot.",
-    "no": "Sammenligner bilens vurdering av 12 V-batteriet etter alvor: grønn, grønn-gul, gul, oransje, rød."
+    "de": "Vergleicht die Bewertung der 12V-Batterie durch das Fahrzeug nach Schweregrad: grün, grün-gelb, gelb, orange, rot."
   },
   "args": [
     {
@@ -30,8 +27,7 @@
       "title": {
         "en": "Colour",
         "nl": "Kleur",
-        "de": "Farbe",
-        "no": "Farge"
+        "de": "Farbe"
       },
       "values": [
         {
@@ -39,8 +35,7 @@
           "label": {
             "en": "Green-Yellow",
             "nl": "Groen-geel",
-            "de": "Grün-Gelb",
-            "no": "Grønn-gul"
+            "de": "Grün-Gelb"
           }
         },
         {
@@ -48,8 +43,7 @@
           "label": {
             "en": "Yellow",
             "nl": "Geel",
-            "de": "Gelb",
-            "no": "Gul"
+            "de": "Gelb"
           }
         },
         {
@@ -57,8 +51,7 @@
           "label": {
             "en": "Orange",
             "nl": "Oranje",
-            "de": "Orange",
-            "no": "Oransje"
+            "de": "Orange"
           }
         },
         {
@@ -66,8 +59,7 @@
           "label": {
             "en": "Red",
             "nl": "Rood",
-            "de": "Rot",
-            "no": "Rød"
+            "de": "Rot"
           }
         }
       ]

@@ -1,4 +1,5 @@
 {
+  "id": "sunroof_open",
   "icon": "/assets/icon.svg",
   "title": {
     "en": "Sunroof is !{{open|closed}}",
